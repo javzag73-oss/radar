@@ -58,11 +58,16 @@ def _yahoo_crumb():
     global _crumb
     if _crumb is None:
         try:
-            fetch("https://fc.yahoo.com", retries=0)
+            fetch("https://fc.yahoo.com", retries=0, timeout=8)
         except FetchError:
             pass  # solo sirve para recibir la cookie (responde 404)
-        _, b = fetch("https://query1.finance.yahoo.com/v1/test/getcrumb")
-        _crumb = b.decode().strip()
+        try:
+            _, b = fetch("https://query1.finance.yahoo.com/v1/test/getcrumb", retries=1, timeout=10)
+            _crumb = b.decode().strip() or False
+        except FetchError:
+            _crumb = False  # no se reintenta con cada emisora
+    if not _crumb:
+        raise FetchError("Yahoo no dio acceso a fundamentales en esta corrida")
     return _crumb
 
 

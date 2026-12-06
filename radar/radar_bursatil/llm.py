@@ -74,7 +74,7 @@ class LLM:
             "generationConfig": {"responseMimeType": "application/json", "temperature": 0.2},
         }
         j = fetch_json(GEMINI + "/models/" + model + ":generateContent",
-                       headers={"x-goog-api-key": self.gkey}, data=body, timeout=120, retries=1)
+                       headers={"x-goog-api-key": self.gkey}, data=body, timeout=200, retries=0)
         cand = (j.get("candidates") or [{}])[0]
         parts = (cand.get("content") or {}).get("parts") or []
         text = "".join(p.get("text", "") for p in parts)
@@ -88,7 +88,7 @@ class LLM:
         body = {"model": model, "temperature": 0.2, "response_format": {"type": "json_object"},
                 "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}]}
         j = fetch_json(GROQ + "/chat/completions", headers={"Authorization": "Bearer " + self.qkey},
-                       data=body, timeout=120, retries=1)
+                       data=body, timeout=200, retries=0)
         text = j["choices"][0]["message"]["content"]
         return text, int((j.get("usage") or {}).get("total_tokens") or 0), "groq", model
 
