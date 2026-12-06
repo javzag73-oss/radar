@@ -4,6 +4,13 @@ on:
   schedule:
     # 23:30 UTC = 4:30 p. m. en Mazatlan / 5:30 p. m. en CDMX, despues del cierre de la BMV y de Nueva York (lun-vie)
     - cron: "30 23 * * 1-5"
+  # tambien corre cuando se actualiza el codigo del Radar (los commits del propio Radar no lo disparan)
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/radar.yml"
+      - "radar/radar_bursatil/**"
+      - "radar/config.json"
   workflow_dispatch:
     inputs:
       ticker:
