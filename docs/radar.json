@@ -1,12 +1,12 @@
 {
  "formato": 1,
- "generado": "2026-12-06T08:36:53+00:00",
- "investigacion": 3,
+ "generado": "2026-12-06T08:43:26+00:00",
+ "investigacion": 4,
  "modo": "con IA",
  "modelo_ia": "gemini:gemini-flash-latest",
  "aviso": "Informacion educativa generada automaticamente con datos publicos gratuitos. No es una recomendacion de compra o venta ni asesoria de inversion. Los precios pueden tener retraso; verifica en tu casa de bolsa antes de operar.",
  "notas": [
-  "IA (riesgos) no disponible: Sin respuesta de https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent: The read operation timed out"
+  "IA (noticias) no disponible: HTTP 503 en https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This mod"
  ],
  "tipo_cambio": {
   "valor": 19.753,
@@ -17,26 +17,38 @@
  "resumen": [
   {
    "tipo": "hecho",
-   "texto": "Las FIBRAs inmobiliarias en México como FUNO11 y FMTY14 muestran rendimientos por dividendo de 7.05% y 5.69% respectivamente.",
+   "texto": "En el mercado inmobiliario mexicano, FUNO11 y FSHOP13 presentan rendimientos por dividendo a doce meses de 7.05% y 6.45%, respectivamente.",
    "fuentes": [
     "FUNO11:D",
-    "FMTY14:D"
+    "FSHOP13:D"
    ],
    "origen": "ia"
   },
   {
    "tipo": "hecho",
-   "texto": "En consumo, WALMEX reportó la apertura de 42 nuevas tiendas en tres meses con enfoque en Bodega Aurrera.",
+   "texto": "Dentro de las emisoras locales, VESTA registra una razón de deuda a capital de 32.91, mientras que AMXB reporta 150.39.",
    "fuentes": [
-    "WALMEX:N313b9be7b2"
+    "VESTA:F",
+    "AMXB:F"
+   ],
+   "origen": "ia"
+  },
+  {
+   "tipo": "hecho",
+   "texto": "En los activos de Estados Unidos valorados a un tipo de cambio de 19.753, O reparte doce pagos al año con un rendimiento de 5.4%.",
+   "fuentes": [
+    "O:FX",
+    "O:D"
    ],
    "origen": "ia"
   },
   {
    "tipo": "opinion",
-   "texto": "El grupo permite comparar empresas con amplia información frente a emisoras como MEGACPO, que carece de métricas esenciales.",
+   "texto": "El grupo permite comparar alternativas de flujo de efectivo inmobiliario frente a empresas de telecomunicaciones y fondos extranjeros con riesgo cambiario.",
    "fuentes": [
-    "MEGACPO:F"
+    "FUNO11:D",
+    "AMXB:F",
+    "SCHD:FX"
    ],
    "origen": "ia"
   }
@@ -74,6 +86,17 @@
     "D"
    ],
    "nueva": false
+  },
+  {
+   "id": "A81eaa0da471b",
+   "ticker": "O",
+   "tipo": "noticia",
+   "nivel": "bajo",
+   "texto": "O: Cómo podrían reaccionar los inversores ante el aumento de las previsiones para 2026 de Realty Income (O) (Simply Wall St, 2026-12-04)",
+   "fuentes": [
+    "Nd16e429de6"
+   ],
+   "nueva": true
   }
  ],
  "riesgo_lista": {
@@ -180,7 +203,7 @@
     "ultimo_dividendo_fecha": "2026-11-06"
    },
    "fundamentales": {
-    "pe": 6.78,
+    "pe": 6.86,
     "pe_futuro": 12.88,
     "pb": 0.73,
     "roe": 14.22,
@@ -282,7 +305,7 @@
      },
      {
       "tipo": "hecho",
-      "texto": "P/U 6.78; P/VL 0.73; ROE 14.22%; margen neto 79.04%; deuda/capital 62.42%.",
+      "texto": "P/U 6.86; P/VL 0.73; ROE 14.22%; margen neto 79.04%; deuda/capital 62.42%.",
       "fuentes": [
        "F"
       ],
@@ -291,7 +314,7 @@
      },
      {
       "tipo": "hecho",
-      "texto": "Fibra Uno cotiza con un múltiplo P/U de 6.78 y un P/VL de 0.73, reflejando un descuento respecto a su valor en libros.",
+      "texto": "Fibra Uno cotiza con un P/U de 6.86 y P/VL de 0.73; en FIBRAs sus distribuciones pueden incluir reembolso de capital.",
       "fuentes": [
        "F"
       ],
@@ -300,7 +323,7 @@
      },
      {
       "tipo": "hecho",
-      "texto": "Reporta una rentabilidad ROE de 14.22%, margen neto de 79.04% y una relación deuda/capital de 62.42%.",
+      "texto": "Reporta un ROE de 14.22, un margen neto de 79.04 y una relación deuda a capital de 62.42.",
       "fuentes": [
        "F"
       ],
@@ -309,9 +332,10 @@
      },
      {
       "tipo": "opinion",
-      "texto": "Su rendimiento por dividendo a 12 meses es de 7.05%, recordando que en FIBRAs estos pagos pueden incluir reembolso de capital.",
+      "texto": "Su rendimiento por dividendo a 12 meses es de 7.05%, respaldado por un flujo libre positivo de 3237959424.0.",
       "fuentes": [
-       "D"
+       "D",
+       "F"
       ],
       "origen": "ia",
       "agente": "fundamental"
@@ -344,24 +368,6 @@
       ],
       "origen": "datos",
       "agente": "noticias"
-     },
-     {
-      "tipo": "hecho",
-      "texto": "Según Centro Urbano el 2026-12-04T19:11:02+00:00 (Nfa1d49a74a), Fibra Uno reportó una expansión histórica de 700,000 a 12.9 millones de metros cuadrados.",
-      "fuentes": [
-       "Nfa1d49a74a"
-      ],
-      "origen": "ia",
-      "agente": "noticias"
-     },
-     {
-      "tipo": "opinion",
-      "texto": "A mi parecer, este importante incremento en área bruta rentable confirma la sólida consolidación del portafolio inmobiliario de la empresa.",
-      "fuentes": [
-       "Nfa1d49a74a"
-      ],
-      "origen": "ia",
-      "agente": "noticias"
      }
     ],
     "riesgos": [
@@ -382,13 +388,22 @@
       ],
       "origen": "datos",
       "agente": "riesgos"
+     },
+     {
+      "tipo": "opinion",
+      "texto": "Un escenario negativo plausible sería que una desaceleración económica frene la ocupación de sus inmuebles comerciales e industriales, reduciendo sus ingresos por rentas.",
+      "fuentes": [
+       "F"
+      ],
+      "origen": "ia",
+      "agente": "riesgos"
      }
     ]
    },
    "razones": [
     {
      "tipo": "hecho",
-     "texto": "Ofrece un rendimiento por dividendo a 12 meses de 7.05% distribuido en 4 pagos durante el periodo.",
+     "texto": "Reporta un rendimiento por dividendo a doce meses de 7.05% respaldado por cuatro pagos.",
      "fuentes": [
       "D"
      ],
@@ -396,8 +411,17 @@
      "agente": "coordinador"
     },
     {
+     "tipo": "hecho",
+     "texto": "Presenta una valuación con un múltiplo P/U de 6.86 y un precio sobre valor en libros de 0.73.",
+     "fuentes": [
+      "F"
+     ],
+     "origen": "ia",
+     "agente": "coordinador"
+    },
+    {
      "tipo": "opinion",
-     "texto": "Su cotización con P/U de 6.78 y P/VL de 0.73 resulta atractiva para analizar activos inmobiliarios con descuento.",
+     "texto": "Su estudio resulta interesante por mantener un margen neto de 79.04 y un flujo libre positivo de 3237959424.0.",
      "fuentes": [
       "F"
      ],
@@ -432,7 +456,7 @@
      "id": "F",
      "nombre": "Yahoo Finance (no oficial): estadisticas y estados financieros resumidos",
      "url": "https://finance.yahoo.com/quote/FUNO11.MX",
-     "fecha": "2026-12-06T08:30:11+00:00"
+     "fecha": "2026-12-06T08:38:31+00:00"
     },
     {
      "id": "Nfa1d49a74a",
@@ -466,12 +490,12 @@
     }
    ],
    "errores": [],
-   "descartados_ia": 0,
-   "investigado": "2026-12-06T08:36:53+00:00",
-   "analisis_ia": "2026-12-06T08:36:53+00:00",
+   "descartados_ia": 1,
+   "investigado": "2026-12-06T08:43:26+00:00",
+   "analisis_ia": "2026-12-06T08:43:26+00:00",
    "modelo_ia": "gemini:gemini-flash-latest",
    "reutilizado": false,
-   "ultima_investigacion": "2026-12-06T08:36:53+00:00"
+   "ultima_investigacion": "2026-12-06T08:43:26+00:00"
   },
   {
    "ticker": "FMTY14",
@@ -771,7 +795,7 @@
      "id": "F",
      "nombre": "Yahoo Finance (no oficial): estadisticas y estados financieros resumidos",
      "url": "https://finance.yahoo.com/quote/FMTY14.MX",
-     "fecha": "2026-12-06T08:30:12+00:00"
+     "fecha": "2026-12-06T08:38:33+00:00"
     },
     {
      "id": "Nae7840d03d",
@@ -806,10 +830,10 @@
    ],
    "errores": [],
    "descartados_ia": 0,
-   "investigado": "2026-12-06T08:36:53+00:00",
+   "investigado": "2026-12-06T08:43:26+00:00",
    "analisis_ia": "2026-12-06T08:36:53+00:00",
    "modelo_ia": "gemini:gemini-flash-latest",
-   "reutilizado": false,
+   "reutilizado": true,
    "ultima_investigacion": "2026-12-06T08:36:53+00:00"
   },
   {
@@ -848,7 +872,7 @@
     "ultimo_dividendo_fecha": "2026-11-06"
    },
    "fundamentales": {
-    "pe": 4.83,
+    "pe": 4.82,
     "pe_futuro": 9.45,
     "pb": 0.45,
     "roe": 7.73,
@@ -914,7 +938,7 @@
      },
      {
       "tipo": "hecho",
-      "texto": "P/U 4.83; P/VL 0.45; ROE 7.73%; margen neto 52.52%; deuda/capital 50.79%.",
+      "texto": "P/U 4.82; P/VL 0.45; ROE 7.73%; margen neto 52.52%; deuda/capital 50.79%.",
       "fuentes": [
        "F"
       ],
@@ -923,7 +947,7 @@
      },
      {
       "tipo": "hecho",
-      "texto": "Fibra Shop muestra un múltiplo P/U de 4.83 y un P/VL bajo de 0.45 veces su valor contable.",
+      "texto": "Fibra Shop presenta un P/U de 4.82 y un P/VL de 0.45, cuyas distribuciones de FIBRA pueden contener reembolso de capital.",
       "fuentes": [
        "F"
       ],
@@ -932,7 +956,7 @@
      },
      {
       "tipo": "hecho",
-      "texto": "Tiene un ROE de 7.73%, margen operativo de 65.92% y una relación deuda a capital de 50.79%.",
+      "texto": "Registra un ROE de 7.73, un margen neto de 52.52 y una razón de deuda a capital de 50.79.",
       "fuentes": [
        "F"
       ],
@@ -940,10 +964,11 @@
       "agente": "fundamental"
      },
      {
-      "tipo": "opinion",
-      "texto": "El rendimiento por dividendo en 12 meses es de 6.45%, aunque en FIBRAs conviene considerar que los pagos pueden incluir reembolsos de capital.",
+      "tipo": "hecho",
+      "texto": "Su dividendo a 12 meses rinde 6.45% tras 4 pagos, con un flujo libre reportado de 3354170624.0.",
       "fuentes": [
-       "D"
+       "D",
+       "F"
       ],
       "origen": "ia",
       "agente": "fundamental"
@@ -968,13 +993,23 @@
       ],
       "origen": "datos",
       "agente": "riesgos"
+     },
+     {
+      "tipo": "opinion",
+      "texto": "Su liquidez es limitada frente a otros fideicomisos y un escenario adverso sería una menor afluencia en centros comerciales que afecte el cobro de rentas.",
+      "fuentes": [
+       "P",
+       "F"
+      ],
+      "origen": "ia",
+      "agente": "riesgos"
      }
     ]
    },
    "razones": [
     {
      "tipo": "hecho",
-     "texto": "Cotiza a un múltiplo P/VL de 0.45 y un P/U de 4.83, sin noticias reportadas en la plataforma.",
+     "texto": "Cotiza con un múltiplo P/U de 4.82 y una relación precio a valor en libros de 0.45.",
      "fuentes": [
       "F"
      ],
@@ -982,10 +1017,11 @@
      "agente": "coordinador"
     },
     {
-     "tipo": "opinion",
-     "texto": "Es un caso útil para estudiar valuaciones bajas respecto a valor en libros en centros comerciales.",
+     "tipo": "hecho",
+     "texto": "Ofrece un rendimiento de dividendo a doce meses de 6.45%, aunque su volumen promedio de veinte días es de 79374 títulos.",
      "fuentes": [
-      "F"
+      "D",
+      "P"
      ],
      "origen": "ia",
      "agente": "coordinador"
@@ -1019,16 +1055,16 @@
      "id": "F",
      "nombre": "Yahoo Finance (no oficial): estadisticas y estados financieros resumidos",
      "url": "https://finance.yahoo.com/quote/FSHOP13.MX",
-     "fecha": "2026-12-06T08:30:13+00:00"
+     "fecha": "2026-12-06T08:38:34+00:00"
     }
    ],
    "errores": [],
-   "descartados_ia": 0,
-   "investigado": "2026-12-06T08:36:53+00:00",
-   "analisis_ia": "2026-12-06T08:36:53+00:00",
+   "descartados_ia": 1,
+   "investigado": "2026-12-06T08:43:26+00:00",
+   "analisis_ia": "2026-12-06T08:43:26+00:00",
    "modelo_ia": "gemini:gemini-flash-latest",
    "reutilizado": false,
-   "ultima_investigacion": "2026-12-06T08:36:53+00:00"
+   "ultima_investigacion": "2026-12-06T08:43:26+00:00"
   },
   {
    "ticker": "DANHOS13",
@@ -1238,15 +1274,15 @@
      "id": "F",
      "nombre": "Yahoo Finance (no oficial): estadisticas y estados financieros resumidos",
      "url": "https://finance.yahoo.com/quote/DANHOS13.MX",
-     "fecha": "2026-12-06T08:30:14+00:00"
+     "fecha": "2026-12-06T08:38:36+00:00"
     }
    ],
    "errores": [],
    "descartados_ia": 0,
-   "investigado": "2026-12-06T08:36:53+00:00",
+   "investigado": "2026-12-06T08:43:26+00:00",
    "analisis_ia": "2026-12-06T08:36:53+00:00",
    "modelo_ia": "gemini:gemini-flash-latest",
-   "reutilizado": false,
+   "reutilizado": true,
    "ultima_investigacion": "2026-12-06T08:36:53+00:00"
   },
   {
@@ -1509,7 +1545,7 @@
      "id": "F",
      "nombre": "Yahoo Finance (no oficial): estadisticas y estados financieros resumidos",
      "url": "https://finance.yahoo.com/quote/NEXT25.MX",
-     "fecha": "2026-12-06T08:30:15+00:00"
+     "fecha": "2026-12-06T08:38:37+00:00"
     },
     {
      "id": "Nce6d033725",
@@ -1526,10 +1562,10 @@
    ],
    "errores": [],
    "descartados_ia": 0,
-   "investigado": "2026-12-06T08:36:53+00:00",
+   "investigado": "2026-12-06T08:43:26+00:00",
    "analisis_ia": "2026-12-06T08:36:53+00:00",
    "modelo_ia": "gemini:gemini-flash-latest",
-   "reutilizado": false,
+   "reutilizado": true,
    "ultima_investigacion": "2026-12-06T08:36:53+00:00"
   },
   {
@@ -1828,7 +1864,7 @@
      "id": "F",
      "nombre": "Yahoo Finance (no oficial): estadisticas y estados financieros resumidos",
      "url": "https://finance.yahoo.com/quote/BBAJIOO.MX",
-     "fecha": "2026-12-06T08:30:16+00:00"
+     "fecha": "2026-12-06T08:38:38+00:00"
     },
     {
      "id": "Nac78cfc2ba",
@@ -1863,10 +1899,10 @@
    ],
    "errores": [],
    "descartados_ia": 0,
-   "investigado": "2026-12-06T08:36:53+00:00",
+   "investigado": "2026-12-06T08:43:26+00:00",
    "analisis_ia": "2026-12-06T08:36:53+00:00",
    "modelo_ia": "gemini:gemini-flash-latest",
-   "reutilizado": false,
+   "reutilizado": true,
    "ultima_investigacion": "2026-12-06T08:36:53+00:00"
   },
   {
@@ -2157,7 +2193,7 @@
      "id": "F",
      "nombre": "Yahoo Finance (no oficial): estadisticas y estados financieros resumidos",
      "url": "https://finance.yahoo.com/quote/WALMEX.MX",
-     "fecha": "2026-12-06T08:30:17+00:00"
+     "fecha": "2026-12-06T08:38:40+00:00"
     },
     {
      "id": "N313b9be7b2",
@@ -2192,10 +2228,10 @@
    ],
    "errores": [],
    "descartados_ia": 0,
-   "investigado": "2026-12-06T08:36:53+00:00",
+   "investigado": "2026-12-06T08:43:26+00:00",
    "analisis_ia": "2026-12-06T08:36:53+00:00",
    "modelo_ia": "gemini:gemini-flash-latest",
-   "reutilizado": false,
+   "reutilizado": true,
    "ultima_investigacion": "2026-12-06T08:36:53+00:00"
   },
   {
@@ -2439,7 +2475,7 @@
      "id": "F",
      "nombre": "Yahoo Finance (no oficial): estadisticas y estados financieros resumidos",
      "url": "https://finance.yahoo.com/quote/KIMBERA.MX",
-     "fecha": "2026-12-06T08:30:18+00:00"
+     "fecha": "2026-12-06T08:38:41+00:00"
     },
     {
      "id": "N77e1c07c29",
@@ -2450,10 +2486,10 @@
    ],
    "errores": [],
    "descartados_ia": 0,
-   "investigado": "2026-12-06T08:36:53+00:00",
+   "investigado": "2026-12-06T08:43:26+00:00",
    "analisis_ia": "2026-12-06T08:36:53+00:00",
    "modelo_ia": "gemini:gemini-flash-latest",
-   "reutilizado": false,
+   "reutilizado": true,
    "ultima_investigacion": "2026-12-06T08:36:53+00:00"
   },
   {
@@ -2527,18 +2563,18 @@
      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE40RGgzUHpUZnpxTGkxa0JZN1YwdzR4eTNmeVhwV2l3blNOc19tTUs5d1BWcFNEQjdwSHVjZ0doMXUycHQxM2VFdVJmVmJHbzdPMWZQUHNsc2ZpM2lhLU9qWm1vMnk0Zw?oc=5"
     },
     {
+     "id": "N5f52648a39",
+     "titulo": "Cumbre Sheinbaum-Slim",
+     "medio": "Periodismo digital",
+     "publicado": "2026-12-03T15:38:54+00:00",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0yYlhUMXlnLVZlSXJYQTdBRWRQLVFjVW1oY1RibnRHSG9Ebmtmc3hINnBXTktMYzFCN01yZlJGdGd4UTNzdjFYc2RGMkM4bVFtSk1SV1BvWG1welkxRTVwNUFBMA?oc=5"
+    },
+    {
      "id": "N84af064ab0",
      "titulo": "Sheinbaum se reúne con Carlos Slim en Palacio Nacional",
      "medio": "XEVT",
      "publicado": "2026-12-03T04:52:37+00:00",
      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONmxodU94OWg5bUItUUFsTlJIbXBxMmYzX3BLYkFkMnp0V1RldU5rSDJMLUtjOElQX2UzQ081SzR5SERYV1U4UnY4VzZ6YlAwd2U3OEsyYlJVS3dobGlfLUwzZ0R4N3VtS1U3YlBuM1EzZWI1dFo0ZmpXSl9RRS1Uangtc2xBaVZOdUhrVXU5RUtXMFJFT1E?oc=5"
-    },
-    {
-     "id": "N9b0e941735",
-     "titulo": "Sheinbaum se reúne durante tres horas con Carlos Slim en Palacio Nacional",
-     "medio": "https://www.elexpres.com/",
-     "publicado": "2026-12-03T03:31:00+00:00",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBmaHltbk03dVZzSEREYWRZSzZYYlR5TUZhejhmZ3VxNmtXV1B6cHNXeDI0SGdYZWRfWENIVFZucjQwSXoyUE5PQnRvb0pwM2ZjZ3c1dTNhdnFiTmZSMEE?oc=5"
     }
    ],
    "tipo_cambio": null,
@@ -2603,7 +2639,7 @@
      },
      {
       "tipo": "hecho",
-      "texto": "América Móvil cotiza con un múltiplo P/U de 15.91 y un P/VL de 3.59.",
+      "texto": "América Móvil cotiza con un múltiplo P/U de 15.91 y un valor P/VL de 3.59.",
       "fuentes": [
        "F"
       ],
@@ -2612,7 +2648,7 @@
      },
      {
       "tipo": "hecho",
-      "texto": "Registra un ROE de 20.98%, margen neto de 9.36% y una razón deuda sobre capital de 150.39%.",
+      "texto": "Muestra un ROE de 20.98 y margen neto de 9.36, con una deuda a capital de 150.39.",
       "fuentes": [
        "F"
       ],
@@ -2621,7 +2657,7 @@
      },
      {
       "tipo": "opinion",
-      "texto": "El dividendo a 12 meses ofrece un rendimiento modesto de 2.23% respaldado por un flujo libre de 166,892,290,048.0 pesos.",
+      "texto": "Su rendimiento por dividendo a 12 meses es de 2.23%, sustentado por un amplio flujo libre de 166892290048.0.",
       "fuentes": [
        "D",
        "F"
@@ -2657,24 +2693,6 @@
       ],
       "origen": "datos",
       "agente": "noticias"
-     },
-     {
-      "tipo": "hecho",
-      "texto": "Infobae reportó el 2026-12-04T19:54:00+00:00 (N62396f62bd) que Carlos Slim se ubicó en el puesto 14 del listado de multimillonarios.",
-      "fuentes": [
-       "N62396f62bd"
-      ],
-      "origen": "ia",
-      "agente": "noticias"
-     },
-     {
-      "tipo": "opinion",
-      "texto": "Opino que las noticias sobre el patrimonio personal de su principal accionista no representan cambios operativos en los servicios de América Móvil.",
-      "fuentes": [
-       "N62396f62bd"
-      ],
-      "origen": "ia",
-      "agente": "noticias"
      }
     ],
     "riesgos": [
@@ -2695,13 +2713,31 @@
       ],
       "origen": "datos",
       "agente": "riesgos"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Muestra una volatilidad anual de 25.3%, una caída máxima a un año de -20.7% y un importe promedio a 20 días de 1064250702 MXN.",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "ia",
+      "agente": "riesgos"
+     },
+     {
+      "tipo": "opinion",
+      "texto": "Su nivel de deuda a capital de 150.39 expone a la empresa al riesgo de mayores costos financieros en un escenario de condiciones crediticias adversas.",
+      "fuentes": [
+       "F"
+      ],
+      "origen": "ia",
+      "agente": "riesgos"
      }
     ]
    },
    "razones": [
     {
      "tipo": "hecho",
-     "texto": "Generó un flujo libre de efectivo de 166,892,290,048.0 pesos con un crecimiento en ingresos de 7.6%.",
+     "texto": "Genera un flujo libre de 166892290048.0 y mantiene un retorno sobre capital de 20.98.",
      "fuentes": [
       "F"
      ],
@@ -2710,9 +2746,8 @@
     },
     {
      "tipo": "opinion",
-     "texto": "Su alta liquidez bursátil y escala internacional la vuelven adecuada para analizar compañías maduras de telecomunicaciones.",
+     "texto": "Conviene monitorear con cautela su apalancamiento, dado que su razón de deuda a capital se ubica en 150.39.",
      "fuentes": [
-      "P",
       "F"
      ],
      "origen": "ia",
@@ -2744,7 +2779,7 @@
      "id": "F",
      "nombre": "Yahoo Finance (no oficial): estadisticas y estados financieros resumidos",
      "url": "https://finance.yahoo.com/quote/AMXB.MX",
-     "fecha": "2026-12-06T08:30:19+00:00"
+     "fecha": "2026-12-06T08:38:43+00:00"
     },
     {
      "id": "N62396f62bd",
@@ -2765,25 +2800,25 @@
      "fecha": "2026-12-03T23:33:51+00:00"
     },
     {
+     "id": "N5f52648a39",
+     "nombre": "Periodismo digital (via Google News)",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0yYlhUMXlnLVZlSXJYQTdBRWRQLVFjVW1oY1RibnRHSG9Ebmtmc3hINnBXTktMYzFCN01yZlJGdGd4UTNzdjFYc2RGMkM4bVFtSk1SV1BvWG1welkxRTVwNUFBMA?oc=5",
+     "fecha": "2026-12-03T15:38:54+00:00"
+    },
+    {
      "id": "N84af064ab0",
      "nombre": "XEVT (via Google News)",
      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONmxodU94OWg5bUItUUFsTlJIbXBxMmYzX3BLYkFkMnp0V1RldU5rSDJMLUtjOElQX2UzQ081SzR5SERYV1U4UnY4VzZ6YlAwd2U3OEsyYlJVS3dobGlfLUwzZ0R4N3VtS1U3YlBuM1EzZWI1dFo0ZmpXSl9RRS1Uangtc2xBaVZOdUhrVXU5RUtXMFJFT1E?oc=5",
      "fecha": "2026-12-03T04:52:37+00:00"
-    },
-    {
-     "id": "N9b0e941735",
-     "nombre": "https://www.elexpres.com/ (via Google News)",
-     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBmaHltbk03dVZzSEREYWRZSzZYYlR5TUZhejhmZ3VxNmtXV1B6cHNXeDI0SGdYZWRfWENIVFZucjQwSXoyUE5PQnRvb0pwM2ZjZ3c1dTNhdnFiTmZSMEE?oc=5",
-     "fecha": "2026-12-03T03:31:00+00:00"
     }
    ],
    "errores": [],
    "descartados_ia": 0,
-   "investigado": "2026-12-06T08:36:53+00:00",
-   "analisis_ia": "2026-12-06T08:36:53+00:00",
+   "investigado": "2026-12-06T08:43:26+00:00",
+   "analisis_ia": "2026-12-06T08:43:26+00:00",
    "modelo_ia": "gemini:gemini-flash-latest",
    "reutilizado": false,
-   "ultima_investigacion": "2026-12-06T08:36:53+00:00"
+   "ultima_investigacion": "2026-12-06T08:43:26+00:00"
   },
   {
    "ticker": "MEGACPO",
@@ -3033,7 +3068,7 @@
      "id": "F",
      "nombre": "Yahoo Finance (no oficial): estadisticas y estados financieros resumidos",
      "url": "https://finance.yahoo.com/quote/MEGACPO.MX",
-     "fecha": "2026-12-06T08:30:20+00:00"
+     "fecha": "2026-12-06T08:38:44+00:00"
     },
     {
      "id": "Ne76fabd764",
@@ -3050,10 +3085,10 @@
    ],
    "errores": [],
    "descartados_ia": 0,
-   "investigado": "2026-12-06T08:36:53+00:00",
+   "investigado": "2026-12-06T08:43:26+00:00",
    "analisis_ia": "2026-12-06T08:36:53+00:00",
    "modelo_ia": "gemini:gemini-flash-latest",
-   "reutilizado": false,
+   "reutilizado": true,
    "ultima_investigacion": "2026-12-06T08:36:53+00:00"
   },
   {
@@ -3344,7 +3379,7 @@
      "id": "F",
      "nombre": "Yahoo Finance (no oficial): estadisticas y estados financieros resumidos",
      "url": "https://finance.yahoo.com/quote/CEMEXCPO.MX",
-     "fecha": "2026-12-06T08:30:22+00:00"
+     "fecha": "2026-12-06T08:38:46+00:00"
     },
     {
      "id": "N4daf0a6255",
@@ -3379,10 +3414,10 @@
    ],
    "errores": [],
    "descartados_ia": 0,
-   "investigado": "2026-12-06T08:36:53+00:00",
+   "investigado": "2026-12-06T08:43:26+00:00",
    "analisis_ia": "2026-12-06T08:36:53+00:00",
    "modelo_ia": "gemini:gemini-flash-latest",
-   "reutilizado": false,
+   "reutilizado": true,
    "ultima_investigacion": "2026-12-06T08:36:53+00:00"
   },
   {
@@ -3463,11 +3498,11 @@
      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNVZocVRIY184MktnajNfYzcwTkpjUXhiNjZOREJPY3dDM3R2Wm9DU1Bpa1JJQjFDWGlSSWZDX1d0NGtjMU10SlpjSjQ3dkhYWThuX21pMjNwbEJQS3BheGpzS1lZVExJUWVzNUFmTEpQTzU1TFJ6WmV2TGkxTkZVVkVoNmRDZjBGcEhsd184cGZmVW1CUWxN?oc=5"
     },
     {
-     "id": "Ncdd8b86770",
-     "titulo": "Interest paid de Corporacion Inmobiliaria Vesta S.A.B. de C.V. Sponsored ADR – DUS:K9E",
+     "id": "Nefb5d4ff3b",
+     "titulo": "Activos totales de Corporacion Inmobiliaria Vesta S.A.B. de C.V. Sponsored ADR – DUS:K9E",
      "medio": "TradingView",
-     "publicado": "2026-12-02T18:58:00+00:00",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZ2FZbzI2azIxU3ZRTGNZVkNxalptek9wWUpiM0JBTDNfeWZPNmV0Rl9RLXRGdDE5MV84ODFyTTlzOXZBT0dXQ1pnN3l0Z1JGVDZ2dXRMd3F4ZjBJSVFwSDFfWWU4V1pNenJpMHkzNkZJeWlmeVFPQkFrQmFIQ0lwdWQ3dHBNaU1MSFpj?oc=5"
+     "publicado": "2026-12-02T19:12:14+00:00",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaDdZMmE5aE12SEZYX3RCVnoyVnRtbEk5cmRQNlV1cnJEZW00cF9ERE11X2cwWUpFNS1pRVA0enVhWVM3cXFkTjhCMTF2UTFWY01KWkxrZndjb19ZUjhyQmpqYXdUcURhU2oyN3dyb3M1SU9lQzh2UzFCTzZpMnJ1bnJEd2ttVFN6?oc=5"
     }
    ],
    "tipo_cambio": null,
@@ -3531,17 +3566,8 @@
       "agente": "fundamental"
      },
      {
-      "tipo": "hecho",
-      "texto": "Corporación Inmobiliaria Vesta cotiza a un múltiplo P/U de 7.2 y un P/VL de 1.07.",
-      "fuentes": [
-       "F"
-      ],
-      "origen": "ia",
-      "agente": "fundamental"
-     },
-     {
-      "tipo": "hecho",
-      "texto": "Muestra un ROE de 16.72%, margen operativo de 75.01% y una estructura de deuda/capital moderada de 32.91%.",
+      "tipo": "opinion",
+      "texto": "Vesta cotiza a una valuación moderada con un P/U de 7.2 y un P/VL de 1.07.",
       "fuentes": [
        "F"
       ],
@@ -3550,7 +3576,16 @@
      },
      {
       "tipo": "opinion",
-      "texto": "El rendimiento por dividendo a 12 meses se ubica en 2.32%, respaldado por un flujo libre reportado de 156,419,952.0 pesos.",
+      "texto": "Su rentabilidad destaca con ROE de 16.72 y margen neto de 156.67, manteniendo una deuda a capital de 32.91.",
+      "fuentes": [
+       "F"
+      ],
+      "origen": "ia",
+      "agente": "fundamental"
+     },
+     {
+      "tipo": "opinion",
+      "texto": "Paga un dividendo con rendimiento de 2.32% a 12 meses, respaldado por un flujo libre de 156419952.0.",
       "fuentes": [
        "D",
        "F"
@@ -3586,24 +3621,6 @@
       ],
       "origen": "datos",
       "agente": "noticias"
-     },
-     {
-      "tipo": "hecho",
-      "texto": "MarketBeat reportó el 2026-12-03T08:00:00+00:00 (Ndcd5a32020) sobre la actividad de transacciones de personas internas en Vesta durante 2026.",
-      "fuentes": [
-       "Ndcd5a32020"
-      ],
-      "origen": "ia",
-      "agente": "noticias"
-     },
-     {
-      "tipo": "opinion",
-      "texto": "A mi juicio, revisar las operaciones internas permite a los inversionistas observar el nivel de confianza de los directivos en la firma.",
-      "fuentes": [
-       "Ndcd5a32020"
-      ],
-      "origen": "ia",
-      "agente": "noticias"
      }
     ],
     "riesgos": [
@@ -3624,13 +3641,31 @@
       ],
       "origen": "datos",
       "agente": "riesgos"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Tiene una volatilidad anual de 20.5%, una caída máxima en el año de -11.0% y un importe promedio a 20 días de 280874922 MXN.",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "ia",
+      "agente": "riesgos"
+     },
+     {
+      "tipo": "opinion",
+      "texto": "Un escenario negativo plausible sería una menor demanda de espacios industriales ante una desaceleración económica que disminuya sus contratos de arrendamiento.",
+      "fuentes": [
+       "F"
+      ],
+      "origen": "ia",
+      "agente": "riesgos"
      }
     ]
    },
    "razones": [
     {
      "tipo": "hecho",
-     "texto": "Opera con un P/U de 7.2, margen operativo de 75.01% y endeudamiento sobre capital de 32.91%.",
+     "texto": "Registra un margen neto de 156.67, un ROE de 16.72 y un múltiplo P/U de 7.2.",
      "fuentes": [
       "F"
      ],
@@ -3638,10 +3673,9 @@
      "agente": "coordinador"
     },
     {
-     "tipo": "opinion",
-     "texto": "Su cotización cerca de su máximo anual al 95.0% facilita analizar el dinamismo del sector industrial.",
+     "tipo": "hecho",
+     "texto": "Mantiene una posición financiera con un nivel de deuda sobre capital moderado de 32.91.",
      "fuentes": [
-      "P",
       "F"
      ],
      "origen": "ia",
@@ -3673,7 +3707,7 @@
      "id": "F",
      "nombre": "Yahoo Finance (no oficial): estadisticas y estados financieros resumidos",
      "url": "https://finance.yahoo.com/quote/VESTA.MX",
-     "fecha": "2026-12-06T08:30:23+00:00"
+     "fecha": "2026-12-06T08:38:47+00:00"
     },
     {
      "id": "Ndcd5a32020",
@@ -3700,19 +3734,19 @@
      "fecha": "2026-12-02T20:04:25+00:00"
     },
     {
-     "id": "Ncdd8b86770",
+     "id": "Nefb5d4ff3b",
      "nombre": "TradingView (via Google News)",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZ2FZbzI2azIxU3ZRTGNZVkNxalptek9wWUpiM0JBTDNfeWZPNmV0Rl9RLXRGdDE5MV84ODFyTTlzOXZBT0dXQ1pnN3l0Z1JGVDZ2dXRMd3F4ZjBJSVFwSDFfWWU4V1pNenJpMHkzNkZJeWlmeVFPQkFrQmFIQ0lwdWQ3dHBNaU1MSFpj?oc=5",
-     "fecha": "2026-12-02T18:58:00+00:00"
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaDdZMmE5aE12SEZYX3RCVnoyVnRtbEk5cmRQNlV1cnJEZW00cF9ERE11X2cwWUpFNS1pRVA0enVhWVM3cXFkTjhCMTF2UTFWY01KWkxrZndjb19ZUjhyQmpqYXdUcURhU2oyN3dyb3M1SU9lQzh2UzFCTzZpMnJ1bnJEd2ttVFN6?oc=5",
+     "fecha": "2026-12-02T19:12:14+00:00"
     }
    ],
    "errores": [],
    "descartados_ia": 0,
-   "investigado": "2026-12-06T08:36:53+00:00",
-   "analisis_ia": "2026-12-06T08:36:53+00:00",
+   "investigado": "2026-12-06T08:43:26+00:00",
+   "analisis_ia": "2026-12-06T08:43:26+00:00",
    "modelo_ia": "gemini:gemini-flash-latest",
    "reutilizado": false,
-   "ultima_investigacion": "2026-12-06T08:36:53+00:00"
+   "ultima_investigacion": "2026-12-06T08:43:26+00:00"
   },
   {
    "ticker": "NAFTRAC",
@@ -3992,7 +4026,7 @@
      "id": "F",
      "nombre": "Yahoo Finance (no oficial): estadisticas y estados financieros resumidos",
      "url": "https://finance.yahoo.com/quote/NAFTRACISHRS.MX",
-     "fecha": "2026-12-06T08:30:24+00:00"
+     "fecha": "2026-12-06T08:38:49+00:00"
     },
     {
      "id": "N98c718ee43",
@@ -4027,10 +4061,10 @@
    ],
    "errores": [],
    "descartados_ia": 0,
-   "investigado": "2026-12-06T08:36:53+00:00",
+   "investigado": "2026-12-06T08:43:26+00:00",
    "analisis_ia": "2026-12-06T08:36:53+00:00",
    "modelo_ia": "gemini:gemini-flash-latest",
-   "reutilizado": false,
+   "reutilizado": true,
    "ultima_investigacion": "2026-12-06T08:36:53+00:00"
   },
   {
@@ -4069,7 +4103,7 @@
     "ultimo_dividendo_fecha": "2026-09-23"
    },
    "fundamentales": {
-    "pe": 19.21,
+    "pe": 19.26,
     "pe_futuro": null,
     "pb": null,
     "roe": null,
@@ -4154,7 +4188,7 @@
      },
      {
       "tipo": "hecho",
-      "texto": "P/U 19.21.",
+      "texto": "P/U 19.26.",
       "fuentes": [
        "F"
       ],
@@ -4163,7 +4197,7 @@
      },
      {
       "tipo": "hecho",
-      "texto": "El ETF cotiza a un P/U de 19.21, mientras que métricas como P/VL, ROE, márgenes y deuda no aplican o no están disponibles.",
+      "texto": "SCHD cotiza con un P/U de 19.26, pero no reporta dato de P/VL en sus fundamentales.",
       "fuentes": [
        "F"
       ],
@@ -4171,8 +4205,17 @@
       "agente": "fundamental"
      },
      {
-      "tipo": "opinion",
-      "texto": "Otorga un rendimiento por dividendo de 2.95% a través de 4 pagos anuales generados por su cartera de acciones de dividendos.",
+      "tipo": "hecho",
+      "texto": "Al ser un ETF, faltan sus métricas de ROE, márgenes operativos y niveles de deuda en los datos provistos.",
+      "fuentes": [
+       "F"
+      ],
+      "origen": "ia",
+      "agente": "fundamental"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Ofrece un rendimiento por dividendo a 12 meses de 2.95% distribuido a lo largo de 4 pagos.",
       "fuentes": [
        "D"
       ],
@@ -4197,24 +4240,6 @@
        "Ne8083e9023"
       ],
       "origen": "datos",
-      "agente": "noticias"
-     },
-     {
-      "tipo": "hecho",
-      "texto": "TradingView destacó el 2026-12-01T15:50:14+00:00 (Nff7e8c7309) que SCHD se encuentra cerca de su máximo histórico ante mayores flujos de inversión.",
-      "fuentes": [
-       "Nff7e8c7309"
-      ],
-      "origen": "ia",
-      "agente": "noticias"
-     },
-     {
-      "tipo": "opinion",
-      "texto": "Considero que la estrategia centrada en dividendos sigue captando interés entre participantes del mercado que buscan flujos estables.",
-      "fuentes": [
-       "Nff7e8c7309"
-      ],
-      "origen": "ia",
       "agente": "noticias"
      }
     ],
@@ -4254,15 +4279,45 @@
       ],
       "origen": "datos",
       "agente": "riesgos"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Cotiza en USD con tipo de cambio de 19.753, volatilidad de 12.0%, caída máxima de -7.6%, importe de 972276884 y correlación de 0.71 con VYM.",
+      "fuentes": [
+       "P",
+       "FX"
+      ],
+      "origen": "ia",
+      "agente": "riesgos"
+     },
+     {
+      "tipo": "opinion",
+      "texto": "Invertir en dólares implica riesgo si el peso se aprecia, mientras que un escenario negativo implicaría recortes en dividendos de sus empresas componentes.",
+      "fuentes": [
+       "FX",
+       "P"
+      ],
+      "origen": "ia",
+      "agente": "riesgos"
      }
     ]
    },
    "razones": [
     {
-     "tipo": "opinion",
-     "texto": "Facilita comprender cómo funcionan los fondos indexados a empresas de dividendos en el mercado estadounidense.",
+     "tipo": "hecho",
+     "texto": "Cotiza en dólares con un tipo de cambio de 19.753 y rinde 2.95% por dividendos a doce meses.",
      "fuentes": [
+      "FX",
       "D"
+     ],
+     "origen": "ia",
+     "agente": "coordinador"
+    },
+    {
+     "tipo": "hecho",
+     "texto": "Al tratarse de un ETF, sus métricas de valor en libros, ROE, márgenes y deuda no están disponibles.",
+     "fuentes": [
+      "F"
      ],
      "origen": "ia",
      "agente": "coordinador"
@@ -4293,7 +4348,7 @@
      "id": "F",
      "nombre": "Yahoo Finance (no oficial): estadisticas y estados financieros resumidos",
      "url": "https://finance.yahoo.com/quote/SCHD",
-     "fecha": "2026-12-06T08:30:25+00:00"
+     "fecha": "2026-12-06T08:38:50+00:00"
     },
     {
      "id": "Nff7e8c7309",
@@ -4315,12 +4370,12 @@
     }
    ],
    "errores": [],
-   "descartados_ia": 1,
-   "investigado": "2026-12-06T08:36:53+00:00",
-   "analisis_ia": "2026-12-06T08:36:53+00:00",
+   "descartados_ia": 0,
+   "investigado": "2026-12-06T08:43:26+00:00",
+   "analisis_ia": "2026-12-06T08:43:26+00:00",
    "modelo_ia": "gemini:gemini-flash-latest",
    "reutilizado": false,
-   "ultima_investigacion": "2026-12-06T08:36:53+00:00"
+   "ultima_investigacion": "2026-12-06T08:43:26+00:00"
   },
   {
    "ticker": "VYM",
@@ -4370,15 +4425,7 @@
     "ingresos": null,
     "beta": null
    },
-   "noticias": [
-    {
-     "id": "N592a611d01",
-     "titulo": "Precio de acciones, noticias, cotización e historial de Vanguard High Dividend Yield Index Fund ETF Shares (VYM.MX)",
-     "medio": "Yahoo",
-     "publicado": "2026-12-01T19:28:04+00:00",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9oVmlkUVN1dUpWUm9FV29MZGRxX2J5akNWVGEwa0FpUFF4RE9NLTNWY3dCWVhtSVhUM1hEemFRRERHUGtkOUZvNy12RnZkZzdhOWctMA?oc=5"
-    }
-   ],
+   "noticias": [],
    "tipo_cambio": {
     "usd_mxn": 19.753,
     "as_of": "2026-12-04T22:29:29+00:00",
@@ -4445,7 +4492,7 @@
      },
      {
       "tipo": "hecho",
-      "texto": "VYM registra un múltiplo P/U de 19.49, sin datos reportados de P/VL, rentabilidad ROE ni deuda en la base.",
+      "texto": "VYM presenta un P/U de 19.49, mientras que su valor P/VL aparece como dato no disponible.",
       "fuentes": [
        "F"
       ],
@@ -4453,8 +4500,17 @@
       "agente": "fundamental"
      },
      {
-      "tipo": "opinion",
-      "texto": "Presenta un rendimiento por dividendo de 2.28% en 4 pagos al año, respaldado colectivamente por las emisoras de alto dividendo que contiene.",
+      "tipo": "hecho",
+      "texto": "Los datos de ROE, márgenes de ganancia y deuda sobre capital no vienen reportados para este ETF.",
+      "fuentes": [
+       "F"
+      ],
+      "origen": "ia",
+      "agente": "fundamental"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Su rendimiento por dividendo a 12 meses se sitúa en 2.28% mediante 4 pagos efectuados.",
       "fuentes": [
        "D"
       ],
@@ -4462,35 +4518,7 @@
       "agente": "fundamental"
      }
     ],
-    "noticias": [
-     {
-      "tipo": "hecho",
-      "texto": "Yahoo (2026-12-01): Precio de acciones, noticias, cotización e historial de Vanguard High Dividend Yield Index Fund ETF Shares (VYM.MX)",
-      "fuentes": [
-       "N592a611d01"
-      ],
-      "origen": "datos",
-      "agente": "noticias"
-     },
-     {
-      "tipo": "hecho",
-      "texto": "Yahoo publicó el 2026-12-01T19:28:04+00:00 (N592a611d01) el resumen de cotización y datos históricos del ETF VYM.MX.",
-      "fuentes": [
-       "N592a611d01"
-      ],
-      "origen": "ia",
-      "agente": "noticias"
-     },
-     {
-      "tipo": "opinion",
-      "texto": "A mi parecer, este contenido es una actualización rutinaria de precios sin noticias corporativas que modifiquen su estructura.",
-      "fuentes": [
-       "N592a611d01"
-      ],
-      "origen": "ia",
-      "agente": "noticias"
-     }
-    ],
+    "noticias": [],
     "riesgos": [
      {
       "tipo": "hecho",
@@ -4527,25 +4555,45 @@
       ],
       "origen": "datos",
       "agente": "riesgos"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Registra cotización en USD a tipo de cambio de 19.753, volatilidad de 11.3%, caída máxima de -7.9%, importe de 199864041 y correlación de 0.71 con SCHD.",
+      "fuentes": [
+       "P",
+       "FX"
+      ],
+      "origen": "ia",
+      "agente": "riesgos"
+     },
+     {
+      "tipo": "opinion",
+      "texto": "Enfrenta riesgo cambiario por fluctuaciones del dólar frente al peso, además de posibles caídas si el entorno económico presiona a la baja los dividendos pagados.",
+      "fuentes": [
+       "FX",
+       "D"
+      ],
+      "origen": "ia",
+      "agente": "riesgos"
      }
     ]
    },
    "razones": [
     {
      "tipo": "hecho",
-     "texto": "Distribuyó 3.676 dólares por título en 12 meses y cotiza con un múltiplo P/U de 19.49.",
+     "texto": "Muestra un rendimiento por dividendo a doce meses de 2.28% y una correlación de 0.71 con el ETF SCHD.",
      "fuentes": [
       "D",
-      "F"
+      "P"
      ],
      "origen": "ia",
      "agente": "coordinador"
     },
     {
-     "tipo": "opinion",
-     "texto": "Es práctico para comparar estrategias de dividendos de alto rendimiento frente a índices locales.",
+     "tipo": "hecho",
+     "texto": "Presenta un múltiplo P/U de 19.49, pero carece de datos individuales de balance como deuda o rentabilidad financiera.",
      "fuentes": [
-      "D"
+      "F"
      ],
      "origen": "ia",
      "agente": "coordinador"
@@ -4554,11 +4602,14 @@
    "confianza": {
     "nivel": "media",
     "motivos": [
-     "faltan fundamentales en la fuente gratuita"
+     "faltan fundamentales en la fuente gratuita",
+     "sin noticias recientes"
     ],
     "ia": "media"
    },
-   "limitaciones": [],
+   "limitaciones": [
+    "Sin noticias en los ultimos 10 dias en Google News."
+   ],
    "fuentes": [
     {
      "id": "P",
@@ -4576,13 +4627,7 @@
      "id": "F",
      "nombre": "Yahoo Finance (no oficial): estadisticas y estados financieros resumidos",
      "url": "https://finance.yahoo.com/quote/VYM",
-     "fecha": "2026-12-06T08:30:26+00:00"
-    },
-    {
-     "id": "N592a611d01",
-     "nombre": "Yahoo (via Google News)",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9oVmlkUVN1dUpWUm9FV29MZGRxX2J5akNWVGEwa0FpUFF4RE9NLTNWY3dCWVhtSVhUM1hEemFRRERHUGtkOUZvNy12RnZkZzdhOWctMA?oc=5",
-     "fecha": "2026-12-01T19:28:04+00:00"
+     "fecha": "2026-12-06T08:38:51+00:00"
     },
     {
      "id": "FX",
@@ -4593,11 +4638,11 @@
    ],
    "errores": [],
    "descartados_ia": 0,
-   "investigado": "2026-12-06T08:36:53+00:00",
-   "analisis_ia": "2026-12-06T08:36:53+00:00",
+   "investigado": "2026-12-06T08:43:26+00:00",
+   "analisis_ia": "2026-12-06T08:43:26+00:00",
    "modelo_ia": "gemini:gemini-flash-latest",
    "reutilizado": false,
-   "ultima_investigacion": "2026-12-06T08:36:53+00:00"
+   "ultima_investigacion": "2026-12-06T08:43:26+00:00"
   },
   {
    "ticker": "KO",
@@ -4899,7 +4944,7 @@
      "id": "F",
      "nombre": "Yahoo Finance (no oficial): estadisticas y estados financieros resumidos",
      "url": "https://finance.yahoo.com/quote/KO",
-     "fecha": "2026-12-06T08:30:27+00:00"
+     "fecha": "2026-12-06T08:38:53+00:00"
     },
     {
      "id": "N18c6087192",
@@ -4940,10 +4985,10 @@
    ],
    "errores": [],
    "descartados_ia": 0,
-   "investigado": "2026-12-06T08:36:53+00:00",
+   "investigado": "2026-12-06T08:43:26+00:00",
    "analisis_ia": "2026-12-06T08:36:53+00:00",
    "modelo_ia": "gemini:gemini-flash-latest",
-   "reutilizado": false,
+   "reutilizado": true,
    "ultima_investigacion": "2026-12-06T08:36:53+00:00"
   },
   {
@@ -4983,7 +5028,7 @@
    },
    "fundamentales": {
     "pe": 41.27,
-    "pe_futuro": 38.8,
+    "pe_futuro": 38.01,
     "pb": 1.45,
     "roe": 3.48,
     "margen_neto": 21.81,
@@ -5001,13 +5046,6 @@
      "medio": "TIKR.com",
      "publicado": "2026-12-05T23:07:02+00:00",
      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPSElhVHE1dEdxWnBMR2k3QkZkNUNnOV93TUN5X0E0SXZTS01VWjF6d1ZmNk56OXZtSzFzOFpsVEVrN2tmRWVBcVZFRGpNTTNfcXNjeTRtRXc3eV9YeFA4ZlBqOWttbHNUUWlodE4yV3RzVWZDQkdtNUFUWVQxNnZQSUIwOS1CQ0R0aEY3bDJJSFk5ckEtSnBxV25ZYzRCcVlEaDJ2M2VLV2tTUjVycXlFWlBQM2ItZVRKQ3kyTGM3S1p2c0ZrRFZOZzM2TUNWQmdIdG9wdFVfZjJ0Zi1sMnhBTnFROUlsb2tRZVZ1d1prTQ?oc=5"
-    },
-    {
-     "id": "Nfdb2188964",
-     "titulo": "Rendimiento y precio del bono US756109CQ54: BONDSCOM:US756109CQ54",
-     "medio": "TradingView",
-     "publicado": "2026-12-05T21:03:17+00:00",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5QWlh6Wkh0c0lZZjZXS2xOMU5IYlBnZmR0NlM0YjdQTVYzMUszcEtNQ2tEWnZQS19ZdTBNQm05NUZ6bFdsU2FFQzB2M0pxU2FES0l5VWM3QTRGbVM5VkVQcXhIUUJEd0xl?oc=5"
     },
     {
      "id": "N954ac11d32",
@@ -5029,6 +5067,13 @@
      "medio": "TradingView",
      "publicado": "2026-12-04T13:26:00+00:00",
      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSUFEUHIyYTlMLW5rOXo0SE9ubzczQjNnMGxqb0lOZGFsZjB5NUk5RXpnc2JsZzZlX0F3ajhsQ0owRmJfVHdzUkM4M0NvREdORWtyVnRadDhtTGJERUtELUxvZmlEUXZmcW9SYzJFd25VZTNONGVNWjVKa3lMemZHRDNFQ3ZBcHdldmFJa0lzbXlLQjNMcmViNDJrNTh0VFR0cUZubnlhenQxeTl4LUZr?oc=5"
+    },
+    {
+     "id": "Nd16e429de6",
+     "titulo": "Cómo podrían reaccionar los inversores ante el aumento de las previsiones para 2026 de Realty Income (O)",
+     "medio": "Simply Wall St",
+     "publicado": "2026-12-04T09:13:26+00:00",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPa3R5cnYzUkwySExSanRuRnlsTkZHbldqbFRvTGRDUUNrLTA2anIzdlA2X1RkRUpUcjhMcG9GSmo0R2cySlcxNW5ZWGgtY2lHakhCMDlhMWEySXlaYjZENWstYWhTejUxSWhNQlZKYlFKZUVoZXdMUVZPQXd3Ti1uYlJBZmVFVlRoc3NHc09qNnhHY3RTX1ZaUkMyTHVpVkh4NjAyNHlQQURKM0U3UkpNTW8tQTdYTXVWN1ZaUTdWbjMxYU5Wb3pXSW16THBCYW9UYmhoTXVfZ9IB1wFBVV95cUxPa3R5cnYzUkwySExSanRuRnlsTkZHbldqbFRvTGRDUUNrLTA2anIzdlA2X1RkRUpUcjhMcG9GSmo0R2cySlcxNW5ZWGgtY2lHakhCMDlhMWEySXlaYjZENWstYWhTejUxSWhNQlZKYlFKZUVoZXdMUVZPQXd3Ti1uYlJBZmVFVlRoc3NHc09qNnhHY3RTX1ZaUkMyTHVpVkh4NjAyNHlQQURKM0U3UkpNTW8tQTdYTXVWN1ZaUTdWbjMxYU5Wb3pXSW16THBCYW9UYmhoTXVfZw?oc=5"
     }
    ],
    "tipo_cambio": {
@@ -5097,7 +5142,7 @@
      },
      {
       "tipo": "hecho",
-      "texto": "Realty Income presenta un múltiplo P/U de 41.27 y cotiza a 1.45 veces su valor en libros.",
+      "texto": "Realty Income presenta una valuación con un P/U de 41.27 y un ratio P/VL de 1.45.",
       "fuentes": [
        "F"
       ],
@@ -5106,7 +5151,7 @@
      },
      {
       "tipo": "hecho",
-      "texto": "Reporta un ROE modesto de 3.48%, margen operativo de 46.78% y una deuda sobre capital de 75.24%.",
+      "texto": "Registra un ROE de 3.48, margen neto de 21.81 y una deuda a capital de 75.24.",
       "fuentes": [
        "F"
       ],
@@ -5115,7 +5160,7 @@
      },
      {
       "tipo": "opinion",
-      "texto": "Mantiene un rendimiento de dividendo mensual del 5.4%, respaldado por un flujo libre reportado de 1,630,956,288.0 dólares.",
+      "texto": "Su dividendo rinde 5.4% con 12 pagos al año, apoyado por un flujo libre de 1630956288.0.",
       "fuentes": [
        "D",
        "F"
@@ -5136,15 +5181,6 @@
      },
      {
       "tipo": "hecho",
-      "texto": "TradingView (2026-12-05): Rendimiento y precio del bono US756109CQ54: BONDSCOM:US756109CQ54",
-      "fuentes": [
-       "Nfdb2188964"
-      ],
-      "origen": "datos",
-      "agente": "noticias"
-     },
-     {
-      "tipo": "hecho",
       "texto": "TIKR.com (2026-12-05): A $1,500,000 Portfolio in Edison International, Albertsons Companies and Realty Income Pays $81,733 a Year in Dividends. Here’s What Happens if One Cuts",
       "fuentes": [
        "N954ac11d32"
@@ -5154,20 +5190,11 @@
      },
      {
       "tipo": "hecho",
-      "texto": "TradingView analizó el 2026-12-04T13:26:00+00:00 (N8129469509) la expansión europea de Realty Income y su impacto en el crecimiento.",
+      "texto": "TIKR.com (2026-12-04): The 10-Year Treasury Is Back Above 5%. Verizon, Altria and Realty Income Yield More, and Keep Raising",
       "fuentes": [
-       "N8129469509"
+       "N28e6022dbc"
       ],
-      "origen": "ia",
-      "agente": "noticias"
-     },
-     {
-      "tipo": "opinion",
-      "texto": "Desde mi perspectiva, ampliar compras de inmuebles fuera de Estados Unidos ayuda a diversificar geográficamente sus ingresos por arrendamiento.",
-      "fuentes": [
-       "N8129469509"
-      ],
-      "origen": "ia",
+      "origen": "datos",
       "agente": "noticias"
      }
     ],
@@ -5198,25 +5225,44 @@
       ],
       "origen": "datos",
       "agente": "riesgos"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Opera en USD con tipo de cambio de 19.753, volatilidad de 17.2%, caída máxima de -21.0% y un importe promedio a 20 días de 388964661.",
+      "fuentes": [
+       "P",
+       "FX"
+      ],
+      "origen": "ia",
+      "agente": "riesgos"
+     },
+     {
+      "tipo": "opinion",
+      "texto": "Afronta riesgo de tipo de cambio y un escenario adverso de tasas altas que encarezca su deuda a capital de 75.24 o incremente la desocupación comercial.",
+      "fuentes": [
+       "FX",
+       "F"
+      ],
+      "origen": "ia",
+      "agente": "riesgos"
      }
     ]
    },
    "razones": [
     {
      "tipo": "hecho",
-     "texto": "Distribuye 12 pagos al año con un rendimiento del 5.4% y avanza en su expansión europea.",
+     "texto": "Distribuye doce pagos de dividendo al año acumulando un rendimiento de 5.4% en los últimos doce meses.",
      "fuentes": [
-      "D",
-      "N8129469509"
+      "D"
      ],
      "origen": "ia",
      "agente": "coordinador"
     },
     {
-     "tipo": "opinion",
-     "texto": "Resulta interesante para analizar contratos de arrendamiento comercial y pago de dividendos mensuales en dólares.",
+     "tipo": "hecho",
+     "texto": "Registra una valuación con P/U de 41.27 y un nivel de deuda a capital de 75.24.",
      "fuentes": [
-      "D"
+      "F"
      ],
      "origen": "ia",
      "agente": "coordinador"
@@ -5249,19 +5295,13 @@
      "id": "F",
      "nombre": "Yahoo Finance (no oficial): estadisticas y estados financieros resumidos",
      "url": "https://finance.yahoo.com/quote/O",
-     "fecha": "2026-12-06T08:30:28+00:00"
+     "fecha": "2026-12-06T08:38:54+00:00"
     },
     {
      "id": "Nf7adf59e86",
      "nombre": "TIKR.com (via Google News)",
      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPSElhVHE1dEdxWnBMR2k3QkZkNUNnOV93TUN5X0E0SXZTS01VWjF6d1ZmNk56OXZtSzFzOFpsVEVrN2tmRWVBcVZFRGpNTTNfcXNjeTRtRXc3eV9YeFA4ZlBqOWttbHNUUWlodE4yV3RzVWZDQkdtNUFUWVQxNnZQSUIwOS1CQ0R0aEY3bDJJSFk5ckEtSnBxV25ZYzRCcVlEaDJ2M2VLV2tTUjVycXlFWlBQM2ItZVRKQ3kyTGM3S1p2c0ZrRFZOZzM2TUNWQmdIdG9wdFVfZjJ0Zi1sMnhBTnFROUlsb2tRZVZ1d1prTQ?oc=5",
      "fecha": "2026-12-05T23:07:02+00:00"
-    },
-    {
-     "id": "Nfdb2188964",
-     "nombre": "TradingView (via Google News)",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5QWlh6Wkh0c0lZZjZXS2xOMU5IYlBnZmR0NlM0YjdQTVYzMUszcEtNQ2tEWnZQS19ZdTBNQm05NUZ6bFdsU2FFQzB2M0pxU2FES0l5VWM3QTRGbVM5VkVQcXhIUUJEd0xl?oc=5",
-     "fecha": "2026-12-05T21:03:17+00:00"
     },
     {
      "id": "N954ac11d32",
@@ -5282,6 +5322,12 @@
      "fecha": "2026-12-04T13:26:00+00:00"
     },
     {
+     "id": "Nd16e429de6",
+     "nombre": "Simply Wall St (via Google News)",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPa3R5cnYzUkwySExSanRuRnlsTkZHbldqbFRvTGRDUUNrLTA2anIzdlA2X1RkRUpUcjhMcG9GSmo0R2cySlcxNW5ZWGgtY2lHakhCMDlhMWEySXlaYjZENWstYWhTejUxSWhNQlZKYlFKZUVoZXdMUVZPQXd3Ti1uYlJBZmVFVlRoc3NHc09qNnhHY3RTX1ZaUkMyTHVpVkh4NjAyNHlQQURKM0U3UkpNTW8tQTdYTXVWN1ZaUTdWbjMxYU5Wb3pXSW16THBCYW9UYmhoTXVfZ9IB1wFBVV95cUxPa3R5cnYzUkwySExSanRuRnlsTkZHbldqbFRvTGRDUUNrLTA2anIzdlA2X1RkRUpUcjhMcG9GSmo0R2cySlcxNW5ZWGgtY2lHakhCMDlhMWEySXlaYjZENWstYWhTejUxSWhNQlZKYlFKZUVoZXdMUVZPQXd3Ti1uYlJBZmVFVlRoc3NHc09qNnhHY3RTX1ZaUkMyTHVpVkh4NjAyNHlQQURKM0U3UkpNTW8tQTdYTXVWN1ZaUTdWbjMxYU5Wb3pXSW16THBCYW9UYmhoTXVfZw?oc=5",
+     "fecha": "2026-12-04T09:13:26+00:00"
+    },
+    {
      "id": "FX",
      "nombre": "Yahoo Finance (no oficial) (MXN=X)",
      "url": "https://finance.yahoo.com/quote/MXN%3DX",
@@ -5290,11 +5336,11 @@
    ],
    "errores": [],
    "descartados_ia": 0,
-   "investigado": "2026-12-06T08:36:53+00:00",
-   "analisis_ia": "2026-12-06T08:36:53+00:00",
+   "investigado": "2026-12-06T08:43:26+00:00",
+   "analisis_ia": "2026-12-06T08:43:26+00:00",
    "modelo_ia": "gemini:gemini-flash-latest",
    "reutilizado": false,
-   "ultima_investigacion": "2026-12-06T08:36:53+00:00"
+   "ultima_investigacion": "2026-12-06T08:43:26+00:00"
   }
  ]
 }
