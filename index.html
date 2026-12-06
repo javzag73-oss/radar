@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Radar Bursátil</title>
+<style>
+  body { font: 15px/1.45 system-ui, sans-serif; margin: 0; background: #f4f6f5; color: #1c2321; }
+  header { background: #00a862; color: #fff; padding: 14px 16px; }
+  header h1 { margin: 0; font-size: 19px; }
+  main { max-width: 760px; margin: 0 auto; padding: 12px; }
+  .card { background: #fff; border-radius: 10px; padding: 12px 14px; margin: 10px 0; box-shadow: 0 1px 2px #0001; }
+  .muted { color: #5d6863; font-size: 13px; }
+  .tag { display: inline-block; font-size: 11px; padding: 1px 6px; border-radius: 8px; margin-right: 4px; }
+  .hecho { background: #e3f4ec; color: #05683f; } .estimacion { background: #fff2d6; color: #7a5300; }
+  .opinion { background: #ece8ff; color: #4a3aa7; }
+  .alta { color: #05683f; } .media { color: #7a5300; } .baja { color: #b3261e; }
+  h2 { font-size: 17px; margin: 0 0 4px; } h3 { font-size: 14px; margin: 10px 0 2px; }
+  ul { margin: 4px 0; padding-left: 18px; } a { color: #00794a; }
+</style>
+</head>
+<body>
+<header><h1>Radar Bursátil</h1><div id="gen" class="muted" style="color:#e8fff4"></div></header>
+<main id="app"><p>Cargando…</p></main>
+<script>
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const fecha = s => s ? new Date(s).toLocaleString("es-MX", {dateStyle: "medium", timeStyle: "short"}) : "—";
+const item = it => `<li><span class="tag ${esc(it.tipo)}">${esc(it.tipo)}</span>${esc(it.texto)}
+  <span class="muted">[${(it.fuentes||[]).map(esc).join(", ")}]${it.origen === "ia" ? " · IA" : ""}</span></li>`;
+const sec = (t, a) => a && a.length ? `<h3>${t}</h3><ul>${a.map(item).join("")}</ul>` : "";
+fetch("radar.json", {cache: "no-store"}).then(r => r.json()).then(r => {
+  document.getElementById("gen").textContent = "Generado: " + fecha(r.generado) + " · " + r.modo;
+  let h = `<div class="card muted">${esc(r.aviso)}</div>`;
+  if (r.resumen && r.resumen.length) h += `<div class="card"><h2>Resumen del día</h2><ul>${r.resumen.map(item).join("")}</ul></div>`;
+  if (r.alertas && r.alertas.length) h += `<div class="card"><h2>Alertas</h2><ul>${r.alertas.map(a => `<li>${esc(a.texto)}</li>`).join("")}</ul></div>`;
+  for (const e of r.emisoras) {
+    if (e.error) { h += `<div class="card"><h2>${esc(e.ticker)}</h2><p class="baja">Sin datos: ${esc(e.error)}</p></div>`; continue; }
+    const p = e.precio, s = e.secciones;
+    h += `<div class="card"><h2>${esc(e.ticker)} · ${esc(e.nombre)}</h2>
+      <div><b>${esc(p.valor)} ${esc(p.moneda)}</b> <span class="muted">dato del ${fecha(p.as_of)} · ${esc(p.fuente)}</span></div>
+      <div class="muted">${esc(e.tipo)} · ${esc(e.mercado)} · ${esc(e.sector)}</div>
+      <div>Confianza: <b class="${esc(e.confianza.nivel)}">${esc(e.confianza.nivel)}</b>
+        <span class="muted">(${e.confianza.motivos.map(esc).join("; ")})</span></div>
+      ${sec("Razones de interés", e.razones)}${sec("Mercado", s.mercado)}${sec("Fundamentales", s.fundamental)}
+      ${sec("Noticias", s.noticias)}${sec("Riesgos", s.riesgos)}
+      ${e.limitaciones.length ? `<h3>Limitaciones</h3><ul>${e.limitaciones.map(l => `<li class="muted">${esc(l)}</li>`).join("")}</ul>` : ""}
+      <h3>Fuentes</h3><ul>${e.fuentes.map(f => `<li class="muted">${esc(f.id)}: <a href="${esc(f.url)}" rel="noopener" target="_blank">${esc(f.nombre)}</a> (${fecha(f.fecha)})</li>`).join("")}</ul>
+      <div class="muted">Última investigación: ${fecha(e.ultima_investigacion || e.investigado)}</div></div>`;
+  }
+  document.getElementById("app").innerHTML = h;
+}).catch(() => { document.getElementById("app").innerHTML = "<p>Todavía no hay reporte.</p>"; });
+</script>
+</body>
+</html>

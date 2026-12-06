@@ -1,0 +1,38 @@
+{
+  "_nota": "Lista PÚBLICA de emisoras a vigilar. No pongas aquí tu portafolio ni montos: este repositorio y el reporte son públicos.",
+  "emisoras": [
+    {"ticker": "FUNO11",   "yahoo": "FUNO11.MX",       "nombre": "Fibra Uno",                "tipo": "FIBRA",  "mercado": "BMV", "sector": "Bienes raíces diversificado"},
+    {"ticker": "FMTY14",   "yahoo": "FMTY14.MX",       "nombre": "Fibra Mty",                "tipo": "FIBRA",  "mercado": "BMV", "sector": "Bienes raíces industrial/oficinas"},
+    {"ticker": "FSHOP13",  "yahoo": "FSHOP13.MX",      "nombre": "Fibra Shop",               "tipo": "FIBRA",  "mercado": "BMV", "sector": "Bienes raíces comercial"},
+    {"ticker": "DANHOS13", "yahoo": "DANHOS13.MX",     "nombre": "Fibra Danhos",             "tipo": "FIBRA",  "mercado": "BMV", "sector": "Bienes raíces comercial/oficinas"},
+    {"ticker": "NEXT25",   "yahoo": "NEXT25.MX",       "nombre": "Fibra Next", "busqueda": "\"Fibra Next\" OR NEXT25", "tipo": "FIBRA",  "mercado": "BMV", "sector": "Bienes raíces industrial"},
+    {"ticker": "BBAJIOO",  "yahoo": "BBAJIOO.MX",      "nombre": "Banco del Bajío",          "tipo": "Acción", "mercado": "BMV", "sector": "Bancos"},
+    {"ticker": "WALMEX",   "yahoo": "WALMEX.MX",       "nombre": "Walmart de México",        "tipo": "Acción", "mercado": "BMV", "sector": "Consumo básico"},
+    {"ticker": "KIMBERA",  "yahoo": "KIMBERA.MX",      "nombre": "Kimberly-Clark de México", "tipo": "Acción", "mercado": "BMV", "sector": "Consumo básico"},
+    {"ticker": "AMXB",     "yahoo": "AMXB.MX",         "nombre": "América Móvil",            "tipo": "Acción", "mercado": "BMV", "sector": "Telecomunicaciones"},
+    {"ticker": "MEGACPO",  "yahoo": "MEGACPO.MX",      "nombre": "Megacable",                "tipo": "Acción", "mercado": "BMV", "sector": "Telecomunicaciones"},
+    {"ticker": "CEMEXCPO", "yahoo": "CEMEXCPO.MX",     "nombre": "Cemex",                    "tipo": "Acción", "mercado": "BMV", "sector": "Materiales"},
+    {"ticker": "VESTA",    "yahoo": "VESTA.MX",        "nombre": "Corporación Inmobiliaria Vesta", "tipo": "Acción", "mercado": "BMV", "sector": "Bienes raíces industrial"},
+    {"ticker": "NAFTRAC",  "yahoo": "NAFTRACISHRS.MX", "nombre": "iShares NAFTRAC (IPC)", "busqueda": "BMV IPC bolsa mexicana", "tipo": "ETF",    "mercado": "BMV", "sector": "Índice México"},
+    {"ticker": "SCHD",     "yahoo": "SCHD",            "nombre": "Schwab US Dividend Equity ETF", "busqueda": "SCHD ETF dividendos", "tipo": "ETF", "mercado": "EE. UU.", "sector": "Dividendos EE. UU."},
+    {"ticker": "VYM",      "yahoo": "VYM",             "nombre": "Vanguard High Dividend Yield ETF", "busqueda": "VYM ETF Vanguard", "tipo": "ETF", "mercado": "EE. UU.", "sector": "Dividendos EE. UU."},
+    {"ticker": "KO",       "yahoo": "KO",              "nombre": "Coca-Cola",                "tipo": "Acción", "mercado": "EE. UU.", "sector": "Consumo básico"},
+    {"ticker": "O",        "yahoo": "O",               "nombre": "Realty Income",            "tipo": "REIT",   "mercado": "EE. UU.", "sector": "Bienes raíces comercial"}
+  ],
+  "alertas": {
+    "movimiento_diario_pct": 4.0,
+    "volumen_relativo": 2.5,
+    "dias_max_dato_viejo": 4,
+    "noticias_horas": 48
+  },
+  "limites": {
+    "llamadas_ia_por_dia": 30,
+    "llamadas_ia_por_corrida": 6,
+    "noticias_por_emisora": 5,
+    "horas_para_reusar_analisis": 20
+  },
+  "ia": {
+    "gemini_modelo": "gemini-flash-latest",
+    "groq_modelo": "llama-3.3-70b-versatile"
+  }
+}

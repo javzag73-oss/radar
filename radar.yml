@@ -1,0 +1,65 @@
+name: Radar Bursatil
+
+on:
+  schedule:
+    # 23:30 UTC = 4:30 p. m. en Mazatlan / 5:30 p. m. en CDMX, despues del cierre de la BMV y de Nueva York (lun-vie)
+    - cron: "30 23 * * 1-5"
+  workflow_dispatch:
+    inputs:
+      ticker:
+        description: "Investigar una emisora (ej. GMEXICOB, PG, FIBRAPL14). Vacio = reporte diario completo"
+        required: false
+        default: ""
+      sin_ia:
+        description: "No usar IA en esta corrida"
+        type: boolean
+        default: false
+      forzar:
+        description: "Repetir el analisis aunque sea reciente"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: radar
+  cancel-in-progress: false
+
+jobs:
+  radar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Pruebas
+        working-directory: radar
+        run: python -m unittest discover -s tests
+      - name: Ejecutar Radar
+        working-directory: radar
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          BANXICO_TOKEN: ${{ secrets.BANXICO_TOKEN }}
+          TICKER: ${{ github.event.inputs.ticker }}
+          SIN_IA: ${{ github.event.inputs.sin_ia }}
+          FORZAR: ${{ github.event.inputs.forzar }}
+        run: |
+          ARGS=""
+          if [ "$SIN_IA" = "true" ]; then ARGS="$ARGS --no-llm"; fi
+          if [ "$FORZAR" = "true" ]; then ARGS="$ARGS --force"; fi
+          if [ -n "$TICKER" ]; then
+            python -m radar_bursatil investigate "$TICKER" $ARGS
+          else
+            python -m radar_bursatil daily $ARGS
+          fi
+      - name: Guardar historial y reporte
+        run: |
+          git config user.name "radar-bot"
+          git config user.email "radar-bot@users.noreply.github.com"
+          git add radar/data docs
+          git diff --cached --quiet || git commit -m "Radar $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push
