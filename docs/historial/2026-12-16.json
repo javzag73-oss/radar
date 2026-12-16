@@ -1,0 +1,5594 @@
+{
+ "formato": 1,
+ "generado": "2026-12-16T00:38:35+00:00",
+ "investigacion": 11,
+ "modo": "con IA",
+ "modelo_ia": "gemini:gemini-flash-latest",
+ "aviso": "Informacion educativa generada automaticamente con datos publicos gratuitos. No es una recomendacion de compra o venta ni asesoria de inversion. Los precios pueden tener retraso; verifica en tu casa de bolsa antes de operar.",
+ "notas": [],
+ "tipo_cambio": {
+  "valor": 19.912,
+  "as_of": "2026-12-16T00:35:49+00:00",
+  "source": "Yahoo Finance (no oficial) (MXN=X)",
+  "url": "https://finance.yahoo.com/quote/MXN%3DX"
+ },
+ "resumen": [
+  {
+   "tipo": "hecho",
+   "texto": "Durante la jornada se registraron retrocesos en empresas relevantes, como Cemex con -1.81% y América Móvil con -1.76%.",
+   "fuentes": [
+    "CEMEXCPO:P",
+    "AMXB:P"
+   ],
+   "origen": "ia"
+  },
+  {
+   "tipo": "hecho",
+   "texto": "Varios fideicomisos y fondos inmobiliarios reportan atractivas distribuciones anuales, destacando Fibra Uno con 7.3% y Realty Income con 5.56%.",
+   "fuentes": [
+    "FUNO11:D",
+    "O:D"
+   ],
+   "origen": "ia"
+  },
+  {
+   "tipo": "hecho",
+   "texto": "En noticias corporativas, Fibra Mty obtuvo un crédito por 215 millones de dólares y Realty Income planea reorganizarse como UPREIT.",
+   "fuentes": [
+    "FMTY14:N3af2030ece",
+    "O:Ndcebf5ce0c"
+   ],
+   "origen": "ia"
+  },
+  {
+   "tipo": "opinion",
+   "texto": "El grupo presenta alternativas interesantes en el sector inmobiliario, aunque la falta de datos fundamentales en Megacable amerita cautela.",
+   "fuentes": [
+    "MEGACPO:F"
+   ],
+   "origen": "ia"
+  }
+ ],
+ "alertas": [
+  {
+   "id": "A567cfb07d915",
+   "ticker": "FMTY14",
+   "tipo": "noticia",
+   "nivel": "bajo",
+   "texto": "FMTY14: Fibra MTY: Crédito de US$215M y S&P Afirma BBB- (Mexico Business News, 2026-12-15)",
+   "fuentes": [
+    "N3af2030ece"
+   ],
+   "nueva": true
+  },
+  {
+   "id": "Ad08ca15fba8d",
+   "ticker": "BBAJIOO",
+   "tipo": "noticia",
+   "nivel": "bajo",
+   "texto": "BBAJIOO: Bolsa Mexicana pierde 1.12 %, hila su tercera caída y llega a 68 mil 358.04 puntos (El Informador, 2026-12-15)",
+   "fuentes": [
+    "Na7ed7f97ba"
+   ],
+   "nueva": true
+  },
+  {
+   "id": "Adfc6dabef54a",
+   "ticker": "WALMEX",
+   "tipo": "dividendo",
+   "nivel": "medio",
+   "texto": "WALMEX registro un dividendo de 0.58 MXN (fecha ex 2026-12-08).",
+   "fuentes": [
+    "D"
+   ],
+   "nueva": false
+  },
+  {
+   "id": "Adfd9dce441b0",
+   "ticker": "WALMEX",
+   "tipo": "noticia",
+   "nivel": "bajo",
+   "texto": "WALMEX: Grupo México, América Móvil, Walmex y FEMSA ponen a México en el top 10 de las empresas más valiosas según Wall Street (El Heraldo de Saltillo, 2026-12-15)",
+   "fuentes": [
+    "N2ebcedb506"
+   ],
+   "nueva": true
+  },
+  {
+   "id": "A5bcfb8ab7d95",
+   "ticker": "WALMEX",
+   "tipo": "noticia",
+   "nivel": "bajo",
+   "texto": "WALMEX: Frescura en Walmart: Ofertas del 15 al 21 de diciembre (El Informador, 2026-12-15)",
+   "fuentes": [
+    "N1eb9634d9b"
+   ],
+   "nueva": true
+  },
+  {
+   "id": "A7dcebc51ceab",
+   "ticker": "WALMEX",
+   "tipo": "noticia",
+   "nivel": "bajo",
+   "texto": "WALMEX: Soriana amplía servicios financieros en sus tiendas; Walmart se despide de Cuenta Cashi - La Prensa (El Sol de México, 2026-12-15)",
+   "fuentes": [
+    "Nd8168a4719"
+   ],
+   "nueva": true
+  },
+  {
+   "id": "Afae69bdd8ebf",
+   "ticker": "WALMEX",
+   "tipo": "noticia",
+   "nivel": "bajo",
+   "texto": "WALMEX: 76% de los mexicanos compara precios y 58% combina canales físicos y digitales durante la temporada: así Walmart de México acompaña a las familias a celebrar (PR Newswire, 2026-12-14)",
+   "fuentes": [
+    "Na433ab0c8f"
+   ],
+   "nueva": true
+  },
+  {
+   "id": "Abd34b59a7c5f",
+   "ticker": "AMXB",
+   "tipo": "noticia",
+   "nivel": "bajo",
+   "texto": "AMXB: Telcel, AT&T y Movistar quedan fuera del Top 100 mundial de madurez en eSIM (Yahoo, 2026-12-15)",
+   "fuentes": [
+    "N66d81e2051"
+   ],
+   "nueva": true
+  },
+  {
+   "id": "Ae55f972e46dd",
+   "ticker": "AMXB",
+   "tipo": "noticia",
+   "nivel": "bajo",
+   "texto": "AMXB: BMV y Wall Street hoy: así cotizan las bolsas este 15 de diciembre de 2026 (EL CEO, 2026-12-15)",
+   "fuentes": [
+    "Neeb21c9daa"
+   ],
+   "nueva": true
+  },
+  {
+   "id": "A57508cb48211",
+   "ticker": "MEGACPO",
+   "tipo": "noticia",
+   "nivel": "bajo",
+   "texto": "MEGACPO: Totalplay, Telcel, Megacable y más: Habrá cambios en las condiciones de los contratos; estos beneficios tendrás (MSN, 2026-12-15)",
+   "fuentes": [
+    "N49e6e664bc"
+   ],
+   "nueva": true
+  },
+  {
+   "id": "A9f78931349ea",
+   "ticker": "MEGACPO",
+   "tipo": "noticia",
+   "nivel": "bajo",
+   "texto": "MEGACPO: Megacable está abierta a comprar competidores (Antena San Luis, 2026-12-15)",
+   "fuentes": [
+    "Nbd8f22e2cd"
+   ],
+   "nueva": true
+  },
+  {
+   "id": "A035519fb6fbc",
+   "ticker": "MEGACPO",
+   "tipo": "noticia",
+   "nivel": "bajo",
+   "texto": "MEGACPO: Mexicana Megacable abierta a adquisiciones–incluida la suya propia (BNamericas, 2026-12-15)",
+   "fuentes": [
+    "N557222c29a"
+   ],
+   "nueva": true
+  },
+  {
+   "id": "Abdd33f8135b5",
+   "ticker": "MEGACPO",
+   "tipo": "noticia",
+   "nivel": "bajo",
+   "texto": "MEGACPO: Megacable explora posibles adquisiciones en México para 2027 (Bloomberg Línea, 2026-12-15)",
+   "fuentes": [
+    "N53aadc251f"
+   ],
+   "nueva": true
+  },
+  {
+   "id": "A075739338322",
+   "ticker": "MEGACPO",
+   "tipo": "noticia",
+   "nivel": "bajo",
+   "texto": "MEGACPO: Explora Megacable adquisiciones en 2027 tras su fibra (El Norte, 2026-12-15)",
+   "fuentes": [
+    "Nee481c1d91"
+   ],
+   "nueva": true
+  },
+  {
+   "id": "A18e2f7e34166",
+   "ticker": "CEMEXCPO",
+   "tipo": "noticia",
+   "nivel": "bajo",
+   "texto": "CEMEXCPO: ADR de Cemex toca mínimos de 52 semanas en $9.18 (Investing.com México - Finanzas, Bolsa y Forex, 2026-12-15)",
+   "fuentes": [
+    "N468074583e"
+   ],
+   "nueva": true
+  },
+  {
+   "id": "A9e240f45af58",
+   "ticker": "NAFTRAC",
+   "tipo": "noticia",
+   "nivel": "bajo",
+   "texto": "NAFTRAC: BMV y Wall Street hoy: así cierran las bolsas este 15 de diciembre de 2026 (EL CEO, 2026-12-15)",
+   "fuentes": [
+    "N4416f1a014"
+   ],
+   "nueva": true
+  },
+  {
+   "id": "A19f99b91e398",
+   "ticker": "NAFTRAC",
+   "tipo": "noticia",
+   "nivel": "bajo",
+   "texto": "NAFTRAC: Bolsa mexicana retrocede por cuarta jornada consecutiva; INCA extiende su descenso (El Economista, 2026-12-15)",
+   "fuentes": [
+    "Nca39767753"
+   ],
+   "nueva": true
+  },
+  {
+   "id": "A1d3d974ddb23",
+   "ticker": "NAFTRAC",
+   "tipo": "noticia",
+   "nivel": "bajo",
+   "texto": "NAFTRAC: Bolsa mexicana avanza marginalmente; revierte apertura negativa (El Economista, 2026-12-15)",
+   "fuentes": [
+    "N803f005ba2"
+   ],
+   "nueva": true
+  },
+  {
+   "id": "A78ce01510653",
+   "ticker": "NAFTRAC",
+   "tipo": "noticia",
+   "nivel": "bajo",
+   "texto": "NAFTRAC: De Grupo CIE a Vinte y Genomma Lab: las emisoras de la BMV que destacan por sus dividendos en 2026 (EL CEO, 2026-12-15)",
+   "fuentes": [
+    "Nc96b598fe6"
+   ],
+   "nueva": true
+  },
+  {
+   "id": "A31a23483e316",
+   "ticker": "SCHD",
+   "tipo": "dividendo",
+   "nivel": "medio",
+   "texto": "SCHD registro un dividendo de 0.28 USD (fecha ex 2026-12-09).",
+   "fuentes": [
+    "D"
+   ],
+   "nueva": false
+  },
+  {
+   "id": "Af7a0fbb9a828",
+   "ticker": "KO",
+   "tipo": "noticia",
+   "nivel": "bajo",
+   "texto": "KO: Las claves de Coca-Cola para ser una marca líder en Colombia y el mundo (Revista Semana, 2026-12-15)",
+   "fuentes": [
+    "Nf182da4423"
+   ],
+   "nueva": true
+  },
+  {
+   "id": "A43b6d2a1f4d3",
+   "ticker": "KO",
+   "tipo": "noticia",
+   "nivel": "bajo",
+   "texto": "KO: ¿Quién era el hombre asesinado por sicarios en el centro de Bogotá? Revelan su identidad (Minuto60, 2026-12-15)",
+   "fuentes": [
+    "N5d7c1928b2"
+   ],
+   "nueva": true
+  },
+  {
+   "id": "A5a76f4cc5cdd",
+   "ticker": "KO",
+   "tipo": "noticia",
+   "nivel": "bajo",
+   "texto": "KO: Chimagro, Puma y Coca-Cola: el cierre de fábricas que golpea a los trabajadores (Izquierda Web, 2026-12-15)",
+   "fuentes": [
+    "N53990a4cbd"
+   ],
+   "nueva": true
+  },
+  {
+   "id": "A02c12305cff6",
+   "ticker": "KO",
+   "tipo": "noticia",
+   "nivel": "bajo",
+   "texto": "KO: Caravana Coca-Cola llega a Coquimbo este martes: revisa el recorrido y las siguientes paradas (BioBioChile, 2026-12-15)",
+   "fuentes": [
+    "N8625e8164b"
+   ],
+   "nueva": true
+  },
+  {
+   "id": "A15ab6033683d",
+   "ticker": "KO",
+   "tipo": "noticia",
+   "nivel": "bajo",
+   "texto": "KO: Papá Noel cambia su trineo por este Mercedes-Benz de 59.500 euros: Este refresco tiene la culpa (Car and Driver, 2026-12-15)",
+   "fuentes": [
+    "N119b3838fe"
+   ],
+   "nueva": true
+  },
+  {
+   "id": "A30367a645d62",
+   "ticker": "O",
+   "tipo": "noticia",
+   "nivel": "bajo",
+   "texto": "O: Realty Income planea reorganización UPREIT efectiva el 1 de enero de 2027 (Investing.com España, 2026-12-15)",
+   "fuentes": [
+    "Ndcebf5ce0c"
+   ],
+   "nueva": true
+  },
+  {
+   "id": "A5e18f724b699",
+   "ticker": "O",
+   "tipo": "noticia",
+   "nivel": "bajo",
+   "texto": "O: Realty Income Corporation (O) planea reorganizarse bajo una estructura UPREIT para el 1 de enero de 2027 (TradingView, 2026-12-15)",
+   "fuentes": [
+    "N8d33ec1e56"
+   ],
+   "nueva": true
+  },
+  {
+   "id": "Aea276b359cf6",
+   "ticker": "O",
+   "tipo": "noticia",
+   "nivel": "bajo",
+   "texto": "O: JPMorgan Realty Income ETF declares quarterly distribution of $0.4491 (TradingView, 2026-12-15)",
+   "fuentes": [
+    "N05b25e7ae4"
+   ],
+   "nueva": true
+  },
+  {
+   "id": "Aa3f61e49dce1",
+   "ticker": "O",
+   "tipo": "noticia",
+   "nivel": "bajo",
+   "texto": "O: Las acciones de Realty Income (O) podrían estar infravaloradas tras fijarse un objetivo de inversión de 10.000 millones de dólares (Simply Wall St, 2026-12-15)",
+   "fuentes": [
+    "Nd4778c9dcb"
+   ],
+   "nueva": true
+  },
+  {
+   "id": "A0a9ac25e3db7",
+   "ticker": "O",
+   "tipo": "noticia",
+   "nivel": "bajo",
+   "texto": "O: Evercore ISI Group mantiene a Realty Income en «en línea con el mercado» y recorta su precio objetivo a $63 (TradingView, 2026-12-14)",
+   "fuentes": [
+    "Nc643df6aac"
+   ],
+   "nueva": true
+  }
+ ],
+ "riesgo_lista": {
+  "concentracion_sector": [
+   {
+    "grupo": "Consumo básico",
+    "emisoras": 3,
+    "pct": 17.6
+   },
+   {
+    "grupo": "Bienes raíces comercial",
+    "emisoras": 2,
+    "pct": 11.8
+   },
+   {
+    "grupo": "Bienes raíces industrial",
+    "emisoras": 2,
+    "pct": 11.8
+   },
+   {
+    "grupo": "Telecomunicaciones",
+    "emisoras": 2,
+    "pct": 11.8
+   },
+   {
+    "grupo": "Dividendos EE. UU.",
+    "emisoras": 2,
+    "pct": 11.8
+   },
+   {
+    "grupo": "Bienes raíces diversificado",
+    "emisoras": 1,
+    "pct": 5.9
+   },
+   {
+    "grupo": "Bienes raíces industrial/oficinas",
+    "emisoras": 1,
+    "pct": 5.9
+   },
+   {
+    "grupo": "Bienes raíces comercial/oficinas",
+    "emisoras": 1,
+    "pct": 5.9
+   },
+   {
+    "grupo": "Bancos",
+    "emisoras": 1,
+    "pct": 5.9
+   },
+   {
+    "grupo": "Materiales",
+    "emisoras": 1,
+    "pct": 5.9
+   },
+   {
+    "grupo": "Índice México",
+    "emisoras": 1,
+    "pct": 5.9
+   }
+  ],
+  "correlaciones_altas": [
+   {
+    "a": "SCHD",
+    "b": "VYM",
+    "correlacion": 0.73
+   }
+  ],
+  "nota": "Calculado sobre la lista de vigilancia publica. La app calcula tu concentracion real en tu telefono."
+ },
+ "emisoras": [
+  {
+   "ticker": "FUNO11",
+   "nombre": "Fibra Uno",
+   "tipo": "FIBRA",
+   "mercado": "BMV",
+   "sector": "Bienes raíces diversificado",
+   "yahoo": "FUNO11.MX",
+   "precio": {
+    "valor": 35.73,
+    "moneda": "MXN",
+    "as_of": "2026-12-15T20:59:50+00:00",
+    "antiguedad_dias": 0.2,
+    "fuente": "Yahoo Finance (no oficial)",
+    "url": "https://finance.yahoo.com/quote/FUNO11.MX"
+   },
+   "metricas": {
+    "precio": 35.73,
+    "moneda": "MXN",
+    "cambio_1d_pct": 0.0,
+    "cambio_1m_pct": -2.38,
+    "cambio_1a_pct": 29.93,
+    "max_52s": 37.12,
+    "min_52s": 26.48,
+    "posicion_rango_52s_pct": 86.9,
+    "volumen_relativo": 0.39,
+    "volumen_promedio_20d": 6682966,
+    "importe_promedio_20d": 238782375,
+    "volatilidad_anual_pct": 22.7,
+    "caida_maxima_1a_pct": -12.0,
+    "dividendos_12m": 2.6098,
+    "pagos_12m": 4,
+    "rend_div_12m_pct": 7.3,
+    "ultimo_dividendo": 0.68,
+    "ultimo_dividendo_fecha": "2026-11-06"
+   },
+   "fundamentales": {
+    "pe": 6.54,
+    "pe_futuro": 12.43,
+    "pb": 0.7,
+    "roe": 14.22,
+    "margen_neto": 79.04,
+    "margen_operativo": 70.99,
+    "crecimiento_ingresos": 11.6,
+    "deuda_capital": 62.42,
+    "flujo_libre": 3237959424.0,
+    "ingresos": 32199147520.0,
+    "beta": 0.07
+   },
+   "noticias": [],
+   "tipo_cambio": null,
+   "secciones": {
+    "mercado": [
+     {
+      "tipo": "hecho",
+      "texto": "Precio 35.73 MXN al cierre/consulta del 2026-12-15. Cambio del dia: 0%.",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "scanner"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Cambio en 1 mes: -2.38%; en 1 ano: 29.93%.",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "scanner"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Rango de 52 semanas: 26.48 a 37.12 MXN; hoy esta al 86.9% de ese rango.",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "scanner"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Volumen de hoy: 0.39 veces su promedio de 20 dias.",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "scanner"
+     }
+    ],
+    "fundamental": [
+     {
+      "tipo": "hecho",
+      "texto": "Pago 2.6098 MXN en 4 pagos en 12 meses: rendimiento de 7.3% sobre el precio actual.",
+      "fuentes": [
+       "D",
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "fundamental"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "P/U 6.54; P/VL 0.7; ROE 14.22%; margen neto 79.04%; deuda/capital 62.42%.",
+      "fuentes": [
+       "F"
+      ],
+      "origen": "datos",
+      "agente": "fundamental"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "FUNO11 cotiza a un múltiplo P/U de 6.54 y P/VL de 0.7, con un ROE de 14.22% y margen neto de 79.04%.",
+      "fuentes": [
+       "F"
+      ],
+      "origen": "ia",
+      "agente": "fundamental"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Su razón deuda a capital es de 62.42 y pagó dividendos de 2.6098 pesos por título, con rendimiento de 7.3%.",
+      "fuentes": [
+       "F",
+       "D"
+      ],
+      "origen": "ia",
+      "agente": "fundamental"
+     },
+     {
+      "tipo": "opinion",
+      "texto": "Al ser un FIBRA, considera que la distribución reportada puede incluir reembolso de capital además de resultado fiscal.",
+      "fuentes": [
+       "D"
+      ],
+      "origen": "ia",
+      "agente": "fundamental"
+     }
+    ],
+    "noticias": [],
+    "riesgos": [
+     {
+      "tipo": "hecho",
+      "texto": "Volatilidad anual: 22.7%. Caida maxima en 1 ano: -12%.",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "riesgos"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Liquidez: se negocian en promedio 238,782,375 MXN al dia (20 dias).",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "riesgos"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Su volatilidad anual es de 22.7% y tuvo una caída máxima de -12.0% en el último año.",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "ia",
+      "agente": "riesgos"
+     },
+     {
+      "tipo": "opinion",
+      "texto": "Un escenario negativo plausible sería una desaceleración inmobiliaria que dificulte cubrir su nivel de deuda a capital de 62.42.",
+      "fuentes": [
+       "F"
+      ],
+      "origen": "ia",
+      "agente": "riesgos"
+     }
+    ]
+   },
+   "razones": [
+    {
+     "tipo": "hecho",
+     "texto": "Ofrece un rendimiento por dividendo a 12 meses de 7.3% y cotiza a un múltiplo P/U de 6.54.",
+     "fuentes": [
+      "D",
+      "F"
+     ],
+     "origen": "ia",
+     "agente": "coordinador"
+    },
+    {
+     "tipo": "opinion",
+     "texto": "Es atractiva para analizar bienes raíces comerciales, vigilando de cerca su relación deuda sobre capital de 62.42.",
+     "fuentes": [
+      "F"
+     ],
+     "origen": "ia",
+     "agente": "coordinador"
+    }
+   ],
+   "confianza": {
+    "nivel": "media",
+    "motivos": [
+     "sin noticias recientes"
+    ],
+    "ia": "alta"
+   },
+   "limitaciones": [
+    "En FIBRAs parte de la distribucion puede ser reembolso de capital; el rendimiento real puede variar.",
+    "Sin noticias en los ultimos 10 dias en Google News."
+   ],
+   "fuentes": [
+    {
+     "id": "P",
+     "nombre": "Yahoo Finance (no oficial): precio e historial diario de 1 ano",
+     "url": "https://finance.yahoo.com/quote/FUNO11.MX",
+     "fecha": "2026-12-15T20:59:50+00:00"
+    },
+    {
+     "id": "D",
+     "nombre": "Yahoo Finance (no oficial): historial de dividendos/distribuciones",
+     "url": "https://finance.yahoo.com/quote/FUNO11.MX",
+     "fecha": "2026-11-06"
+    },
+    {
+     "id": "F",
+     "nombre": "Yahoo Finance (no oficial): estadisticas y estados financieros resumidos",
+     "url": "https://finance.yahoo.com/quote/FUNO11.MX",
+     "fecha": "2026-12-16T00:35:51+00:00"
+    }
+   ],
+   "errores": [],
+   "descartados_ia": 1,
+   "investigado": "2026-12-16T00:38:35+00:00",
+   "analisis_ia": "2026-12-16T00:38:35+00:00",
+   "modelo_ia": "gemini:gemini-flash-latest",
+   "reutilizado": false,
+   "ultima_investigacion": "2026-12-16T00:38:35+00:00"
+  },
+  {
+   "ticker": "FMTY14",
+   "nombre": "Fibra Mty",
+   "tipo": "FIBRA",
+   "mercado": "BMV",
+   "sector": "Bienes raíces industrial/oficinas",
+   "yahoo": "FMTY14.MX",
+   "precio": {
+    "valor": 16.66,
+    "moneda": "MXN",
+    "as_of": "2026-12-15T20:59:39+00:00",
+    "antiguedad_dias": 0.2,
+    "fuente": "Yahoo Finance (no oficial)",
+    "url": "https://finance.yahoo.com/quote/FMTY14.MX"
+   },
+   "metricas": {
+    "precio": 16.66,
+    "moneda": "MXN",
+    "cambio_1d_pct": 0.3,
+    "cambio_1m_pct": 3.54,
+    "cambio_1a_pct": 7.21,
+    "max_52s": 16.9,
+    "min_52s": 13.73,
+    "posicion_rango_52s_pct": 92.4,
+    "volumen_relativo": 0.55,
+    "volumen_promedio_20d": 3896169,
+    "importe_promedio_20d": 64910173,
+    "volatilidad_anual_pct": 20.9,
+    "caida_maxima_1a_pct": -14.1,
+    "dividendos_12m": 0.9498,
+    "pagos_12m": 10,
+    "rend_div_12m_pct": 5.7,
+    "ultimo_dividendo": 0.0669,
+    "ultimo_dividendo_fecha": "2026-11-27"
+   },
+   "fundamentales": {
+    "pe": 10.48,
+    "pe_futuro": 14.34,
+    "pb": 1.23,
+    "roe": 9.89,
+    "margen_neto": 83.82,
+    "margen_operativo": 10.21,
+    "crecimiento_ingresos": 155.0,
+    "deuda_capital": 54.53,
+    "flujo_libre": 4505853952.0,
+    "ingresos": 5636626944.0,
+    "beta": -0.05
+   },
+   "noticias": [
+    {
+     "id": "N3af2030ece",
+     "titulo": "Fibra MTY: Crédito de US$215M y S&P Afirma BBB-",
+     "medio": "Mexico Business News",
+     "publicado": "2026-12-15T05:24:03+00:00",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRU4zb0UxVkhoOExONGo4T1R1cThpZWdNc2VOS0kyLS1RSTRYNC1EQzVqRDgwdFBQbFRYWVFUZG1KWFJXcUEzejlqMk9WR2haT3NsbDZqNmp6Q2FrZ0dNVjBkR0hUUGlCcnFoNTYyNkVsRmVMWER1TzZncWh5dFY1NzBTcm42SHU5YUV2dzVESkl2UWlQSGpNUWZES1VsLWY0VEhBTk1oWjY?oc=5"
+    },
+    {
+     "id": "Nae7840d03d",
+     "titulo": "Fibra Macquarie prepara desliste de la BMV y busca el respaldo de ‘accionistas’",
+     "medio": "EL CEO",
+     "publicado": "2026-12-05T00:48:33+00:00",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1WdVJoMFNFTl9vS0FyTWJEM3JsRV9uZFRyUndoVGZxZmktUDVUSFB2TkUtX0N3bXZ6aWliQndRX1MwYnp6S0pfV1huQTNBRGxTekFpZWdTcllSQ2ZyTWVKRDJCQV80UktkRFZxdzRPdkdEZ0tfZS1FQjJn?oc=5"
+    }
+   ],
+   "tipo_cambio": null,
+   "secciones": {
+    "mercado": [
+     {
+      "tipo": "hecho",
+      "texto": "Precio 16.66 MXN al cierre/consulta del 2026-12-15. Cambio del dia: 0.3%.",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "scanner"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Cambio en 1 mes: 3.54%; en 1 ano: 7.21%.",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "scanner"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Rango de 52 semanas: 13.73 a 16.9 MXN; hoy esta al 92.4% de ese rango.",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "scanner"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Volumen de hoy: 0.55 veces su promedio de 20 dias.",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "scanner"
+     }
+    ],
+    "fundamental": [
+     {
+      "tipo": "hecho",
+      "texto": "Pago 0.9498 MXN en 10 pagos en 12 meses: rendimiento de 5.7% sobre el precio actual.",
+      "fuentes": [
+       "D",
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "fundamental"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "P/U 10.48; P/VL 1.23; ROE 9.89%; margen neto 83.82%; deuda/capital 54.53%.",
+      "fuentes": [
+       "F"
+      ],
+      "origen": "datos",
+      "agente": "fundamental"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Presenta una valuación P/U de 10.48 y P/VL de 1.23, registrando un ROE de 9.89% y margen neto de 83.82%.",
+      "fuentes": [
+       "F"
+      ],
+      "origen": "ia",
+      "agente": "fundamental"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "La deuda sobre capital se ubica en 54.53 y ofrece un rendimiento por dividendo a 12 meses de 5.7%.",
+      "fuentes": [
+       "F",
+       "D"
+      ],
+      "origen": "ia",
+      "agente": "fundamental"
+     },
+     {
+      "tipo": "opinion",
+      "texto": "Toma en cuenta que en este tipo de instrumentos las distribuciones periódicas suelen incorporar conceptos de reembolso de capital.",
+      "fuentes": [
+       "D"
+      ],
+      "origen": "ia",
+      "agente": "fundamental"
+     }
+    ],
+    "noticias": [
+     {
+      "tipo": "hecho",
+      "texto": "Mexico Business News (2026-12-15): Fibra MTY: Crédito de US$215M y S&P Afirma BBB-",
+      "fuentes": [
+       "N3af2030ece"
+      ],
+      "origen": "datos",
+      "agente": "noticias"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "EL CEO (2026-12-05): Fibra Macquarie prepara desliste de la BMV y busca el respaldo de ‘accionistas’",
+      "fuentes": [
+       "Nae7840d03d"
+      ],
+      "origen": "datos",
+      "agente": "noticias"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Según Mexico Business News el 2026-12-15T05:24:03+00:00, Fibra Mty obtuvo un crédito de US$215M y S&P afirmó su calificación en BBB-.",
+      "fuentes": [
+       "N3af2030ece"
+      ],
+      "origen": "ia",
+      "agente": "noticias"
+     },
+     {
+      "tipo": "opinion",
+      "texto": "Considero que la nota de EL CEO del 2026-12-05T00:48:33+00:00 sobre Fibra Macquarie no tiene relación directa con la situación de Fibra Mty.",
+      "fuentes": [
+       "Nae7840d03d"
+      ],
+      "origen": "ia",
+      "agente": "noticias"
+     }
+    ],
+    "riesgos": [
+     {
+      "tipo": "hecho",
+      "texto": "Volatilidad anual: 20.9%. Caida maxima en 1 ano: -14.1%.",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "riesgos"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Liquidez: se negocian en promedio 64,910,173 MXN al dia (20 dias).",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "riesgos"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Registra una volatilidad anual de 20.9%, caída máxima de -14.1% e importe promedio de 64910173 MXN.",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "ia",
+      "agente": "riesgos"
+     },
+     {
+      "tipo": "opinion",
+      "texto": "Un escenario de riesgo sería un encarecimiento en el financiamiento tras contratar un nuevo crédito por US$215M.",
+      "fuentes": [
+       "N3af2030ece"
+      ],
+      "origen": "ia",
+      "agente": "riesgos"
+     }
+    ]
+   },
+   "razones": [
+    {
+     "tipo": "hecho",
+     "texto": "Obtuvo un crédito por 215 millones de dólares y S&P confirmó su calificación crediticia en BBB-.",
+     "fuentes": [
+      "N3af2030ece"
+     ],
+     "origen": "ia",
+     "agente": "coordinador"
+    },
+    {
+     "tipo": "hecho",
+     "texto": "Muestra un crecimiento en ingresos de 155.0% y un rendimiento por dividendo en doce meses de 5.7%.",
+     "fuentes": [
+      "F",
+      "D"
+     ],
+     "origen": "ia",
+     "agente": "coordinador"
+    }
+   ],
+   "confianza": {
+    "nivel": "alta",
+    "motivos": [
+     "precio reciente, fundamentales y noticias disponibles"
+    ],
+    "ia": "alta"
+   },
+   "limitaciones": [
+    "En FIBRAs parte de la distribucion puede ser reembolso de capital; el rendimiento real puede variar."
+   ],
+   "fuentes": [
+    {
+     "id": "P",
+     "nombre": "Yahoo Finance (no oficial): precio e historial diario de 1 ano",
+     "url": "https://finance.yahoo.com/quote/FMTY14.MX",
+     "fecha": "2026-12-15T20:59:39+00:00"
+    },
+    {
+     "id": "D",
+     "nombre": "Yahoo Finance (no oficial): historial de dividendos/distribuciones",
+     "url": "https://finance.yahoo.com/quote/FMTY14.MX",
+     "fecha": "2026-11-27"
+    },
+    {
+     "id": "F",
+     "nombre": "Yahoo Finance (no oficial): estadisticas y estados financieros resumidos",
+     "url": "https://finance.yahoo.com/quote/FMTY14.MX",
+     "fecha": "2026-12-16T00:35:52+00:00"
+    },
+    {
+     "id": "N3af2030ece",
+     "nombre": "Mexico Business News (via Google News)",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRU4zb0UxVkhoOExONGo4T1R1cThpZWdNc2VOS0kyLS1RSTRYNC1EQzVqRDgwdFBQbFRYWVFUZG1KWFJXcUEzejlqMk9WR2haT3NsbDZqNmp6Q2FrZ0dNVjBkR0hUUGlCcnFoNTYyNkVsRmVMWER1TzZncWh5dFY1NzBTcm42SHU5YUV2dzVESkl2UWlQSGpNUWZES1VsLWY0VEhBTk1oWjY?oc=5",
+     "fecha": "2026-12-15T05:24:03+00:00"
+    },
+    {
+     "id": "Nae7840d03d",
+     "nombre": "EL CEO (via Google News)",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1WdVJoMFNFTl9vS0FyTWJEM3JsRV9uZFRyUndoVGZxZmktUDVUSFB2TkUtX0N3bXZ6aWliQndRX1MwYnp6S0pfV1huQTNBRGxTekFpZWdTcllSQ2ZyTWVKRDJCQV80UktkRFZxdzRPdkdEZ0tfZS1FQjJn?oc=5",
+     "fecha": "2026-12-05T00:48:33+00:00"
+    }
+   ],
+   "errores": [],
+   "descartados_ia": 0,
+   "investigado": "2026-12-16T00:38:35+00:00",
+   "analisis_ia": "2026-12-16T00:38:35+00:00",
+   "modelo_ia": "gemini:gemini-flash-latest",
+   "reutilizado": false,
+   "ultima_investigacion": "2026-12-16T00:38:35+00:00"
+  },
+  {
+   "ticker": "FSHOP13",
+   "nombre": "Fibra Shop",
+   "tipo": "FIBRA",
+   "mercado": "BMV",
+   "sector": "Bienes raíces comercial",
+   "yahoo": "FSHOP13.MX",
+   "precio": {
+    "valor": 12.5,
+    "moneda": "MXN",
+    "as_of": "2026-12-15T20:51:38+00:00",
+    "antiguedad_dias": 0.2,
+    "fuente": "Yahoo Finance (no oficial)",
+    "url": "https://finance.yahoo.com/quote/FSHOP13.MX"
+   },
+   "metricas": {
+    "precio": 12.5,
+    "moneda": "MXN",
+    "cambio_1d_pct": 0.08,
+    "cambio_1m_pct": 0.81,
+    "cambio_1a_pct": 44.51,
+    "max_52s": 12.8,
+    "min_52s": 8.64,
+    "posicion_rango_52s_pct": 92.8,
+    "volumen_relativo": 0.44,
+    "volumen_promedio_20d": 62364,
+    "importe_promedio_20d": 779554,
+    "volatilidad_anual_pct": 17.5,
+    "caida_maxima_1a_pct": -12.0,
+    "dividendos_12m": 0.7926,
+    "pagos_12m": 4,
+    "rend_div_12m_pct": 6.34,
+    "ultimo_dividendo": 0.2119,
+    "ultimo_dividendo_fecha": "2026-11-06"
+   },
+   "fundamentales": {
+    "pe": 4.92,
+    "pe_futuro": 9.62,
+    "pb": 0.46,
+    "roe": 7.73,
+    "margen_neto": 52.52,
+    "margen_operativo": 65.92,
+    "crecimiento_ingresos": 7.3,
+    "deuda_capital": 50.79,
+    "flujo_libre": 3354170624.0,
+    "ingresos": 2718085888.0,
+    "beta": 0.15
+   },
+   "noticias": [],
+   "tipo_cambio": null,
+   "secciones": {
+    "mercado": [
+     {
+      "tipo": "hecho",
+      "texto": "Precio 12.5 MXN al cierre/consulta del 2026-12-15. Cambio del dia: 0.08%.",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "scanner"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Cambio en 1 mes: 0.81%; en 1 ano: 44.51%.",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "scanner"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Rango de 52 semanas: 8.64 a 12.8 MXN; hoy esta al 92.8% de ese rango.",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "scanner"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Volumen de hoy: 0.44 veces su promedio de 20 dias.",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "scanner"
+     }
+    ],
+    "fundamental": [
+     {
+      "tipo": "hecho",
+      "texto": "Pago 0.7926 MXN en 4 pagos en 12 meses: rendimiento de 6.34% sobre el precio actual.",
+      "fuentes": [
+       "D",
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "fundamental"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "P/U 4.92; P/VL 0.46; ROE 7.73%; margen neto 52.52%; deuda/capital 50.79%.",
+      "fuentes": [
+       "F"
+      ],
+      "origen": "datos",
+      "agente": "fundamental"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Registra un múltiplo P/U de 4.92 y P/VL de 0.46, junto con un ROE de 7.73% y margen neto de 52.52%.",
+      "fuentes": [
+       "F"
+      ],
+      "origen": "ia",
+      "agente": "fundamental"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Su deuda respecto al capital es de 50.79 y su rendimiento por dividendo en los últimos 12 meses alcanza 6.34%.",
+      "fuentes": [
+       "F",
+       "D"
+      ],
+      "origen": "ia",
+      "agente": "fundamental"
+     },
+     {
+      "tipo": "opinion",
+      "texto": "Recuerda que las distribuciones pagadas por un FIBRA pueden contener parte como reembolso de capital para el tenedor.",
+      "fuentes": [
+       "D"
+      ],
+      "origen": "ia",
+      "agente": "fundamental"
+     }
+    ],
+    "noticias": [],
+    "riesgos": [
+     {
+      "tipo": "hecho",
+      "texto": "Volatilidad anual: 17.5%. Caida maxima en 1 ano: -12%.",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "riesgos"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Liquidez: se negocian en promedio 779,554 MXN al dia (20 dias).",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "riesgos"
+     },
+     {
+      "tipo": "opinion",
+      "texto": "Un escenario desfavorable sería la desocupación de centros comerciales, afectando su moderado crecimiento de ingresos de 7.3%.",
+      "fuentes": [
+       "F"
+      ],
+      "origen": "ia",
+      "agente": "riesgos"
+     }
+    ]
+   },
+   "razones": [
+    {
+     "tipo": "hecho",
+     "texto": "Muestra una valuación baja con P/VL de 0.46 y P/U de 4.92, junto con un dividendo de 6.34%.",
+     "fuentes": [
+      "F",
+      "D"
+     ],
+     "origen": "ia",
+     "agente": "coordinador"
+    },
+    {
+     "tipo": "opinion",
+     "texto": "Puede ser interesante para estudiar valoraciones castigadas, aunque sus ingresos muestran un crecimiento moderado de 7.3%.",
+     "fuentes": [
+      "F"
+     ],
+     "origen": "ia",
+     "agente": "coordinador"
+    }
+   ],
+   "confianza": {
+    "nivel": "media",
+    "motivos": [
+     "sin noticias recientes"
+    ],
+    "ia": "alta"
+   },
+   "limitaciones": [
+    "En FIBRAs parte de la distribucion puede ser reembolso de capital; el rendimiento real puede variar.",
+    "Sin noticias en los ultimos 10 dias en Google News."
+   ],
+   "fuentes": [
+    {
+     "id": "P",
+     "nombre": "Yahoo Finance (no oficial): precio e historial diario de 1 ano",
+     "url": "https://finance.yahoo.com/quote/FSHOP13.MX",
+     "fecha": "2026-12-15T20:51:38+00:00"
+    },
+    {
+     "id": "D",
+     "nombre": "Yahoo Finance (no oficial): historial de dividendos/distribuciones",
+     "url": "https://finance.yahoo.com/quote/FSHOP13.MX",
+     "fecha": "2026-11-06"
+    },
+    {
+     "id": "F",
+     "nombre": "Yahoo Finance (no oficial): estadisticas y estados financieros resumidos",
+     "url": "https://finance.yahoo.com/quote/FSHOP13.MX",
+     "fecha": "2026-12-16T00:35:53+00:00"
+    }
+   ],
+   "errores": [],
+   "descartados_ia": 1,
+   "investigado": "2026-12-16T00:38:35+00:00",
+   "analisis_ia": "2026-12-16T00:38:35+00:00",
+   "modelo_ia": "gemini:gemini-flash-latest",
+   "reutilizado": false,
+   "ultima_investigacion": "2026-12-16T00:38:35+00:00"
+  },
+  {
+   "ticker": "DANHOS13",
+   "nombre": "Fibra Danhos",
+   "tipo": "FIBRA",
+   "mercado": "BMV",
+   "sector": "Bienes raíces comercial/oficinas",
+   "yahoo": "DANHOS13.MX",
+   "precio": {
+    "valor": 28.55,
+    "moneda": "MXN",
+    "as_of": "2026-12-15T20:59:39+00:00",
+    "antiguedad_dias": 0.2,
+    "fuente": "Yahoo Finance (no oficial)",
+    "url": "https://finance.yahoo.com/quote/DANHOS13.MX"
+   },
+   "metricas": {
+    "precio": 28.55,
+    "moneda": "MXN",
+    "cambio_1d_pct": -0.52,
+    "cambio_1m_pct": -3.68,
+    "cambio_1a_pct": 2.15,
+    "max_52s": 30.08,
+    "min_52s": 25.03,
+    "posicion_rango_52s_pct": 69.7,
+    "volumen_relativo": 1.53,
+    "volumen_promedio_20d": 395730,
+    "importe_promedio_20d": 11298097,
+    "volatilidad_anual_pct": 20.1,
+    "caida_maxima_1a_pct": -13.2,
+    "dividendos_12m": 1.8,
+    "pagos_12m": 4,
+    "rend_div_12m_pct": 6.3,
+    "ultimo_dividendo": 0.45,
+    "ultimo_dividendo_fecha": "2026-11-11"
+   },
+   "fundamentales": {
+    "pe": 8.23,
+    "pe_futuro": 9.14,
+    "pb": 0.7,
+    "roe": 8.48,
+    "margen_neto": 66.45,
+    "margen_operativo": 66.29,
+    "crecimiento_ingresos": 8.6,
+    "deuda_capital": 17.03,
+    "flujo_libre": 3593726208.0,
+    "ingresos": 8079397888.0,
+    "beta": 0.02
+   },
+   "noticias": [],
+   "tipo_cambio": null,
+   "secciones": {
+    "mercado": [
+     {
+      "tipo": "hecho",
+      "texto": "Precio 28.55 MXN al cierre/consulta del 2026-12-15. Cambio del dia: -0.52%.",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "scanner"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Cambio en 1 mes: -3.68%; en 1 ano: 2.15%.",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "scanner"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Rango de 52 semanas: 25.03 a 30.08 MXN; hoy esta al 69.7% de ese rango.",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "scanner"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Volumen de hoy: 1.53 veces su promedio de 20 dias.",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "scanner"
+     }
+    ],
+    "fundamental": [
+     {
+      "tipo": "hecho",
+      "texto": "Pago 1.8 MXN en 4 pagos en 12 meses: rendimiento de 6.3% sobre el precio actual.",
+      "fuentes": [
+       "D",
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "fundamental"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "P/U 8.23; P/VL 0.7; ROE 8.48%; margen neto 66.45%; deuda/capital 17.03%.",
+      "fuentes": [
+       "F"
+      ],
+      "origen": "datos",
+      "agente": "fundamental"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Cotiza con un P/U de 8.23 y P/VL de 0.7, manteniendo un ROE de 8.48% y margen neto de 66.45%.",
+      "fuentes": [
+       "F"
+      ],
+      "origen": "ia",
+      "agente": "fundamental"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Reporta una deuda sobre capital moderada de 17.03 y entregó un rendimiento por dividendo a 12 meses de 6.3%.",
+      "fuentes": [
+       "F",
+       "D"
+      ],
+      "origen": "ia",
+      "agente": "fundamental"
+     },
+     {
+      "tipo": "opinion",
+      "texto": "Como ocurre en el sector de FIBRAs, sus pagos anualizados pueden estar integrados parcialmente por reembolso de capital.",
+      "fuentes": [
+       "D"
+      ],
+      "origen": "ia",
+      "agente": "fundamental"
+     }
+    ],
+    "noticias": [],
+    "riesgos": [
+     {
+      "tipo": "hecho",
+      "texto": "Volatilidad anual: 20.1%. Caida maxima en 1 ano: -13.2%.",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "riesgos"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Liquidez: se negocian en promedio 11,298,097 MXN al dia (20 dias).",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "riesgos"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Tiene una volatilidad anual de 20.1%, caída máxima de -13.2% y negocia 11298097 MXN en promedio.",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "ia",
+      "agente": "riesgos"
+     },
+     {
+      "tipo": "opinion",
+      "texto": "Un escenario negativo plausible implicaría menor afluencia comercial u oficinas desocupadas que deterioren su margen operativo de 66.29%.",
+      "fuentes": [
+       "F"
+      ],
+      "origen": "ia",
+      "agente": "riesgos"
+     }
+    ]
+   },
+   "razones": [
+    {
+     "tipo": "hecho",
+     "texto": "Presenta una baja deuda sobre capital de 17.03 y un rendimiento por dividendo acumulado de 6.3%.",
+     "fuentes": [
+      "F",
+      "D"
+     ],
+     "origen": "ia",
+     "agente": "coordinador"
+    },
+    {
+     "tipo": "opinion",
+     "texto": "Es una alternativa sólida para evaluar inmuebles comerciales gracias a su bajo nivel de endeudamiento financiero.",
+     "fuentes": [
+      "F"
+     ],
+     "origen": "ia",
+     "agente": "coordinador"
+    }
+   ],
+   "confianza": {
+    "nivel": "media",
+    "motivos": [
+     "sin noticias recientes"
+    ],
+    "ia": "alta"
+   },
+   "limitaciones": [
+    "En FIBRAs parte de la distribucion puede ser reembolso de capital; el rendimiento real puede variar.",
+    "Sin noticias en los ultimos 10 dias en Google News."
+   ],
+   "fuentes": [
+    {
+     "id": "P",
+     "nombre": "Yahoo Finance (no oficial): precio e historial diario de 1 ano",
+     "url": "https://finance.yahoo.com/quote/DANHOS13.MX",
+     "fecha": "2026-12-15T20:59:39+00:00"
+    },
+    {
+     "id": "D",
+     "nombre": "Yahoo Finance (no oficial): historial de dividendos/distribuciones",
+     "url": "https://finance.yahoo.com/quote/DANHOS13.MX",
+     "fecha": "2026-11-11"
+    },
+    {
+     "id": "F",
+     "nombre": "Yahoo Finance (no oficial): estadisticas y estados financieros resumidos",
+     "url": "https://finance.yahoo.com/quote/DANHOS13.MX",
+     "fecha": "2026-12-16T00:35:54+00:00"
+    }
+   ],
+   "errores": [],
+   "descartados_ia": 0,
+   "investigado": "2026-12-16T00:38:35+00:00",
+   "analisis_ia": "2026-12-16T00:38:35+00:00",
+   "modelo_ia": "gemini:gemini-flash-latest",
+   "reutilizado": false,
+   "ultima_investigacion": "2026-12-16T00:38:35+00:00"
+  },
+  {
+   "ticker": "NEXT25",
+   "nombre": "Fibra Next",
+   "tipo": "FIBRA",
+   "mercado": "BMV",
+   "sector": "Bienes raíces industrial",
+   "yahoo": "NEXT25.MX",
+   "precio": {
+    "valor": 97.71,
+    "moneda": "MXN",
+    "as_of": "2026-12-15T20:58:39+00:00",
+    "antiguedad_dias": 0.2,
+    "fuente": "Yahoo Finance (no oficial)",
+    "url": "https://finance.yahoo.com/quote/NEXT25.MX"
+   },
+   "metricas": {
+    "precio": 97.71,
+    "moneda": "MXN",
+    "cambio_1d_pct": -0.79,
+    "cambio_1m_pct": -1.74,
+    "cambio_1a_pct": 1.25,
+    "max_52s": 100.0,
+    "min_52s": 90.35,
+    "posicion_rango_52s_pct": 76.3,
+    "volumen_relativo": 0.34,
+    "volumen_promedio_20d": 58874,
+    "importe_promedio_20d": 5752588,
+    "volatilidad_anual_pct": 17.3,
+    "caida_maxima_1a_pct": -9.7,
+    "dividendos_12m": 5.9266,
+    "pagos_12m": 4,
+    "rend_div_12m_pct": 6.07,
+    "ultimo_dividendo": 1.65,
+    "ultimo_dividendo_fecha": "2026-11-06"
+   },
+   "fundamentales": {
+    "pe": null,
+    "pe_futuro": 13.1,
+    "pb": 0.9,
+    "roe": 18.6,
+    "margen_neto": 50.16,
+    "margen_operativo": 85.5,
+    "crecimiento_ingresos": 2252.6,
+    "deuda_capital": 50.76,
+    "flujo_libre": 1300057600.0,
+    "ingresos": 10001859584.0,
+    "beta": null
+   },
+   "noticias": [],
+   "tipo_cambio": null,
+   "secciones": {
+    "mercado": [
+     {
+      "tipo": "hecho",
+      "texto": "Precio 97.71 MXN al cierre/consulta del 2026-12-15. Cambio del dia: -0.79%.",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "scanner"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Cambio en 1 mes: -1.74%; en 1 ano: 1.25%.",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "scanner"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Rango de 52 semanas: 90.35 a 100 MXN; hoy esta al 76.3% de ese rango.",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "scanner"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Volumen de hoy: 0.34 veces su promedio de 20 dias.",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "scanner"
+     }
+    ],
+    "fundamental": [
+     {
+      "tipo": "hecho",
+      "texto": "Pago 5.9266 MXN en 4 pagos en 12 meses: rendimiento de 6.07% sobre el precio actual.",
+      "fuentes": [
+       "D",
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "fundamental"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "P/VL 0.9; ROE 18.6%; margen neto 50.16%; deuda/capital 50.76%.",
+      "fuentes": [
+       "F"
+      ],
+      "origen": "datos",
+      "agente": "fundamental"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Su múltiplo P/U aparece como null en los datos, mientras que su P/VL es 0.9 y su ROE alcanza 18.6%.",
+      "fuentes": [
+       "F"
+      ],
+      "origen": "ia",
+      "agente": "fundamental"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Muestra una deuda sobre capital de 50.76 y reporta un rendimiento por dividendo acumulado en 12 meses de 6.07%.",
+      "fuentes": [
+       "F",
+       "D"
+      ],
+      "origen": "ia",
+      "agente": "fundamental"
+     },
+     {
+      "tipo": "opinion",
+      "texto": "Ten en cuenta que el flujo distribuido por un FIBRA puede contener componentes calificados como reembolso de capital.",
+      "fuentes": [
+       "D"
+      ],
+      "origen": "ia",
+      "agente": "fundamental"
+     }
+    ],
+    "noticias": [],
+    "riesgos": [
+     {
+      "tipo": "hecho",
+      "texto": "Volatilidad anual: 17.3%. Caida maxima en 1 ano: -9.7%.",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "riesgos"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Liquidez: se negocian en promedio 5,752,588 MXN al dia (20 dias).",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "riesgos"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Su caída máxima anual fue de -9.7% con volatilidad de 17.3%, pero el dato de beta no está disponible.",
+      "fuentes": [
+       "P",
+       "F"
+      ],
+      "origen": "ia",
+      "agente": "riesgos"
+     },
+     {
+      "tipo": "opinion",
+      "texto": "Un escenario negativo sería una falta de liquidez en el mercado, dado su moderado importe promedio de 5752588 MXN.",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "ia",
+      "agente": "riesgos"
+     }
+    ]
+   },
+   "razones": [
+    {
+     "tipo": "hecho",
+     "texto": "Su múltiplo P/U y su indicador beta aparecen como null, pero su dividendo a 12 meses es 6.07%.",
+     "fuentes": [
+      "F",
+      "D"
+     ],
+     "origen": "ia",
+     "agente": "coordinador"
+    },
+    {
+     "tipo": "opinion",
+     "texto": "Conviene estudiarla con precaución debido a que carece de métricas esenciales de valuación en el reporte.",
+     "fuentes": [
+      "F"
+     ],
+     "origen": "ia",
+     "agente": "coordinador"
+    }
+   ],
+   "confianza": {
+    "nivel": "media",
+    "motivos": [
+     "sin noticias recientes"
+    ],
+    "ia": "media"
+   },
+   "limitaciones": [
+    "En FIBRAs parte de la distribucion puede ser reembolso de capital; el rendimiento real puede variar.",
+    "Sin noticias en los ultimos 10 dias en Google News."
+   ],
+   "fuentes": [
+    {
+     "id": "P",
+     "nombre": "Yahoo Finance (no oficial): precio e historial diario de 1 ano",
+     "url": "https://finance.yahoo.com/quote/NEXT25.MX",
+     "fecha": "2026-12-15T20:58:39+00:00"
+    },
+    {
+     "id": "D",
+     "nombre": "Yahoo Finance (no oficial): historial de dividendos/distribuciones",
+     "url": "https://finance.yahoo.com/quote/NEXT25.MX",
+     "fecha": "2026-11-06"
+    },
+    {
+     "id": "F",
+     "nombre": "Yahoo Finance (no oficial): estadisticas y estados financieros resumidos",
+     "url": "https://finance.yahoo.com/quote/NEXT25.MX",
+     "fecha": "2026-12-16T00:35:55+00:00"
+    }
+   ],
+   "errores": [],
+   "descartados_ia": 0,
+   "investigado": "2026-12-16T00:38:35+00:00",
+   "analisis_ia": "2026-12-16T00:38:35+00:00",
+   "modelo_ia": "gemini:gemini-flash-latest",
+   "reutilizado": false,
+   "ultima_investigacion": "2026-12-16T00:38:35+00:00"
+  },
+  {
+   "ticker": "BBAJIOO",
+   "nombre": "Banco del Bajío",
+   "tipo": "Acción",
+   "mercado": "BMV",
+   "sector": "Bancos",
+   "yahoo": "BBAJIOO.MX",
+   "precio": {
+    "valor": 52.34,
+    "moneda": "MXN",
+    "as_of": "2026-12-15T20:59:59+00:00",
+    "antiguedad_dias": 0.1,
+    "fuente": "Yahoo Finance (no oficial)",
+    "url": "https://finance.yahoo.com/quote/BBAJIOO.MX"
+   },
+   "metricas": {
+    "precio": 52.34,
+    "moneda": "MXN",
+    "cambio_1d_pct": -0.68,
+    "cambio_1m_pct": -5.73,
+    "cambio_1a_pct": 6.12,
+    "max_52s": 60.67,
+    "min_52s": 45.15,
+    "posicion_rango_52s_pct": 46.3,
+    "volumen_relativo": 0.55,
+    "volumen_promedio_20d": 2628074,
+    "importe_promedio_20d": 137553388,
+    "volatilidad_anual_pct": 27.2,
+    "caida_maxima_1a_pct": -15.2,
+    "dividendos_12m": 3.814,
+    "pagos_12m": 2,
+    "rend_div_12m_pct": 7.29,
+    "ultimo_dividendo": 1.907,
+    "ultimo_dividendo_fecha": "2026-09-03"
+   },
+   "fundamentales": {
+    "pe": 7.89,
+    "pe_futuro": 6.84,
+    "pb": 1.26,
+    "roe": 16.81,
+    "margen_neto": 37.73,
+    "margen_operativo": 51.16,
+    "crecimiento_ingresos": -8.0,
+    "deuda_capital": null,
+    "flujo_libre": null,
+    "ingresos": 21458567168.0,
+    "beta": 0.15
+   },
+   "noticias": [
+    {
+     "id": "Na7ed7f97ba",
+     "titulo": "Bolsa Mexicana pierde 1.12 %, hila su tercera caída y llega a 68 mil 358.04 puntos",
+     "medio": "El Informador",
+     "publicado": "2026-12-15T00:54:08+00:00",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQmU5TW9sWUtJeXRESk5XTlVtZm8yRmQzRzJma2dCcXh5ZngwVk5ZcTc5WGRuT3dBOHhnZjdjRkNSTUNTUGpIQTZSeTNKWG1LS0NhOEMzOUlUSlhlcV9fQW50LXQzMmtQWVlTNmpwZlZMVUUwLUJINTBmbmVTUHhsejhLby01YnJMdV9BQ1RWano5TW9hR2QxZHhBaU10UWtMN3dwdkJ5OHBONGdjQWEzaE42QTdzOERBS0ZGX1pnNmZ2d3JJUHprcFVKbm1xN0XSAdQBQVVfeXFMUDFLQlpUR1VDd2JLdVVUMlQyRURkbFJhT3ZZWm5PYUVRTk11aW9mTjdwLXR4VGFoNTdzQXJJa09qVGx6cl82RkM3ZWpmU2dLS183OV9uUWE5TXA3U05uWVdzWU5sVVMtVU44RW15RXlLWjlodG02XzRMTkZBLTMxUkw0QTFFbVRKNmJjYUN3NFd2YVRlMDdlZmd0dklQRHJGRFFJLTdhaFA0R2NfcWNQYnlUREZsYXpxSXFEQTNOSy0tTVdSa2tvOUdaYldnRGVIU1VhaHM?oc=5"
+    },
+    {
+     "id": "N4791ad7a85",
+     "titulo": "El precio del dólar baja en México: el peso mexicano gana terreno este domingo 13 de diciembre",
+     "medio": "Diario del Yaqui",
+     "publicado": "2026-12-13T16:01:00+00:00",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVDlYR3FkaHdiS3F2ZGJqOEFaeUx1eXVqSGRqc0xpTk9nNHVRUWpXWXR0ZUVOWUIyenZUa1h0dHljYkxWRmM3cDhWdjRwU0E2UU1ySERXRGZlM3phdVBUTVhnTXF5SV9QdW1qNkE2bTBzR3pZZjBBRm1ScjE4VXVPcTBGYlFWY0RvV0YyZk4xbUFLRXNyTGRhVFdVV0FVTTU3X1g2VW5Jd2MyMEwtOHk0Z3Z1dkt3cG8xcm4xQXRobEdyUjQ4bU9iV3l1UFp6aTVC0gHWAUFVX3lxTE5hejhWRjQtOTBmYXJQSXpja1l1UGVFQTBUS3BzQ1Q2RWRjeWk4M29GeXk5Zl9xVXdHWEpfc0o4QkhibHFHMHdqNS1TNl9CZFU0RU5GTlpnLU0weGpZVU81MXhDUmliaVNWM0EzbWJmNF9IaDVhT2NQSEZ5WnREdG1CQjY3UGNfZEE5TjFsekVfamxoVnJZNGliMVJjOEduU3ptbmNvUEZCRDB2eGsyMFl4bWd1cWQxSTJzY18yU3V3Q1VTbFMyc2dZS0hILXdabl96SElxWXc?oc=5"
+    },
+    {
+     "id": "N4668984d18",
+     "titulo": "Precio del dólar hoy 11 de diciembre: ¿subió o bajó? Consulta la compra y venta en los bancos de México",
+     "medio": "Diario del Yaqui",
+     "publicado": "2026-12-11T15:30:00+00:00",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNMm4zVDRoc2VzTzlCS0U2VWo3X3Q5ZXBEWlFMQVpJNmlfRTJWWVVXYUhRY3BncU9aVV8zLV9sMU9rRW5xNF9aSXF0Zlo2T0Q3MkVKNVM4b1RkNzRua2IyYlM3OVdRU1BqUUdWLXhyek9oTWpVdzg4TzFnekRyZTJ3eGN0Qzd3cWg1cG9YZGh6OFBZd1Z3bjVOYldtRm9aVjU0UUtNSU5XQjVMYnZCUnc0bVlSTmczeG0xUHJGSEZjVFFFQTJFUnFNMUc5SzVUeHVKQ3BaR0psT0pVd9IB3wFBVV95cUxNXzdSUUxNNzd2ZU5RejJIMG4xM0stMXQ3dmhKQ21mcnJDZGZqNGx6aDM0S0Y2dzVzWTFmb2JILWRwTHQybFNiUGlGb0tjZWRXNEFmM0FEcjhvTTdPNnJiOXM4UHg0QkxnUTFMYmI4eHBqUnVvUXZ3Z0JXSnpudDVPcDhXcTQ3TzBUUC1hSlpVTlhCNno2a2Q1RHdVOXA3eWRuczVPNTVOOW0weHM3cTlxdmFudzIyMldfaEttTEVURWpuMERlemp6WGlPU0t6cl9OTUVrQWh0TVBTYW0wQU1N?oc=5"
+    },
+    {
+     "id": "Nac78cfc2ba",
+     "titulo": "Guanajuato: Todos estos bancos cerrarán el 12 de diciembre, justo antes de la quincena",
+     "medio": "La Silla Rota",
+     "publicado": "2026-12-05T18:34:00+00:00",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZ1ZhUXdNN2tXM1Z6WGd4V3ZHV0xLWTVOb0twZ0dsQ0hzV3VrQmQxYWtsaFVnVER2TnQ1UHZGSlJzSkhQejYxOFVIR0lKWWZYalUtMTJtUFV2dGQtNUpWeEtLOXcxOHVpM3Y2cjVxWi1Ka1d4RjJRa3FOQVBUTW85ZmxGVHZRRnVydTdHbEYycHZwSE82M085cUhsREFTbE9HNXg1TXczbFBGQTZ0M0g5dXViTDI5bHVIdWh3?oc=5"
+    }
+   ],
+   "tipo_cambio": null,
+   "secciones": {
+    "mercado": [
+     {
+      "tipo": "hecho",
+      "texto": "Precio 52.34 MXN al cierre/consulta del 2026-12-15. Cambio del dia: -0.68%.",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "scanner"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Cambio en 1 mes: -5.73%; en 1 ano: 6.12%.",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "scanner"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Rango de 52 semanas: 45.15 a 60.67 MXN; hoy esta al 46.3% de ese rango.",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "scanner"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Volumen de hoy: 0.55 veces su promedio de 20 dias.",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "scanner"
+     }
+    ],
+    "fundamental": [
+     {
+      "tipo": "hecho",
+      "texto": "Pago 3.814 MXN en 2 pagos en 12 meses: rendimiento de 7.29% sobre el precio actual.",
+      "fuentes": [
+       "D",
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "fundamental"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "P/U 7.89; P/VL 1.26; ROE 16.81%; margen neto 37.73%.",
+      "fuentes": [
+       "F"
+      ],
+      "origen": "datos",
+      "agente": "fundamental"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Tiene un P/U de 7.89 y P/VL de 1.26, con un ROE de 16.81% y un margen neto de 37.73%.",
+      "fuentes": [
+       "F"
+      ],
+      "origen": "ia",
+      "agente": "fundamental"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "El dato de deuda a capital y el flujo libre son null, mientras su rendimiento por dividendo es 7.29%.",
+      "fuentes": [
+       "F",
+       "D"
+      ],
+      "origen": "ia",
+      "agente": "fundamental"
+     }
+    ],
+    "noticias": [
+     {
+      "tipo": "hecho",
+      "texto": "El Informador (2026-12-15): Bolsa Mexicana pierde 1.12 %, hila su tercera caída y llega a 68 mil 358.04 puntos",
+      "fuentes": [
+       "Na7ed7f97ba"
+      ],
+      "origen": "datos",
+      "agente": "noticias"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Diario del Yaqui (2026-12-13): El precio del dólar baja en México: el peso mexicano gana terreno este domingo 13 de diciembre",
+      "fuentes": [
+       "N4791ad7a85"
+      ],
+      "origen": "datos",
+      "agente": "noticias"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Diario del Yaqui (2026-12-11): Precio del dólar hoy 11 de diciembre: ¿subió o bajó? Consulta la compra y venta en los bancos de México",
+      "fuentes": [
+       "N4668984d18"
+      ],
+      "origen": "datos",
+      "agente": "noticias"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "La Silla Rota informó el 2026-12-05T18:34:00+00:00 que varias sucursales bancarias cerrarían el 12 de diciembre en Guanajuato.",
+      "fuentes": [
+       "Nac78cfc2ba"
+      ],
+      "origen": "ia",
+      "agente": "noticias"
+     },
+     {
+      "tipo": "opinion",
+      "texto": "A mi parecer, los artículos sobre el dólar y el índice accionario son noticias generales que no describen la situación financiera particular del banco.",
+      "fuentes": [
+       "Na7ed7f97ba",
+       "N4791ad7a85",
+       "N4668984d18"
+      ],
+      "origen": "ia",
+      "agente": "noticias"
+     }
+    ],
+    "riesgos": [
+     {
+      "tipo": "hecho",
+      "texto": "Volatilidad anual: 27.2%. Caida maxima en 1 ano: -15.2%.",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "riesgos"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Liquidez: se negocian en promedio 137,553,388 MXN al dia (20 dias).",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "riesgos"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Muestra volatilidad de 27.2% y caída máxima de -15.2%, aunque no reporta datos de deuda ni flujo libre.",
+      "fuentes": [
+       "P",
+       "F"
+      ],
+      "origen": "ia",
+      "agente": "riesgos"
+     },
+     {
+      "tipo": "opinion",
+      "texto": "Un escenario adverso sería un mayor deterioro en la demanda bancaria que acentúe su crecimiento negativo de ingresos de -8.0%.",
+      "fuentes": [
+       "F"
+      ],
+      "origen": "ia",
+      "agente": "riesgos"
+     }
+    ]
+   },
+   "razones": [
+    {
+     "tipo": "hecho",
+     "texto": "Cotiza con un P/U de 7.89 y dividendo de 7.29%, pero sus datos de deuda y flujo son null.",
+     "fuentes": [
+      "F",
+      "D"
+     ],
+     "origen": "ia",
+     "agente": "coordinador"
+    },
+    {
+     "tipo": "opinion",
+     "texto": "Llama la atención por su rendimiento distribuido, aunque la ausencia de información de balance limita el análisis.",
+     "fuentes": [
+      "F"
+     ],
+     "origen": "ia",
+     "agente": "coordinador"
+    }
+   ],
+   "confianza": {
+    "nivel": "media",
+    "motivos": [
+     "precio reciente, fundamentales y noticias disponibles"
+    ],
+    "ia": "media"
+   },
+   "limitaciones": [],
+   "fuentes": [
+    {
+     "id": "P",
+     "nombre": "Yahoo Finance (no oficial): precio e historial diario de 1 ano",
+     "url": "https://finance.yahoo.com/quote/BBAJIOO.MX",
+     "fecha": "2026-12-15T20:59:59+00:00"
+    },
+    {
+     "id": "D",
+     "nombre": "Yahoo Finance (no oficial): historial de dividendos/distribuciones",
+     "url": "https://finance.yahoo.com/quote/BBAJIOO.MX",
+     "fecha": "2026-09-03"
+    },
+    {
+     "id": "F",
+     "nombre": "Yahoo Finance (no oficial): estadisticas y estados financieros resumidos",
+     "url": "https://finance.yahoo.com/quote/BBAJIOO.MX",
+     "fecha": "2026-12-16T00:35:56+00:00"
+    },
+    {
+     "id": "Na7ed7f97ba",
+     "nombre": "El Informador (via Google News)",
+     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQmU5TW9sWUtJeXRESk5XTlVtZm8yRmQzRzJma2dCcXh5ZngwVk5ZcTc5WGRuT3dBOHhnZjdjRkNSTUNTUGpIQTZSeTNKWG1LS0NhOEMzOUlUSlhlcV9fQW50LXQzMmtQWVlTNmpwZlZMVUUwLUJINTBmbmVTUHhsejhLby01YnJMdV9BQ1RWano5TW9hR2QxZHhBaU10UWtMN3dwdkJ5OHBONGdjQWEzaE42QTdzOERBS0ZGX1pnNmZ2d3JJUHprcFVKbm1xN0XSAdQBQVVfeXFMUDFLQlpUR1VDd2JLdVVUMlQyRURkbFJhT3ZZWm5PYUVRTk11aW9mTjdwLXR4VGFoNTdzQXJJa09qVGx6cl82RkM3ZWpmU2dLS183OV9uUWE5TXA3U05uWVdzWU5sVVMtVU44RW15RXlLWjlodG02XzRMTkZBLTMxUkw0QTFFbVRKNmJjYUN3NFd2YVRlMDdlZmd0dklQRHJGRFFJLTdhaFA0R2NfcWNQYnlUREZsYXpxSXFEQTNOSy0tTVdSa2tvOUdaYldnRGVIU1VhaHM?oc=5",
+     "fecha": "2026-12-15T00:54:08+00:00"
+    },
+    {
+     "id": "N4791ad7a85",
+     "nombre": "Diario del Yaqui (via Google News)",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVDlYR3FkaHdiS3F2ZGJqOEFaeUx1eXVqSGRqc0xpTk9nNHVRUWpXWXR0ZUVOWUIyenZUa1h0dHljYkxWRmM3cDhWdjRwU0E2UU1ySERXRGZlM3phdVBUTVhnTXF5SV9QdW1qNkE2bTBzR3pZZjBBRm1ScjE4VXVPcTBGYlFWY0RvV0YyZk4xbUFLRXNyTGRhVFdVV0FVTTU3X1g2VW5Jd2MyMEwtOHk0Z3Z1dkt3cG8xcm4xQXRobEdyUjQ4bU9iV3l1UFp6aTVC0gHWAUFVX3lxTE5hejhWRjQtOTBmYXJQSXpja1l1UGVFQTBUS3BzQ1Q2RWRjeWk4M29GeXk5Zl9xVXdHWEpfc0o4QkhibHFHMHdqNS1TNl9CZFU0RU5GTlpnLU0weGpZVU81MXhDUmliaVNWM0EzbWJmNF9IaDVhT2NQSEZ5WnREdG1CQjY3UGNfZEE5TjFsekVfamxoVnJZNGliMVJjOEduU3ptbmNvUEZCRDB2eGsyMFl4bWd1cWQxSTJzY18yU3V3Q1VTbFMyc2dZS0hILXdabl96SElxWXc?oc=5",
+     "fecha": "2026-12-13T16:01:00+00:00"
+    },
+    {
+     "id": "N4668984d18",
+     "nombre": "Diario del Yaqui (via Google News)",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNMm4zVDRoc2VzTzlCS0U2VWo3X3Q5ZXBEWlFMQVpJNmlfRTJWWVVXYUhRY3BncU9aVV8zLV9sMU9rRW5xNF9aSXF0Zlo2T0Q3MkVKNVM4b1RkNzRua2IyYlM3OVdRU1BqUUdWLXhyek9oTWpVdzg4TzFnekRyZTJ3eGN0Qzd3cWg1cG9YZGh6OFBZd1Z3bjVOYldtRm9aVjU0UUtNSU5XQjVMYnZCUnc0bVlSTmczeG0xUHJGSEZjVFFFQTJFUnFNMUc5SzVUeHVKQ3BaR0psT0pVd9IB3wFBVV95cUxNXzdSUUxNNzd2ZU5RejJIMG4xM0stMXQ3dmhKQ21mcnJDZGZqNGx6aDM0S0Y2dzVzWTFmb2JILWRwTHQybFNiUGlGb0tjZWRXNEFmM0FEcjhvTTdPNnJiOXM4UHg0QkxnUTFMYmI4eHBqUnVvUXZ3Z0JXSnpudDVPcDhXcTQ3TzBUUC1hSlpVTlhCNno2a2Q1RHdVOXA3eWRuczVPNTVOOW0weHM3cTlxdmFudzIyMldfaEttTEVURWpuMERlemp6WGlPU0t6cl9OTUVrQWh0TVBTYW0wQU1N?oc=5",
+     "fecha": "2026-12-11T15:30:00+00:00"
+    },
+    {
+     "id": "Nac78cfc2ba",
+     "nombre": "La Silla Rota (via Google News)",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZ1ZhUXdNN2tXM1Z6WGd4V3ZHV0xLWTVOb0twZ0dsQ0hzV3VrQmQxYWtsaFVnVER2TnQ1UHZGSlJzSkhQejYxOFVIR0lKWWZYalUtMTJtUFV2dGQtNUpWeEtLOXcxOHVpM3Y2cjVxWi1Ka1d4RjJRa3FOQVBUTW85ZmxGVHZRRnVydTdHbEYycHZwSE82M085cUhsREFTbE9HNXg1TXczbFBGQTZ0M0g5dXViTDI5bHVIdWh3?oc=5",
+     "fecha": "2026-12-05T18:34:00+00:00"
+    }
+   ],
+   "errores": [],
+   "descartados_ia": 0,
+   "investigado": "2026-12-16T00:38:35+00:00",
+   "analisis_ia": "2026-12-16T00:38:35+00:00",
+   "modelo_ia": "gemini:gemini-flash-latest",
+   "reutilizado": false,
+   "ultima_investigacion": "2026-12-16T00:38:35+00:00"
+  },
+  {
+   "ticker": "WALMEX",
+   "nombre": "Walmart de México",
+   "tipo": "Acción",
+   "mercado": "BMV",
+   "sector": "Consumo básico",
+   "yahoo": "WALMEX.MX",
+   "precio": {
+    "valor": 49.47,
+    "moneda": "MXN",
+    "as_of": "2026-12-15T20:59:59+00:00",
+    "antiguedad_dias": 0.2,
+    "fuente": "Yahoo Finance (no oficial)",
+    "url": "https://finance.yahoo.com/quote/WALMEX.MX"
+   },
+   "metricas": {
+    "precio": 49.47,
+    "moneda": "MXN",
+    "cambio_1d_pct": -0.76,
+    "cambio_1m_pct": -9.51,
+    "cambio_1a_pct": -15.8,
+    "max_52s": 59.1,
+    "min_52s": 45.15,
+    "posicion_rango_52s_pct": 31.0,
+    "volumen_relativo": 1.1,
+    "volumen_promedio_20d": 16321879,
+    "importe_promedio_20d": 807443366,
+    "volatilidad_anual_pct": 21.8,
+    "caida_maxima_1a_pct": -23.6,
+    "dividendos_12m": 2.01,
+    "pagos_12m": 3,
+    "rend_div_12m_pct": 4.06,
+    "ultimo_dividendo": 0.58,
+    "ultimo_dividendo_fecha": "2026-12-08"
+   },
+   "fundamentales": {
+    "pe": 17.36,
+    "pe_futuro": 15.85,
+    "pb": 3.41,
+    "roe": 20.89,
+    "margen_neto": 4.8,
+    "margen_operativo": 7.55,
+    "crecimiento_ingresos": 3.0,
+    "deuda_capital": 33.84,
+    "flujo_libre": 15403486208.0,
+    "ingresos": 1026849767424.0,
+    "beta": -0.06
+   },
+   "noticias": [
+    {
+     "id": "N2ebcedb506",
+     "titulo": "Grupo México, América Móvil, Walmex y FEMSA ponen a México en el top 10 de las empresas más valiosas según Wall Street",
+     "medio": "El Heraldo de Saltillo",
+     "publicado": "2026-12-15T19:08:14+00:00",
+     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNeXJETzVGTV9MQ0Z6Vkhxd3dmb2poalBVUWZBb2NwdVc2MS1nS0czQnZNMGZQSzVCTHhHcUVGOWwyNG9BblVocUh2bVBTQ3hPazdXRGhqNjdpWTRTTlh2NEFrdTQ4bllMMUFSbUhucEc0WnFCU0w3NnZ0QnA4RFJNaHQxUUtOcld1b3pVQWZRV3ZHeGhJQjV3M3FqS3B0UHVSakFwVVVTdFpyOUlVcE1QYTdlUlB5OElhVUpDaVd4OUJLMEFiZkh2MVVMNVltaWJxTkk4WF9mVkRjdlFUSzM1Q19WN0RTYkpJSU54aEx0dkI?oc=5"
+    },
+    {
+     "id": "N1eb9634d9b",
+     "titulo": "Frescura en Walmart: Ofertas del 15 al 21 de diciembre",
+     "medio": "El Informador",
+     "publicado": "2026-12-15T13:52:48+00:00",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNjVMUGVfbWZYaFBkeUd4S25ud01jREpFN21tUTdvX3o2c0V6THdVcGhnaEF5LWY1SEE5WGJSNEpmZVllRE1JaGVucmNpZ0J3amRjcUFWZ1cxMVJualR2ZHBsWlh5NDFyX25yanBWbmE2WnB0dUV4WWJONF9QVm9fMXk2WEtsQjlTOEZjSDRON21kVTd1LXotQkhEMzJqcF9KcWd1a0ZvQ0k0SkpkZWpRbFcyTEdPTnhw0gG-AUFVX3lxTE5fUThNT1lGU2lTajQ1OWlaTFZsNHBvcThxQ216SFcwTzhYX0RDQXNsR0dnUmZyYnB3aXo3Q2lwT0ZUaTdUQlVvQmhteFFuUzV6dzUzSU5VZ3pJaVRZSHdWY2dVLV9KMDFMdFl4dWdHRURLWmtVUUd2TlNYYk14bi1qODdmdDBJSVppNUU0R0ViRXB0ZXZjNGRaLXBKRVYxQXZ5Z2NkcVg0X1p6SEJHX3gzRjBkQ1FMU3poSWxvTUE?oc=5"
+    },
+    {
+     "id": "Nd8168a4719",
+     "titulo": "Soriana amplía servicios financieros en sus tiendas; Walmart se despide de Cuenta Cashi - La Prensa",
+     "medio": "El Sol de México",
+     "publicado": "2026-12-15T01:53:16+00:00",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZmdJeHBpT3QyZGRYM1hUNWxIU1JLNHU0Qkk4bnRUZVBkbUJNVmNJM1hZQTRWUG1mQV9fU2JjV29RdmNwNmdtcnVJMm1FYk1QaVBUSWxQaFFhd1ltRm1CUm4yNmsxMXM2V201R01CMXJPemhGS0lidjc2TGZaV0Jmd3JRSlZJQzFVRlBKRWlnbXhJZmJianJOLXlpWE1nTlZ4VDR5UnF4YmxhNURFT0NESlY1OEl1RnFNdnZCTXEycWhWZVM0NHVza1ZHN0N5Zw?oc=5"
+    },
+    {
+     "id": "Na5c9260136",
+     "titulo": "El retail media llega al pasillo: qué significan las nuevas tiendas de Walmart México para el trade marketing",
+     "medio": "InformaBTL",
+     "publicado": "2026-12-14T15:13:03+00:00",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNc0F2amFzeXIyazMwc3Yzb0VoMDBqWFlQcWI2Y29DUURjdlRjTnlLbzJTMFNuX0hzMzBrVmF1Si02dWV6NlpWbjRGMFgxb1NGb1E0N1dMenFQR0NTdVRnS3dRbGtGYlRVbThzSGloS1N0aERzU28yOWNmT19nbnRDa2lXak5Pck5zellHR2pn?oc=5"
+    },
+    {
+     "id": "Na433ab0c8f",
+     "titulo": "76% de los mexicanos compara precios y 58% combina canales físicos y digitales durante la temporada: así Walmart de México acompaña a las familias a celebrar",
+     "medio": "PR Newswire",
+     "publicado": "2026-12-14T14:00:00+00:00",
+     "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxOdHJhY2hfVzJJdnN5TEhUOXU4M3pfakZlcmRVTHI3ejktTmZpdEhfeV9vbEJCc09lQTVwUGxZdV82WjJtVkVZbkRkS3VscHd6cXpuWGtYWHdYSFgwcFFsQ1FPMHJxVi0zbkhfRGZzOWtDcFQ5Um5WRWZhSVZDamJTNXRJb3llTXMzMW4xWEpESE1sanloNzNUbkt2S1hMVmp4Qm9kUmpUcW9EdW5LRkd2NndmX1VqREh2elBiOV9BZ004Y2VJU2FtYzNFU3g5SlhaejBjQkRfQ3AtWmdaeTR3S1ZaeExTTWNQOE1hSTkzcU5OUy1NUHhfQW1UYlVkZTR3WWdCUjMtVUtBQ002akFOSDhKYzdMWlZkYk5GMmY5WDN2WWJBMEpFdk0ycGxmQngtRG5xSWtoY29POXJReVZkZnZxcjE?oc=5"
+    }
+   ],
+   "tipo_cambio": null,
+   "secciones": {
+    "mercado": [
+     {
+      "tipo": "hecho",
+      "texto": "Precio 49.47 MXN al cierre/consulta del 2026-12-15. Cambio del dia: -0.76%.",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "scanner"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Cambio en 1 mes: -9.51%; en 1 ano: -15.8%.",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "scanner"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Rango de 52 semanas: 45.15 a 59.1 MXN; hoy esta al 31% de ese rango.",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "scanner"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Volumen de hoy: 1.1 veces su promedio de 20 dias.",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "scanner"
+     }
+    ],
+    "fundamental": [
+     {
+      "tipo": "hecho",
+      "texto": "Pago 2.01 MXN en 3 pagos en 12 meses: rendimiento de 4.06% sobre el precio actual.",
+      "fuentes": [
+       "D",
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "fundamental"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "P/U 17.36; P/VL 3.41; ROE 20.89%; margen neto 4.8%; deuda/capital 33.84%.",
+      "fuentes": [
+       "F"
+      ],
+      "origen": "datos",
+      "agente": "fundamental"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Registra una valuación con P/U de 17.36 y P/VL de 3.41, exhibiendo un ROE de 20.89% y margen neto de 4.8%.",
+      "fuentes": [
+       "F"
+      ],
+      "origen": "ia",
+      "agente": "fundamental"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Su apalancamiento deuda sobre capital es de 33.84 y entrega un rendimiento por dividendo en 12 meses de 4.06%.",
+      "fuentes": [
+       "F",
+       "D"
+      ],
+      "origen": "ia",
+      "agente": "fundamental"
+     }
+    ],
+    "noticias": [
+     {
+      "tipo": "hecho",
+      "texto": "El Heraldo de Saltillo (2026-12-15): Grupo México, América Móvil, Walmex y FEMSA ponen a México en el top 10 de las empresas más valiosas según Wall Street",
+      "fuentes": [
+       "N2ebcedb506"
+      ],
+      "origen": "datos",
+      "agente": "noticias"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "El Informador (2026-12-15): Frescura en Walmart: Ofertas del 15 al 21 de diciembre",
+      "fuentes": [
+       "N1eb9634d9b"
+      ],
+      "origen": "datos",
+      "agente": "noticias"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "El Sol de México (2026-12-15): Soriana amplía servicios financieros en sus tiendas; Walmart se despide de Cuenta Cashi - La Prensa",
+      "fuentes": [
+       "Nd8168a4719"
+      ],
+      "origen": "datos",
+      "agente": "noticias"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "El Sol de México publicó el 2026-12-15T01:53:16+00:00 que Walmart se despide del servicio Cuenta Cashi.",
+      "fuentes": [
+       "Nd8168a4719"
+      ],
+      "origen": "ia",
+      "agente": "noticias"
+     },
+     {
+      "tipo": "opinion",
+      "texto": "Desde mi perspectiva, dar de baja esta opción podría implicar cambios en la oferta de servicios y pagos digitales para sus clientes.",
+      "fuentes": [
+       "Nd8168a4719"
+      ],
+      "origen": "ia",
+      "agente": "noticias"
+     }
+    ],
+    "riesgos": [
+     {
+      "tipo": "hecho",
+      "texto": "Volatilidad anual: 21.8%. Caida maxima en 1 ano: -23.6%.",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "riesgos"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Liquidez: se negocian en promedio 807,443,366 MXN al dia (20 dias).",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "riesgos"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Ofrece alta liquidez con 807443366 MXN negociados al día, pero su caída máxima anual alcanzó -23.6%.",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "ia",
+      "agente": "riesgos"
+     },
+     {
+      "tipo": "opinion",
+      "texto": "Un escenario negativo plausible es una mayor debilidad del consumo minorista que frene su bajo crecimiento de ingresos de 3.0%.",
+      "fuentes": [
+       "F"
+      ],
+      "origen": "ia",
+      "agente": "riesgos"
+     }
+    ]
+   },
+   "razones": [
+    {
+     "tipo": "hecho",
+     "texto": "Goza de gran liquidez con 807443366 pesos diarios negociados, pero acumula una caída de -15.8% en un año.",
+     "fuentes": [
+      "P"
+     ],
+     "origen": "ia",
+     "agente": "coordinador"
+    },
+    {
+     "tipo": "opinion",
+     "texto": "Resulta relevante para estudiar el consumo defensivo ante ajustes operativos como el retiro de Cuenta Cashi.",
+     "fuentes": [
+      "Nd8168a4719"
+     ],
+     "origen": "ia",
+     "agente": "coordinador"
+    }
+   ],
+   "confianza": {
+    "nivel": "alta",
+    "motivos": [
+     "precio reciente, fundamentales y noticias disponibles"
+    ],
+    "ia": "alta"
+   },
+   "limitaciones": [],
+   "fuentes": [
+    {
+     "id": "P",
+     "nombre": "Yahoo Finance (no oficial): precio e historial diario de 1 ano",
+     "url": "https://finance.yahoo.com/quote/WALMEX.MX",
+     "fecha": "2026-12-15T20:59:59+00:00"
+    },
+    {
+     "id": "D",
+     "nombre": "Yahoo Finance (no oficial): historial de dividendos/distribuciones",
+     "url": "https://finance.yahoo.com/quote/WALMEX.MX",
+     "fecha": "2026-12-08"
+    },
+    {
+     "id": "F",
+     "nombre": "Yahoo Finance (no oficial): estadisticas y estados financieros resumidos",
+     "url": "https://finance.yahoo.com/quote/WALMEX.MX",
+     "fecha": "2026-12-16T00:36:00+00:00"
+    },
+    {
+     "id": "N2ebcedb506",
+     "nombre": "El Heraldo de Saltillo (via Google News)",
+     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNeXJETzVGTV9MQ0Z6Vkhxd3dmb2poalBVUWZBb2NwdVc2MS1nS0czQnZNMGZQSzVCTHhHcUVGOWwyNG9BblVocUh2bVBTQ3hPazdXRGhqNjdpWTRTTlh2NEFrdTQ4bllMMUFSbUhucEc0WnFCU0w3NnZ0QnA4RFJNaHQxUUtOcld1b3pVQWZRV3ZHeGhJQjV3M3FqS3B0UHVSakFwVVVTdFpyOUlVcE1QYTdlUlB5OElhVUpDaVd4OUJLMEFiZkh2MVVMNVltaWJxTkk4WF9mVkRjdlFUSzM1Q19WN0RTYkpJSU54aEx0dkI?oc=5",
+     "fecha": "2026-12-15T19:08:14+00:00"
+    },
+    {
+     "id": "N1eb9634d9b",
+     "nombre": "El Informador (via Google News)",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNjVMUGVfbWZYaFBkeUd4S25ud01jREpFN21tUTdvX3o2c0V6THdVcGhnaEF5LWY1SEE5WGJSNEpmZVllRE1JaGVucmNpZ0J3amRjcUFWZ1cxMVJualR2ZHBsWlh5NDFyX25yanBWbmE2WnB0dUV4WWJONF9QVm9fMXk2WEtsQjlTOEZjSDRON21kVTd1LXotQkhEMzJqcF9KcWd1a0ZvQ0k0SkpkZWpRbFcyTEdPTnhw0gG-AUFVX3lxTE5fUThNT1lGU2lTajQ1OWlaTFZsNHBvcThxQ216SFcwTzhYX0RDQXNsR0dnUmZyYnB3aXo3Q2lwT0ZUaTdUQlVvQmhteFFuUzV6dzUzSU5VZ3pJaVRZSHdWY2dVLV9KMDFMdFl4dWdHRURLWmtVUUd2TlNYYk14bi1qODdmdDBJSVppNUU0R0ViRXB0ZXZjNGRaLXBKRVYxQXZ5Z2NkcVg0X1p6SEJHX3gzRjBkQ1FMU3poSWxvTUE?oc=5",
+     "fecha": "2026-12-15T13:52:48+00:00"
+    },
+    {
+     "id": "Nd8168a4719",
+     "nombre": "El Sol de México (via Google News)",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZmdJeHBpT3QyZGRYM1hUNWxIU1JLNHU0Qkk4bnRUZVBkbUJNVmNJM1hZQTRWUG1mQV9fU2JjV29RdmNwNmdtcnVJMm1FYk1QaVBUSWxQaFFhd1ltRm1CUm4yNmsxMXM2V201R01CMXJPemhGS0lidjc2TGZaV0Jmd3JRSlZJQzFVRlBKRWlnbXhJZmJianJOLXlpWE1nTlZ4VDR5UnF4YmxhNURFT0NESlY1OEl1RnFNdnZCTXEycWhWZVM0NHVza1ZHN0N5Zw?oc=5",
+     "fecha": "2026-12-15T01:53:16+00:00"
+    },
+    {
+     "id": "Na5c9260136",
+     "nombre": "InformaBTL (via Google News)",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNc0F2amFzeXIyazMwc3Yzb0VoMDBqWFlQcWI2Y29DUURjdlRjTnlLbzJTMFNuX0hzMzBrVmF1Si02dWV6NlpWbjRGMFgxb1NGb1E0N1dMenFQR0NTdVRnS3dRbGtGYlRVbThzSGloS1N0aERzU28yOWNmT19nbnRDa2lXak5Pck5zellHR2pn?oc=5",
+     "fecha": "2026-12-14T15:13:03+00:00"
+    },
+    {
+     "id": "Na433ab0c8f",
+     "nombre": "PR Newswire (via Google News)",
+     "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxOdHJhY2hfVzJJdnN5TEhUOXU4M3pfakZlcmRVTHI3ejktTmZpdEhfeV9vbEJCc09lQTVwUGxZdV82WjJtVkVZbkRkS3VscHd6cXpuWGtYWHdYSFgwcFFsQ1FPMHJxVi0zbkhfRGZzOWtDcFQ5Um5WRWZhSVZDamJTNXRJb3llTXMzMW4xWEpESE1sanloNzNUbkt2S1hMVmp4Qm9kUmpUcW9EdW5LRkd2NndmX1VqREh2elBiOV9BZ004Y2VJU2FtYzNFU3g5SlhaejBjQkRfQ3AtWmdaeTR3S1ZaeExTTWNQOE1hSTkzcU5OUy1NUHhfQW1UYlVkZTR3WWdCUjMtVUtBQ002akFOSDhKYzdMWlZkYk5GMmY5WDN2WWJBMEpFdk0ycGxmQngtRG5xSWtoY29POXJReVZkZnZxcjE?oc=5",
+     "fecha": "2026-12-14T14:00:00+00:00"
+    }
+   ],
+   "errores": [],
+   "descartados_ia": 0,
+   "investigado": "2026-12-16T00:38:35+00:00",
+   "analisis_ia": "2026-12-16T00:38:35+00:00",
+   "modelo_ia": "gemini:gemini-flash-latest",
+   "reutilizado": false,
+   "ultima_investigacion": "2026-12-16T00:38:35+00:00"
+  },
+  {
+   "ticker": "KIMBERA",
+   "nombre": "Kimberly-Clark de México",
+   "tipo": "Acción",
+   "mercado": "BMV",
+   "sector": "Consumo básico",
+   "yahoo": "KIMBERA.MX",
+   "precio": {
+    "valor": 36.75,
+    "moneda": "MXN",
+    "as_of": "2026-12-15T20:59:59+00:00",
+    "antiguedad_dias": 0.2,
+    "fuente": "Yahoo Finance (no oficial)",
+    "url": "https://finance.yahoo.com/quote/KIMBERA.MX"
+   },
+   "metricas": {
+    "precio": 36.75,
+    "moneda": "MXN",
+    "cambio_1d_pct": 0.03,
+    "cambio_1m_pct": -5.19,
+    "cambio_1a_pct": -4.42,
+    "max_52s": 43.79,
+    "min_52s": 35.62,
+    "posicion_rango_52s_pct": 13.8,
+    "volumen_relativo": 0.66,
+    "volumen_promedio_20d": 4321214,
+    "importe_promedio_20d": 158804618,
+    "volatilidad_anual_pct": 23.0,
+    "caida_maxima_1a_pct": -18.7,
+    "dividendos_12m": 2.2,
+    "pagos_12m": 4,
+    "rend_div_12m_pct": 5.99,
+    "ultimo_dividendo": 0.55,
+    "ultimo_dividendo_fecha": "2026-12-02"
+   },
+   "fundamentales": {
+    "pe": 13.87,
+    "pe_futuro": 13.55,
+    "pb": 20.39,
+    "roe": 147.51,
+    "margen_neto": 14.11,
+    "margen_operativo": 22.93,
+    "crecimiento_ingresos": -0.4,
+    "deuda_capital": 601.47,
+    "flujo_libre": 7647207936.0,
+    "ingresos": 56198688768.0,
+    "beta": 0.19
+   },
+   "noticias": [
+    {
+     "id": "Nfc4696bb35",
+     "titulo": "De Germán Larrea a Enrique Beltranena: los 25 mejores CEO de México en 2026",
+     "medio": "EL CEO",
+     "publicado": "2026-12-08T19:09:53+00:00",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOb0tFTGhxa1c0OWIzaHl0TGpiZE9pdnBqTV9ycGJaWHh3NU9HZ0dsSE0yZlV1bm8xY3VIb29oN09GeW5COXZ1N084eHdsS09OalBHblNEaEtadnBneVlYUGFKS0xEWi1zUTJPLWlGZnlTZ191NVE1U2YwZV95U1FVRHFjRVpNR2x4eExxcjVvMzZRUQ?oc=5"
+    }
+   ],
+   "tipo_cambio": null,
+   "secciones": {
+    "mercado": [
+     {
+      "tipo": "hecho",
+      "texto": "Precio 36.75 MXN al cierre/consulta del 2026-12-15. Cambio del dia: 0.03%.",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "scanner"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Cambio en 1 mes: -5.19%; en 1 ano: -4.42%.",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "scanner"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Rango de 52 semanas: 35.62 a 43.79 MXN; hoy esta al 13.8% de ese rango.",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "scanner"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Volumen de hoy: 0.66 veces su promedio de 20 dias.",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "scanner"
+     }
+    ],
+    "fundamental": [
+     {
+      "tipo": "hecho",
+      "texto": "Pago 2.2 MXN en 4 pagos en 12 meses: rendimiento de 5.99% sobre el precio actual.",
+      "fuentes": [
+       "D",
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "fundamental"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "P/U 13.87; P/VL 20.39; ROE 147.51%; margen neto 14.11%; deuda/capital 601.47%.",
+      "fuentes": [
+       "F"
+      ],
+      "origen": "datos",
+      "agente": "fundamental"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Cotiza a un múltiplo P/U de 13.87 y P/VL de 20.39, con un ROE de 147.51% y margen neto de 14.11%.",
+      "fuentes": [
+       "F"
+      ],
+      "origen": "ia",
+      "agente": "fundamental"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Su razón de deuda a capital se sitúa en 601.47 y ofrece un rendimiento por dividendo a 12 meses de 5.99%.",
+      "fuentes": [
+       "F",
+       "D"
+      ],
+      "origen": "ia",
+      "agente": "fundamental"
+     }
+    ],
+    "noticias": [
+     {
+      "tipo": "hecho",
+      "texto": "EL CEO (2026-12-08): De Germán Larrea a Enrique Beltranena: los 25 mejores CEO de México en 2026",
+      "fuentes": [
+       "Nfc4696bb35"
+      ],
+      "origen": "datos",
+      "agente": "noticias"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "EL CEO difundió el 2026-12-08T19:09:53+00:00 un listado con los 25 mejores directores generales de México durante 2026.",
+      "fuentes": [
+       "Nfc4696bb35"
+      ],
+      "origen": "ia",
+      "agente": "noticias"
+     },
+     {
+      "tipo": "opinion",
+      "texto": "En mi opinión, esta publicación de directivos es general y no parece brindar datos financieros específicos sobre Kimberly-Clark de México.",
+      "fuentes": [
+       "Nfc4696bb35"
+      ],
+      "origen": "ia",
+      "agente": "noticias"
+     }
+    ],
+    "riesgos": [
+     {
+      "tipo": "hecho",
+      "texto": "Volatilidad anual: 23%. Caida maxima en 1 ano: -18.7%.",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "riesgos"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Liquidez: se negocian en promedio 158,804,618 MXN al dia (20 dias).",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "riesgos"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Reporta una volatilidad de 23.0%, caída máxima de -18.7% y una deuda sobre capital muy alta de 601.47.",
+      "fuentes": [
+       "P",
+       "F"
+      ],
+      "origen": "ia",
+      "agente": "riesgos"
+     },
+     {
+      "tipo": "opinion",
+      "texto": "Un escenario de riesgo es que los costos de insumos aumenten mientras sus ingresos caen -0.4%.",
+      "fuentes": [
+       "F"
+      ],
+      "origen": "ia",
+      "agente": "riesgos"
+     }
+    ]
+   },
+   "razones": [
+    {
+     "tipo": "hecho",
+     "texto": "Tiene una rentabilidad sobre capital muy alta de 147.51%, pero su deuda a capital es de 601.47.",
+     "fuentes": [
+      "F"
+     ],
+     "origen": "ia",
+     "agente": "coordinador"
+    },
+    {
+     "tipo": "opinion",
+     "texto": "Es crucial seguirla para comprender los riesgos de un elevado apalancamiento ante ingresos con ligera caída de -0.4%.",
+     "fuentes": [
+      "F"
+     ],
+     "origen": "ia",
+     "agente": "coordinador"
+    }
+   ],
+   "confianza": {
+    "nivel": "alta",
+    "motivos": [
+     "precio reciente, fundamentales y noticias disponibles"
+    ],
+    "ia": "alta"
+   },
+   "limitaciones": [],
+   "fuentes": [
+    {
+     "id": "P",
+     "nombre": "Yahoo Finance (no oficial): precio e historial diario de 1 ano",
+     "url": "https://finance.yahoo.com/quote/KIMBERA.MX",
+     "fecha": "2026-12-15T20:59:59+00:00"
+    },
+    {
+     "id": "D",
+     "nombre": "Yahoo Finance (no oficial): historial de dividendos/distribuciones",
+     "url": "https://finance.yahoo.com/quote/KIMBERA.MX",
+     "fecha": "2026-12-02"
+    },
+    {
+     "id": "F",
+     "nombre": "Yahoo Finance (no oficial): estadisticas y estados financieros resumidos",
+     "url": "https://finance.yahoo.com/quote/KIMBERA.MX",
+     "fecha": "2026-12-16T00:36:01+00:00"
+    },
+    {
+     "id": "Nfc4696bb35",
+     "nombre": "EL CEO (via Google News)",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOb0tFTGhxa1c0OWIzaHl0TGpiZE9pdnBqTV9ycGJaWHh3NU9HZ0dsSE0yZlV1bm8xY3VIb29oN09GeW5COXZ1N084eHdsS09OalBHblNEaEtadnBneVlYUGFKS0xEWi1zUTJPLWlGZnlTZ191NVE1U2YwZV95U1FVRHFjRVpNR2x4eExxcjVvMzZRUQ?oc=5",
+     "fecha": "2026-12-08T19:09:53+00:00"
+    }
+   ],
+   "errores": [],
+   "descartados_ia": 0,
+   "investigado": "2026-12-16T00:38:35+00:00",
+   "analisis_ia": "2026-12-16T00:38:35+00:00",
+   "modelo_ia": "gemini:gemini-flash-latest",
+   "reutilizado": false,
+   "ultima_investigacion": "2026-12-16T00:38:35+00:00"
+  },
+  {
+   "ticker": "AMXB",
+   "nombre": "América Móvil",
+   "tipo": "Acción",
+   "mercado": "BMV",
+   "sector": "Telecomunicaciones",
+   "yahoo": "AMXB.MX",
+   "precio": {
+    "valor": 24.06,
+    "moneda": "MXN",
+    "as_of": "2026-12-15T20:59:56+00:00",
+    "antiguedad_dias": 0.2,
+    "fuente": "Yahoo Finance (no oficial)",
+    "url": "https://finance.yahoo.com/quote/AMXB.MX"
+   },
+   "metricas": {
+    "precio": 24.06,
+    "moneda": "MXN",
+    "cambio_1d_pct": -1.76,
+    "cambio_1m_pct": 2.17,
+    "cambio_1a_pct": 26.63,
+    "max_52s": 25.15,
+    "min_52s": 17.56,
+    "posicion_rango_52s_pct": 85.6,
+    "volumen_relativo": 1.0,
+    "volumen_promedio_20d": 49099966,
+    "importe_promedio_20d": 1181345170,
+    "volatilidad_anual_pct": 25.6,
+    "caida_maxima_1a_pct": -20.7,
+    "dividendos_12m": 0.54,
+    "pagos_12m": 2,
+    "rend_div_12m_pct": 2.24,
+    "ultimo_dividendo": 0.27,
+    "ultimo_dividendo_fecha": "2026-11-10"
+   },
+   "fundamentales": {
+    "pe": 15.83,
+    "pe_futuro": 11.94,
+    "pb": 3.57,
+    "roe": 20.98,
+    "margen_neto": 9.36,
+    "margen_operativo": 19.68,
+    "crecimiento_ingresos": 7.6,
+    "deuda_capital": 150.39,
+    "flujo_libre": 166892290048.0,
+    "ingresos": 973445595136.0,
+    "beta": 0.12
+   },
+   "noticias": [
+    {
+     "id": "N2ebcedb506",
+     "titulo": "Grupo México, América Móvil, Walmex y FEMSA ponen a México en el top 10 de las empresas más valiosas según Wall Street",
+     "medio": "El Heraldo de Saltillo",
+     "publicado": "2026-12-15T19:08:14+00:00",
+     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNeXJETzVGTV9MQ0Z6Vkhxd3dmb2poalBVUWZBb2NwdVc2MS1nS0czQnZNMGZQSzVCTHhHcUVGOWwyNG9BblVocUh2bVBTQ3hPazdXRGhqNjdpWTRTTlh2NEFrdTQ4bllMMUFSbUhucEc0WnFCU0w3NnZ0QnA4RFJNaHQxUUtOcld1b3pVQWZRV3ZHeGhJQjV3M3FqS3B0UHVSakFwVVVTdFpyOUlVcE1QYTdlUlB5OElhVUpDaVd4OUJLMEFiZkh2MVVMNVltaWJxTkk4WF9mVkRjdlFUSzM1Q19WN0RTYkpJSU54aEx0dkI?oc=5"
+    },
+    {
+     "id": "N66d81e2051",
+     "titulo": "Telcel, AT&T y Movistar quedan fuera del Top 100 mundial de madurez en eSIM",
+     "medio": "Yahoo",
+     "publicado": "2026-12-15T17:11:41+00:00",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQeXRuT0hkMWlrVWVkR19RUjdHVEwtV3dqa3Jlb1ViT1N0a3VQOHFSWmJNY1NvQzZ3X21zLXdiUGZTMlNWczQxdU1nUkxKSW5MUEhoTEc0VjJtSVpoU3laelVaRUpON2xIMGdtdnJaUmxDRTlvTmJBN2E0N19yekp4WA?oc=5"
+    },
+    {
+     "id": "Neeb21c9daa",
+     "titulo": "BMV y Wall Street hoy: así cotizan las bolsas este 15 de diciembre de 2026",
+     "medio": "EL CEO",
+     "publicado": "2026-12-15T16:10:20+00:00",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVWQ5anFybFpZLXpXbjhIa0Vkc1NTT204SXBMNE5wWDUtQmowYU1QMV9wbXF3eHdrV3lNSWl6dDk0Z1BRT1Z2R1lkTDZ5enNjT1Vzb1RnTmRuWEtkXzhYLW5LRThNMXFKYXpLMmVsQnhXUG9jZDdDY2NfcHdLdExZQTh2b0dSb0ZwUU5iWg?oc=5"
+    },
+    {
+     "id": "N76edde0685",
+     "titulo": "CFE preocupa a Carlos Slim Helú: ya compite contra Telcel con líneas de celular e internet a muy bajo costo",
+     "medio": "Ambito",
+     "publicado": "2026-12-13T13:00:00+00:00",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNlR2NDBNZE1hU25UalhfWE1kNTQ0LU00N1M2YXFic1FuMDN2SElHTFBMOFdQcTdtdjZhVm9VTXdNZ1k1TkJNcUZQTDJDZ0xNSUJpUXEzd3c5bkoycUtzUmdFTmE0WE9nWmRFSXlwdVB0MnR6SW9uSW9LRm4yT3NSWEVNdmVRRGlzdG4xQjh4OGZKNXd1dzBzM2Y4WnowOXpnWl9XM0JZVnhTelZrUUcta0Q0S1NfcE9QMlJ1T3ZUNFZSYTNoYlpKTk4wbFp0c2NXN0swV9IB2gFBVV95cUxNLURlMEJVMGhMUE45UmJBcG9fLVlHUC1sWjhqekcwNU53YWo2QjNfck5MZm1PMUE3MWoyY215Nmk3UU9wYndFbE42MWp0OFZLNXRjRGRaWjY2QktZcjAxa2N0WkdzUFZZZmhTdUxzRWFiTXVMVUkxNDRaWFJIdTZzZE1sMmh1b1ZOMG1icm1KT09OMmE3S1VETFhZMXZ5VzVsTnVFd2dVSTFhdHFyVjJzM2VVeFNXNFN0TGtYdmY3U1FGanRHR3ktdWo5TXduVUNhR3YxY292aFJvUQ?oc=5"
+    },
+    {
+     "id": "N318e650b75",
+     "titulo": "Quién es Vanessa Hajj Slim, la nieta ingeniera de Carlos Slim Helú que se sienta en los consejos de América Móvil y Grupo Carso",
+     "medio": "El Blog Salmón",
+     "publicado": "2026-12-11T19:01:20+00:00",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPYkRRdXpPY0cxWEZQSFl0TlhiTVE4OTBGVEdzZW8xaWZSTWQyM0J4ZlN1bFhvcjg3Z2Jja2JwLTBqVm1xd1RiQTZ2T25RVGlxZUhtc2U4anZCU0dRaWpwZHZRNWY1NTU3eXdmZ0pPVVdHTXVuVFZOdF9aTnZVWHZ6WVJsN19yejBkNmpQTXppSC1VQVpMclhKZFFtcEFiRHA2bERURm50R2MyNkU0S0FueksyQjl0cFo5MnV3OE96TUowMDdrRUpQUXFKM2FNcnp1R2p1MXZ4SDgwTUZ3blNCZUdn0gHnAUFVX3lxTE5qTjBCMk9OVWQ5dUZBRGxxZzZpUDE1OXc3WEJjLUktM3plamVhT0YwdHl0UjJvanh1NHR6UW1lWE9EUHVvZ0VwLUhUUW9ET0JoSWRZMUtPeF9qU1hwaXRrdHlCZVYxV3Nra2prV3VZZXZIYzlfeFF3QlpDM3NDQnBRN3gwZzBjR2RFMHRVLXVOQjRJdlFTdXRMNm9kUmJfQnhWX2NRaGJkVUNzX0w0aDBnUDZycEQ0X1RQZkY1NG5wUjZGUnRid0RNR0R0czdhRVlRTnNaRHFrTDlzSHE0ZXphbjN3QzF2VQ?oc=5"
+    }
+   ],
+   "tipo_cambio": null,
+   "secciones": {
+    "mercado": [
+     {
+      "tipo": "hecho",
+      "texto": "Precio 24.06 MXN al cierre/consulta del 2026-12-15. Cambio del dia: -1.76%.",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "scanner"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Cambio en 1 mes: 2.17%; en 1 ano: 26.63%.",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "scanner"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Rango de 52 semanas: 17.56 a 25.15 MXN; hoy esta al 85.6% de ese rango.",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "scanner"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Volumen de hoy: 1 veces su promedio de 20 dias.",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "scanner"
+     }
+    ],
+    "fundamental": [
+     {
+      "tipo": "hecho",
+      "texto": "Pago 0.54 MXN en 2 pagos en 12 meses: rendimiento de 2.24% sobre el precio actual.",
+      "fuentes": [
+       "D",
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "fundamental"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "P/U 15.83; P/VL 3.57; ROE 20.98%; margen neto 9.36%; deuda/capital 150.39%.",
+      "fuentes": [
+       "F"
+      ],
+      "origen": "datos",
+      "agente": "fundamental"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Presenta una valuación con P/U de 15.83 y P/VL de 3.57, con un ROE de 20.98% y margen neto de 9.36%.",
+      "fuentes": [
+       "F"
+      ],
+      "origen": "ia",
+      "agente": "fundamental"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Muestra una deuda sobre capital de 150.39 y reparte un rendimiento por dividendo en los últimos 12 meses de 2.24%.",
+      "fuentes": [
+       "F",
+       "D"
+      ],
+      "origen": "ia",
+      "agente": "fundamental"
+     }
+    ],
+    "noticias": [
+     {
+      "tipo": "hecho",
+      "texto": "El Heraldo de Saltillo (2026-12-15): Grupo México, América Móvil, Walmex y FEMSA ponen a México en el top 10 de las empresas más valiosas según Wall Street",
+      "fuentes": [
+       "N2ebcedb506"
+      ],
+      "origen": "datos",
+      "agente": "noticias"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Yahoo (2026-12-15): Telcel, AT&T y Movistar quedan fuera del Top 100 mundial de madurez en eSIM",
+      "fuentes": [
+       "N66d81e2051"
+      ],
+      "origen": "datos",
+      "agente": "noticias"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "EL CEO (2026-12-15): BMV y Wall Street hoy: así cotizan las bolsas este 15 de diciembre de 2026",
+      "fuentes": [
+       "Neeb21c9daa"
+      ],
+      "origen": "datos",
+      "agente": "noticias"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "El medio Ambito señaló el 2026-12-13T13:00:00+00:00 que CFE compite frente a Telcel con paquetes de telefonía e internet de bajo costo.",
+      "fuentes": [
+       "N76edde0685"
+      ],
+      "origen": "ia",
+      "agente": "noticias"
+     },
+     {
+      "tipo": "opinion",
+      "texto": "Considero que una mayor presencia de opciones económicas del gobierno podría añadir presión competitiva a las tarifas habituales de la compañía.",
+      "fuentes": [
+       "N76edde0685"
+      ],
+      "origen": "ia",
+      "agente": "noticias"
+     }
+    ],
+    "riesgos": [
+     {
+      "tipo": "hecho",
+      "texto": "Volatilidad anual: 25.6%. Caida maxima en 1 ano: -20.7%.",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "riesgos"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Liquidez: se negocian en promedio 1,181,345,170 MXN al dia (20 dias).",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "riesgos"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Su importe promedio negociado es muy líquido con 1181345170 MXN, teniendo una volatilidad anual de 25.6%.",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "ia",
+      "agente": "riesgos"
+     },
+     {
+      "tipo": "opinion",
+      "texto": "Un escenario negativo plausible sería una mayor competencia que presione sus precios y comprometa sus márgenes operativos de 19.68%.",
+      "fuentes": [
+       "F",
+       "N76edde0685"
+      ],
+      "origen": "ia",
+      "agente": "riesgos"
+     }
+    ]
+   },
+   "razones": [
+    {
+     "tipo": "hecho",
+     "texto": "Tuvo una caída diaria de -1.76% con un amplio importe transaccionado de 1181345170 pesos.",
+     "fuentes": [
+      "P"
+     ],
+     "origen": "ia",
+     "agente": "coordinador"
+    },
+    {
+     "tipo": "opinion",
+     "texto": "Conviene evaluarla para analizar cómo enfrenta la competencia de servicios económicos estatales en el mercado de telecomunicaciones.",
+     "fuentes": [
+      "N76edde0685"
+     ],
+     "origen": "ia",
+     "agente": "coordinador"
+    }
+   ],
+   "confianza": {
+    "nivel": "alta",
+    "motivos": [
+     "precio reciente, fundamentales y noticias disponibles"
+    ],
+    "ia": "alta"
+   },
+   "limitaciones": [],
+   "fuentes": [
+    {
+     "id": "P",
+     "nombre": "Yahoo Finance (no oficial): precio e historial diario de 1 ano",
+     "url": "https://finance.yahoo.com/quote/AMXB.MX",
+     "fecha": "2026-12-15T20:59:56+00:00"
+    },
+    {
+     "id": "D",
+     "nombre": "Yahoo Finance (no oficial): historial de dividendos/distribuciones",
+     "url": "https://finance.yahoo.com/quote/AMXB.MX",
+     "fecha": "2026-11-10"
+    },
+    {
+     "id": "F",
+     "nombre": "Yahoo Finance (no oficial): estadisticas y estados financieros resumidos",
+     "url": "https://finance.yahoo.com/quote/AMXB.MX",
+     "fecha": "2026-12-16T00:36:02+00:00"
+    },
+    {
+     "id": "N2ebcedb506",
+     "nombre": "El Heraldo de Saltillo (via Google News)",
+     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNeXJETzVGTV9MQ0Z6Vkhxd3dmb2poalBVUWZBb2NwdVc2MS1nS0czQnZNMGZQSzVCTHhHcUVGOWwyNG9BblVocUh2bVBTQ3hPazdXRGhqNjdpWTRTTlh2NEFrdTQ4bllMMUFSbUhucEc0WnFCU0w3NnZ0QnA4RFJNaHQxUUtOcld1b3pVQWZRV3ZHeGhJQjV3M3FqS3B0UHVSakFwVVVTdFpyOUlVcE1QYTdlUlB5OElhVUpDaVd4OUJLMEFiZkh2MVVMNVltaWJxTkk4WF9mVkRjdlFUSzM1Q19WN0RTYkpJSU54aEx0dkI?oc=5",
+     "fecha": "2026-12-15T19:08:14+00:00"
+    },
+    {
+     "id": "N66d81e2051",
+     "nombre": "Yahoo (via Google News)",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQeXRuT0hkMWlrVWVkR19RUjdHVEwtV3dqa3Jlb1ViT1N0a3VQOHFSWmJNY1NvQzZ3X21zLXdiUGZTMlNWczQxdU1nUkxKSW5MUEhoTEc0VjJtSVpoU3laelVaRUpON2xIMGdtdnJaUmxDRTlvTmJBN2E0N19yekp4WA?oc=5",
+     "fecha": "2026-12-15T17:11:41+00:00"
+    },
+    {
+     "id": "Neeb21c9daa",
+     "nombre": "EL CEO (via Google News)",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVWQ5anFybFpZLXpXbjhIa0Vkc1NTT204SXBMNE5wWDUtQmowYU1QMV9wbXF3eHdrV3lNSWl6dDk0Z1BRT1Z2R1lkTDZ5enNjT1Vzb1RnTmRuWEtkXzhYLW5LRThNMXFKYXpLMmVsQnhXUG9jZDdDY2NfcHdLdExZQTh2b0dSb0ZwUU5iWg?oc=5",
+     "fecha": "2026-12-15T16:10:20+00:00"
+    },
+    {
+     "id": "N76edde0685",
+     "nombre": "Ambito (via Google News)",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNlR2NDBNZE1hU25UalhfWE1kNTQ0LU00N1M2YXFic1FuMDN2SElHTFBMOFdQcTdtdjZhVm9VTXdNZ1k1TkJNcUZQTDJDZ0xNSUJpUXEzd3c5bkoycUtzUmdFTmE0WE9nWmRFSXlwdVB0MnR6SW9uSW9LRm4yT3NSWEVNdmVRRGlzdG4xQjh4OGZKNXd1dzBzM2Y4WnowOXpnWl9XM0JZVnhTelZrUUcta0Q0S1NfcE9QMlJ1T3ZUNFZSYTNoYlpKTk4wbFp0c2NXN0swV9IB2gFBVV95cUxNLURlMEJVMGhMUE45UmJBcG9fLVlHUC1sWjhqekcwNU53YWo2QjNfck5MZm1PMUE3MWoyY215Nmk3UU9wYndFbE42MWp0OFZLNXRjRGRaWjY2QktZcjAxa2N0WkdzUFZZZmhTdUxzRWFiTXVMVUkxNDRaWFJIdTZzZE1sMmh1b1ZOMG1icm1KT09OMmE3S1VETFhZMXZ5VzVsTnVFd2dVSTFhdHFyVjJzM2VVeFNXNFN0TGtYdmY3U1FGanRHR3ktdWo5TXduVUNhR3YxY292aFJvUQ?oc=5",
+     "fecha": "2026-12-13T13:00:00+00:00"
+    },
+    {
+     "id": "N318e650b75",
+     "nombre": "El Blog Salmón (via Google News)",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPYkRRdXpPY0cxWEZQSFl0TlhiTVE4OTBGVEdzZW8xaWZSTWQyM0J4ZlN1bFhvcjg3Z2Jja2JwLTBqVm1xd1RiQTZ2T25RVGlxZUhtc2U4anZCU0dRaWpwZHZRNWY1NTU3eXdmZ0pPVVdHTXVuVFZOdF9aTnZVWHZ6WVJsN19yejBkNmpQTXppSC1VQVpMclhKZFFtcEFiRHA2bERURm50R2MyNkU0S0FueksyQjl0cFo5MnV3OE96TUowMDdrRUpQUXFKM2FNcnp1R2p1MXZ4SDgwTUZ3blNCZUdn0gHnAUFVX3lxTE5qTjBCMk9OVWQ5dUZBRGxxZzZpUDE1OXc3WEJjLUktM3plamVhT0YwdHl0UjJvanh1NHR6UW1lWE9EUHVvZ0VwLUhUUW9ET0JoSWRZMUtPeF9qU1hwaXRrdHlCZVYxV3Nra2prV3VZZXZIYzlfeFF3QlpDM3NDQnBRN3gwZzBjR2RFMHRVLXVOQjRJdlFTdXRMNm9kUmJfQnhWX2NRaGJkVUNzX0w0aDBnUDZycEQ0X1RQZkY1NG5wUjZGUnRid0RNR0R0czdhRVlRTnNaRHFrTDlzSHE0ZXphbjN3QzF2VQ?oc=5",
+     "fecha": "2026-12-11T19:01:20+00:00"
+    }
+   ],
+   "errores": [],
+   "descartados_ia": 0,
+   "investigado": "2026-12-16T00:38:35+00:00",
+   "analisis_ia": "2026-12-16T00:38:35+00:00",
+   "modelo_ia": "gemini:gemini-flash-latest",
+   "reutilizado": false,
+   "ultima_investigacion": "2026-12-16T00:38:35+00:00"
+  },
+  {
+   "ticker": "MEGACPO",
+   "nombre": "Megacable",
+   "tipo": "Acción",
+   "mercado": "BMV",
+   "sector": "Telecomunicaciones",
+   "yahoo": "MEGACPO.MX",
+   "precio": {
+    "valor": 55.98,
+    "moneda": "MXN",
+    "as_of": "2026-12-15T20:59:56+00:00",
+    "antiguedad_dias": 0.2,
+    "fuente": "Yahoo Finance (no oficial)",
+    "url": "https://finance.yahoo.com/quote/MEGACPO.MX"
+   },
+   "metricas": {
+    "precio": 55.98,
+    "moneda": "MXN",
+    "cambio_1d_pct": -0.09,
+    "cambio_1m_pct": -4.75,
+    "cambio_1a_pct": 9.7,
+    "max_52s": 67.81,
+    "min_52s": 49.65,
+    "posicion_rango_52s_pct": 34.9,
+    "volumen_relativo": 0.57,
+    "volumen_promedio_20d": 1396038,
+    "importe_promedio_20d": 78150182,
+    "volatilidad_anual_pct": 29.7,
+    "caida_maxima_1a_pct": -26.8,
+    "dividendos_12m": 3.7,
+    "pagos_12m": 1,
+    "rend_div_12m_pct": 6.61,
+    "ultimo_dividendo": 3.7,
+    "ultimo_dividendo_fecha": "2026-05-20"
+   },
+   "fundamentales": {
+    "pe": 28.42,
+    "pe_futuro": 11.01,
+    "pb": null,
+    "roe": null,
+    "margen_neto": null,
+    "margen_operativo": null,
+    "crecimiento_ingresos": null,
+    "deuda_capital": null,
+    "flujo_libre": null,
+    "ingresos": null,
+    "beta": null
+   },
+   "noticias": [
+    {
+     "id": "N49e6e664bc",
+     "titulo": "Totalplay, Telcel, Megacable y más: Habrá cambios en las condiciones de los contratos; estos beneficios tendrás",
+     "medio": "MSN",
+     "publicado": "2026-12-15T21:53:24+00:00",
+     "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOdGlVN0F2Z3BTbzFBM29tbXFZLS1iUzFVbEQtOVhsZzlvWmx2WWZGeVFuSlUyOHdNMWllUXpHVUNWekg1UXZYb0s2WHc0R2o1bjdObXNCcDNHc3drM19xa1BWV2ZOMWJvOVJYeUZhZWt0bHcyOWllbzdhZlJBcnE4Ul9DdHAzZ2JpeXNYSkdYY1RNNldtc3hIVFYzZTBWYm92WXpiX1VZX2lJSmJtM2hOSWYtYmJCdmtLVm4zSmxOTFI4VDlMY3VrZHNVWjluYkl5Ylg2OE1OLUNVdWtPSlJnSEtvaV9VVlRhdG1HejZnS3ZpZG56TXI3NlVnNEVCVjJyM25lbFVoeFBDczB2SVE?oc=5"
+    },
+    {
+     "id": "Nbd8f22e2cd",
+     "titulo": "Megacable está abierta a comprar competidores",
+     "medio": "Antena San Luis",
+     "publicado": "2026-12-15T15:21:52+00:00",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE52czBGTFlpWnIzYWpQeWZQMWZiMTF4aTZXYThXTEwySFdjei1YeVdkbFhneU5lWWRtN0lKUnJVWTRuS1l3SzlnWkpOaDVCdGdHM2h5b0w1VFBWWEVzQVN0bmlzM3JXRWs2dnFlSVRsUGl3SUlNNTZV?oc=5"
+    },
+    {
+     "id": "N557222c29a",
+     "titulo": "Mexicana Megacable abierta a adquisiciones–incluida la suya propia",
+     "medio": "BNamericas",
+     "publicado": "2026-12-15T13:45:04+00:00",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPc2pYZ0djSkxHSTZ5NTRPdlozc2c4QVRoSkFPc3p0ZUJpd05JYjgzWTZnWU1vM0lKYkJwRjFYbkxUc1VVdC1rWTlQN0E1bi1oX2pEZjE1aFFoMGxyM0w5QXZ1WldMLUM5aTZNN0VHR3MyUXdCQlk1MnV6cG1ycjM3ZF9lSTRENUNmQXpXM3NuY29ldUM3dkQtWWp0R2p4ckpJc19fdExGYw?oc=5"
+    },
+    {
+     "id": "N53aadc251f",
+     "titulo": "Megacable explora posibles adquisiciones en México para 2027",
+     "medio": "Bloomberg Línea",
+     "publicado": "2026-12-15T09:03:25+00:00",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNERSLVU1ZThqUXZyRWxrbzQ3ZGgtdDlRVmsxbHhURVgwVk5HUkhsYUZSSmkweHE5NjJoeFpEZGo2Rk1tTW0tdmxQbE1zUEVhTHFjaDhMeVpNbl9USU9jT2dMWVNlWmxNSFlhZkJ6TnQxNVFGSlNkM2o4bUhaOE1zclRxOTJ3bGpWamkzREJsOEVXLTZTT2NEM1dra04zZnpqWk1SQTRTZG9LVERzUzZPNVprd9IBxwFBVV95cUxQcFVlYzQ0a0ZzcDBTWnJRQUw5VTNXYjJ3Mmw4dFB6NjBaODRDR3p5Y0gyakt1S0p2dTVyQlVlUW9xNlFpWjlXRVVxbzNwUmo2bWx5NERrZjdiNzF4NjdzTmtxb1JNQ0U1QjdyNUViQ1N4Y2Nqdi1CQmxoMkdpd2NiMDEwbjQ0R2JDSDI2ZkJHa2JsNVBxZ19nS0ZZLUpldVU5NUN1Zmhhc2lleV9rYThEdnZxMGlOeURiZFJDY0FBOFFBZHhuVzhR?oc=5"
+    },
+    {
+     "id": "Nee481c1d91",
+     "titulo": "Explora Megacable adquisiciones en 2027 tras su fibra",
+     "medio": "El Norte",
+     "publicado": "2026-12-15T04:57:50+00:00",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPcnRkSFZOV2I1UTk4U2FvdWFPb3ZpNnVfOHFwRTI0amo2SHJmNk5lV2xlamVGbV9kLTljT2xFZ3dlb0NLQWZuMFpGUnlpZTFlcmgzeWROeThNZHZEUjZLel9IeGVYWUlQRks5dmo4US0yeXh5VnpiMGlmN0E2dUtERlBiM21hNWFXS0V3VFhkYXJsUXdfSGs1UG5NTEVmVHRtX1EzV0FObklPR09HdlRNWW5xWTUxbWRySjRITC1icHZBNEl1M2FOZGd0SzBHTFRkWmd6UlRSYmprcDFMSDU1aw?oc=5"
+    }
+   ],
+   "tipo_cambio": null,
+   "secciones": {
+    "mercado": [
+     {
+      "tipo": "hecho",
+      "texto": "Precio 55.98 MXN al cierre/consulta del 2026-12-15. Cambio del dia: -0.09%.",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "scanner"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Cambio en 1 mes: -4.75%; en 1 ano: 9.7%.",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "scanner"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Rango de 52 semanas: 49.65 a 67.81 MXN; hoy esta al 34.9% de ese rango.",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "scanner"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Volumen de hoy: 0.57 veces su promedio de 20 dias.",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "scanner"
+     }
+    ],
+    "fundamental": [
+     {
+      "tipo": "hecho",
+      "texto": "Pago 3.7 MXN en 1 pagos en 12 meses: rendimiento de 6.61% sobre el precio actual.",
+      "fuentes": [
+       "D",
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "fundamental"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "P/U 28.42.",
+      "fuentes": [
+       "F"
+      ],
+      "origen": "datos",
+      "agente": "fundamental"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Reporta un P/U de 28.42, pero los datos de P/VL, ROE y márgenes aparecen como null en la fuente.",
+      "fuentes": [
+       "F"
+      ],
+      "origen": "ia",
+      "agente": "fundamental"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Tampoco presenta datos sobre deuda o flujo libre, y su rendimiento por dividendo a 12 meses es de 6.61%.",
+      "fuentes": [
+       "F",
+       "D"
+      ],
+      "origen": "ia",
+      "agente": "fundamental"
+     }
+    ],
+    "noticias": [
+     {
+      "tipo": "hecho",
+      "texto": "MSN (2026-12-15): Totalplay, Telcel, Megacable y más: Habrá cambios en las condiciones de los contratos; estos beneficios tendrás",
+      "fuentes": [
+       "N49e6e664bc"
+      ],
+      "origen": "datos",
+      "agente": "noticias"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Antena San Luis (2026-12-15): Megacable está abierta a comprar competidores",
+      "fuentes": [
+       "Nbd8f22e2cd"
+      ],
+      "origen": "datos",
+      "agente": "noticias"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "BNamericas (2026-12-15): Mexicana Megacable abierta a adquisiciones–incluida la suya propia",
+      "fuentes": [
+       "N557222c29a"
+      ],
+      "origen": "datos",
+      "agente": "noticias"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Bloomberg Línea reportó el 2026-12-15T09:03:25+00:00 que Megacable explora posibles adquisiciones corporativas en México para 2027.",
+      "fuentes": [
+       "N53aadc251f"
+      ],
+      "origen": "ia",
+      "agente": "noticias"
+     },
+     {
+      "tipo": "opinion",
+      "texto": "A mi juicio, analizar la compra de competidores refleja intenciones de fortalecer su presencia comercial en el sector de telecomunicaciones.",
+      "fuentes": [
+       "N53aadc251f"
+      ],
+      "origen": "ia",
+      "agente": "noticias"
+     }
+    ],
+    "riesgos": [
+     {
+      "tipo": "hecho",
+      "texto": "Volatilidad anual: 29.7%. Caida maxima en 1 ano: -26.8%.",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "riesgos"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Liquidez: se negocian en promedio 78,150,182 MXN al dia (20 dias).",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "riesgos"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Presenta una caída máxima de -26.8% y volatilidad de 29.7%, pero carece de datos de margen, deuda y flujo.",
+      "fuentes": [
+       "P",
+       "F"
+      ],
+      "origen": "ia",
+      "agente": "riesgos"
+     },
+     {
+      "tipo": "opinion",
+      "texto": "Un escenario negativo sería realizar adquisiciones costosas sin claridad pública de su apalancamiento o flujo de efectivo libre.",
+      "fuentes": [
+       "F",
+       "N53aadc251f"
+      ],
+      "origen": "ia",
+      "agente": "riesgos"
+     }
+    ]
+   },
+   "razones": [
+    {
+     "tipo": "hecho",
+     "texto": "No reporta datos sobre P/VL, ROE, márgenes operativos ni deuda sobre capital en la fuente provista.",
+     "fuentes": [
+      "F"
+     ],
+     "origen": "ia",
+     "agente": "coordinador"
+    },
+    {
+     "tipo": "opinion",
+     "texto": "No parece conveniente profundizar en su estudio ahora debido a la falta casi total de información fundamental.",
+     "fuentes": [
+      "F"
+     ],
+     "origen": "ia",
+     "agente": "coordinador"
+    }
+   ],
+   "confianza": {
+    "nivel": "baja",
+    "motivos": [
+     "faltan fundamentales en la fuente gratuita"
+    ],
+    "ia": "baja"
+   },
+   "limitaciones": [],
+   "fuentes": [
+    {
+     "id": "P",
+     "nombre": "Yahoo Finance (no oficial): precio e historial diario de 1 ano",
+     "url": "https://finance.yahoo.com/quote/MEGACPO.MX",
+     "fecha": "2026-12-15T20:59:56+00:00"
+    },
+    {
+     "id": "D",
+     "nombre": "Yahoo Finance (no oficial): historial de dividendos/distribuciones",
+     "url": "https://finance.yahoo.com/quote/MEGACPO.MX",
+     "fecha": "2026-05-20"
+    },
+    {
+     "id": "F",
+     "nombre": "Yahoo Finance (no oficial): estadisticas y estados financieros resumidos",
+     "url": "https://finance.yahoo.com/quote/MEGACPO.MX",
+     "fecha": "2026-12-16T00:36:04+00:00"
+    },
+    {
+     "id": "N49e6e664bc",
+     "nombre": "MSN (via Google News)",
+     "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOdGlVN0F2Z3BTbzFBM29tbXFZLS1iUzFVbEQtOVhsZzlvWmx2WWZGeVFuSlUyOHdNMWllUXpHVUNWekg1UXZYb0s2WHc0R2o1bjdObXNCcDNHc3drM19xa1BWV2ZOMWJvOVJYeUZhZWt0bHcyOWllbzdhZlJBcnE4Ul9DdHAzZ2JpeXNYSkdYY1RNNldtc3hIVFYzZTBWYm92WXpiX1VZX2lJSmJtM2hOSWYtYmJCdmtLVm4zSmxOTFI4VDlMY3VrZHNVWjluYkl5Ylg2OE1OLUNVdWtPSlJnSEtvaV9VVlRhdG1HejZnS3ZpZG56TXI3NlVnNEVCVjJyM25lbFVoeFBDczB2SVE?oc=5",
+     "fecha": "2026-12-15T21:53:24+00:00"
+    },
+    {
+     "id": "Nbd8f22e2cd",
+     "nombre": "Antena San Luis (via Google News)",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE52czBGTFlpWnIzYWpQeWZQMWZiMTF4aTZXYThXTEwySFdjei1YeVdkbFhneU5lWWRtN0lKUnJVWTRuS1l3SzlnWkpOaDVCdGdHM2h5b0w1VFBWWEVzQVN0bmlzM3JXRWs2dnFlSVRsUGl3SUlNNTZV?oc=5",
+     "fecha": "2026-12-15T15:21:52+00:00"
+    },
+    {
+     "id": "N557222c29a",
+     "nombre": "BNamericas (via Google News)",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPc2pYZ0djSkxHSTZ5NTRPdlozc2c4QVRoSkFPc3p0ZUJpd05JYjgzWTZnWU1vM0lKYkJwRjFYbkxUc1VVdC1rWTlQN0E1bi1oX2pEZjE1aFFoMGxyM0w5QXZ1WldMLUM5aTZNN0VHR3MyUXdCQlk1MnV6cG1ycjM3ZF9lSTRENUNmQXpXM3NuY29ldUM3dkQtWWp0R2p4ckpJc19fdExGYw?oc=5",
+     "fecha": "2026-12-15T13:45:04+00:00"
+    },
+    {
+     "id": "N53aadc251f",
+     "nombre": "Bloomberg Línea (via Google News)",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNERSLVU1ZThqUXZyRWxrbzQ3ZGgtdDlRVmsxbHhURVgwVk5HUkhsYUZSSmkweHE5NjJoeFpEZGo2Rk1tTW0tdmxQbE1zUEVhTHFjaDhMeVpNbl9USU9jT2dMWVNlWmxNSFlhZkJ6TnQxNVFGSlNkM2o4bUhaOE1zclRxOTJ3bGpWamkzREJsOEVXLTZTT2NEM1dra04zZnpqWk1SQTRTZG9LVERzUzZPNVprd9IBxwFBVV95cUxQcFVlYzQ0a0ZzcDBTWnJRQUw5VTNXYjJ3Mmw4dFB6NjBaODRDR3p5Y0gyakt1S0p2dTVyQlVlUW9xNlFpWjlXRVVxbzNwUmo2bWx5NERrZjdiNzF4NjdzTmtxb1JNQ0U1QjdyNUViQ1N4Y2Nqdi1CQmxoMkdpd2NiMDEwbjQ0R2JDSDI2ZkJHa2JsNVBxZ19nS0ZZLUpldVU5NUN1Zmhhc2lleV9rYThEdnZxMGlOeURiZFJDY0FBOFFBZHhuVzhR?oc=5",
+     "fecha": "2026-12-15T09:03:25+00:00"
+    },
+    {
+     "id": "Nee481c1d91",
+     "nombre": "El Norte (via Google News)",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPcnRkSFZOV2I1UTk4U2FvdWFPb3ZpNnVfOHFwRTI0amo2SHJmNk5lV2xlamVGbV9kLTljT2xFZ3dlb0NLQWZuMFpGUnlpZTFlcmgzeWROeThNZHZEUjZLel9IeGVYWUlQRks5dmo4US0yeXh5VnpiMGlmN0E2dUtERlBiM21hNWFXS0V3VFhkYXJsUXdfSGs1UG5NTEVmVHRtX1EzV0FObklPR09HdlRNWW5xWTUxbWRySjRITC1icHZBNEl1M2FOZGd0SzBHTFRkWmd6UlRSYmprcDFMSDU1aw?oc=5",
+     "fecha": "2026-12-15T04:57:50+00:00"
+    }
+   ],
+   "errores": [],
+   "descartados_ia": 0,
+   "investigado": "2026-12-16T00:38:35+00:00",
+   "analisis_ia": "2026-12-16T00:38:35+00:00",
+   "modelo_ia": "gemini:gemini-flash-latest",
+   "reutilizado": false,
+   "ultima_investigacion": "2026-12-16T00:38:35+00:00"
+  },
+  {
+   "ticker": "CEMEXCPO",
+   "nombre": "Cemex",
+   "tipo": "Acción",
+   "mercado": "BMV",
+   "sector": "Materiales",
+   "yahoo": "CEMEXCPO.MX",
+   "precio": {
+    "valor": 17.95,
+    "moneda": "MXN",
+    "as_of": "2026-12-15T20:59:51+00:00",
+    "antiguedad_dias": 0.2,
+    "fuente": "Yahoo Finance (no oficial)",
+    "url": "https://finance.yahoo.com/quote/CEMEXCPO.MX"
+   },
+   "metricas": {
+    "precio": 17.95,
+    "moneda": "MXN",
+    "cambio_1d_pct": -1.81,
+    "cambio_1m_pct": -8.56,
+    "cambio_1a_pct": -14.28,
+    "max_52s": 23.4,
+    "min_52s": 16.92,
+    "posicion_rango_52s_pct": 15.9,
+    "volumen_relativo": 0.64,
+    "volumen_promedio_20d": 31502517,
+    "importe_promedio_20d": 565470178,
+    "volatilidad_anual_pct": 33.5,
+    "caida_maxima_1a_pct": -27.7,
+    "dividendos_12m": 0.1464,
+    "pagos_12m": 3,
+    "rend_div_12m_pct": 0.82,
+    "ultimo_dividendo": 0.0534,
+    "ultimo_dividendo_fecha": "2026-09-15"
+   },
+   "fundamentales": {
+    "pe": 21.37,
+    "pe_futuro": 17.95,
+    "pb": 1.08,
+    "roe": 5.17,
+    "margen_neto": 3.6,
+    "margen_operativo": 13.29,
+    "crecimiento_ingresos": 8.1,
+    "deuda_capital": 46.0,
+    "flujo_libre": 1370054144.0,
+    "ingresos": 17382727680.0,
+    "beta": 0.7
+   },
+   "noticias": [
+    {
+     "id": "N468074583e",
+     "titulo": "ADR de Cemex toca mínimos de 52 semanas en $9.18",
+     "medio": "Investing.com México - Finanzas, Bolsa y Forex",
+     "publicado": "2026-12-15T14:36:54+00:00",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSkFkZGtydnk0WktjWW1HOUlXSko0TXRMdUlacFltVXUwTzhUZTBZY3F6QVhnbmp4WDJmR2hjQkFZZlE1VGlkTWQ3dS03d2RFM0tOLVAzOHJ6S3FyLWlzTWQzYkhJMjE4QnZFRG5oQ3kzeUV2djZkV3MyRDI5YWtsN2VFb2NNRUJrdk4tUmdMdHBFZGJ5T2V2SlVqazEzcG10ZU9ubQ?oc=5"
+    },
+    {
+     "id": "N8547f566db",
+     "titulo": "BMV y Wall Street hoy: así cierran las bolsas este 10 de diciembre de 2026",
+     "medio": "EL CEO",
+     "publicado": "2026-12-10T22:22:21+00:00",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdERUNXU1YW9HRl9iZ09oUUR0cXpibHRxenlHODY3NXFMRW5BQ0lHSll2djRUdzNZdk12WjdvX1FnMUpyQ2NiTkJJUE5NeEJGSnR3YUtrNEZtNjJJbEJTaTdtTVAxa2FES0FITHh5Y3d2QzEwcXU4QnlqZE9RMHRaZnJjVjlWeWZUb2c?oc=5"
+    },
+    {
+     "id": "N874cd33168",
+     "titulo": "Bolsa mexicana registra una caída de 2.2%; Cemex lideró las pérdidas",
+     "medio": "El Economista",
+     "publicado": "2026-12-10T22:21:00+00:00",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOS1BQMzFlaFRnMjhpNnBreXNEbk9TcTBfbmRTS01qSE5XZEZzZnBoQkg3T2ZCZ1ZMWVZqX2xiR19odFRHRWNzSTZqUU1Ta3lPYWVCT3l4aUgxUm04cTB1ekdoT3NLcC16am1LdDVUTVZZczU4SUxMa3lDVnV6V0oxOUR4TXRHQTJKNzJPTzRqNS1JLTFSWTZQcGNkSDdQOV8wbmdEMjJWbXc4VFBoQnEwSW5MOWFhdVk30gG-AUFVX3lxTFB3TkpKSGVsTkQ1bmxCTHdZNVNodjl3YzVObzZZRUNsWXlsY0IzV1BGMVJTOGtMeU9MNUptRjNrUGQtX1pLeHVjTnQxenZjR1JtM1d6UmsySXM4ZWhlWGY4TzJESU8zYnNYSU5GNDJSNUJoTWlsWjFkRll2SUk3YWtLelN0SlFvNlllOFZTOF9vSElkZV8xWGZsNUMteHdSanRkcXRsOXBUeXBvdnJYMzBVZjQ0N2pUYV9zQnY3QUE?oc=5"
+    },
+    {
+     "id": "N9c37d90092",
+     "titulo": "Bolsa mexicana registra una caída de 2.2%; Cemex lideró las pérdidas",
+     "medio": "Yahoo",
+     "publicado": "2026-12-10T22:21:00+00:00",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPOGcycTBLQWJ2Ukh5eTBzSzVIelBzQ3R2T0ktbUhBS2VrYzJ6ZzNzbFBoTW9rN0g3dTJWemVfNVNwdjh0RklqZmZEQUJNWWlsMHBaWXRPUEN0cFVDZkhsNVlWUW9nQldGa0hzMVNkYV9YV1gzbHFVVjNyVDN4NXd2bGZYT3I4MUI4YkdlZg?oc=5"
+    },
+    {
+     "id": "Necf3b3f2d6",
+     "titulo": "CEMEX refuerza su alineación con tres nuevos productos para acabados de construcción",
+     "medio": "El Sol de México",
+     "publicado": "2026-12-10T02:30:32+00:00",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbGdGOWxkZzdKZG5sdXRvOEdUaW5RWlRwMlhEbUF0WVdLc2Z0aW5qMXNFXzRWcGVEWHRvUlN2U2ZnR2lPR0gzcUhLS2p3aVBvM2hEOHhlOUdFSjVVTzFMSVQyMlc4NG54RHRNeVc0dDZGY3ZJRHUtSnhKNWdjSUFudXBxMVNhY2llWkpmY3ExNENycG5iNGlBVkxkc3k4Z1FTOHZIajBxQ3ZRTWgxZDBZMXdBQmhzNDExZlkydkxpZl9MdExRNmVF?oc=5"
+    }
+   ],
+   "tipo_cambio": null,
+   "secciones": {
+    "mercado": [
+     {
+      "tipo": "hecho",
+      "texto": "Precio 17.95 MXN al cierre/consulta del 2026-12-15. Cambio del dia: -1.81%.",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "scanner"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Cambio en 1 mes: -8.56%; en 1 ano: -14.28%.",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "scanner"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Rango de 52 semanas: 16.92 a 23.4 MXN; hoy esta al 15.9% de ese rango.",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "scanner"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Volumen de hoy: 0.64 veces su promedio de 20 dias.",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "scanner"
+     }
+    ],
+    "fundamental": [
+     {
+      "tipo": "hecho",
+      "texto": "Pago 0.1464 MXN en 3 pagos en 12 meses: rendimiento de 0.82% sobre el precio actual.",
+      "fuentes": [
+       "D",
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "fundamental"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "P/U 21.37; P/VL 1.08; ROE 5.17%; margen neto 3.6%; deuda/capital 46%.",
+      "fuentes": [
+       "F"
+      ],
+      "origen": "datos",
+      "agente": "fundamental"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Su valuación muestra un P/U de 21.37 y P/VL de 1.08, con un ROE de 5.17% y margen neto de 3.6%.",
+      "fuentes": [
+       "F"
+      ],
+      "origen": "ia",
+      "agente": "fundamental"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Maneja una relación deuda a capital de 46.0 y su rendimiento por dividendo en 12 meses es de 0.82%.",
+      "fuentes": [
+       "F",
+       "D"
+      ],
+      "origen": "ia",
+      "agente": "fundamental"
+     }
+    ],
+    "noticias": [
+     {
+      "tipo": "hecho",
+      "texto": "Investing.com México - Finanzas, Bolsa y Forex (2026-12-15): ADR de Cemex toca mínimos de 52 semanas en $9.18",
+      "fuentes": [
+       "N468074583e"
+      ],
+      "origen": "datos",
+      "agente": "noticias"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "EL CEO (2026-12-10): BMV y Wall Street hoy: así cierran las bolsas este 10 de diciembre de 2026",
+      "fuentes": [
+       "N8547f566db"
+      ],
+      "origen": "datos",
+      "agente": "noticias"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "El Economista (2026-12-10): Bolsa mexicana registra una caída de 2.2%; Cemex lideró las pérdidas",
+      "fuentes": [
+       "N874cd33168"
+      ],
+      "origen": "datos",
+      "agente": "noticias"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Investing.com México reportó el 2026-12-15T14:36:54+00:00 que el ADR de Cemex tocó mínimos de 52 semanas en $9.18.",
+      "fuentes": [
+       "N468074583e"
+      ],
+      "origen": "ia",
+      "agente": "noticias"
+     },
+     {
+      "tipo": "opinion",
+      "texto": "Opino que tocar niveles mínimos anuales evidencia un periodo de debilidad en el precio de mercado para sus títulos bursátiles.",
+      "fuentes": [
+       "N468074583e"
+      ],
+      "origen": "ia",
+      "agente": "noticias"
+     }
+    ],
+    "riesgos": [
+     {
+      "tipo": "hecho",
+      "texto": "Volatilidad anual: 33.5%. Caida maxima en 1 ano: -27.7%.",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "riesgos"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Liquidez: se negocian en promedio 565,470,178 MXN al dia (20 dias).",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "riesgos"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Exhibe alta volatilidad anual con 33.5% y una caída máxima anual pronunciada de -27.7%.",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "ia",
+      "agente": "riesgos"
+     },
+     {
+      "tipo": "opinion",
+      "texto": "Un escenario adverso sería una contracción en infraestructura que castigue su ya estrecho margen neto de 3.6%.",
+      "fuentes": [
+       "F"
+      ],
+      "origen": "ia",
+      "agente": "riesgos"
+     }
+    ]
+   },
+   "razones": [
+    {
+     "tipo": "hecho",
+     "texto": "Descendió -1.81% hoy y su ADR tocó un mínimo de 52 semanas en 9.18 dólares.",
+     "fuentes": [
+      "P",
+      "N468074583e"
+     ],
+     "origen": "ia",
+     "agente": "coordinador"
+    },
+    {
+     "tipo": "opinion",
+     "texto": "Es instructiva para analizar ciclos de materiales, tomando en cuenta su alta volatilidad anual de 33.5%.",
+     "fuentes": [
+      "P"
+     ],
+     "origen": "ia",
+     "agente": "coordinador"
+    }
+   ],
+   "confianza": {
+    "nivel": "alta",
+    "motivos": [
+     "precio reciente, fundamentales y noticias disponibles"
+    ],
+    "ia": "alta"
+   },
+   "limitaciones": [],
+   "fuentes": [
+    {
+     "id": "P",
+     "nombre": "Yahoo Finance (no oficial): precio e historial diario de 1 ano",
+     "url": "https://finance.yahoo.com/quote/CEMEXCPO.MX",
+     "fecha": "2026-12-15T20:59:51+00:00"
+    },
+    {
+     "id": "D",
+     "nombre": "Yahoo Finance (no oficial): historial de dividendos/distribuciones",
+     "url": "https://finance.yahoo.com/quote/CEMEXCPO.MX",
+     "fecha": "2026-09-15"
+    },
+    {
+     "id": "F",
+     "nombre": "Yahoo Finance (no oficial): estadisticas y estados financieros resumidos",
+     "url": "https://finance.yahoo.com/quote/CEMEXCPO.MX",
+     "fecha": "2026-12-16T00:36:05+00:00"
+    },
+    {
+     "id": "N468074583e",
+     "nombre": "Investing.com México - Finanzas, Bolsa y Forex (via Google News)",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSkFkZGtydnk0WktjWW1HOUlXSko0TXRMdUlacFltVXUwTzhUZTBZY3F6QVhnbmp4WDJmR2hjQkFZZlE1VGlkTWQ3dS03d2RFM0tOLVAzOHJ6S3FyLWlzTWQzYkhJMjE4QnZFRG5oQ3kzeUV2djZkV3MyRDI5YWtsN2VFb2NNRUJrdk4tUmdMdHBFZGJ5T2V2SlVqazEzcG10ZU9ubQ?oc=5",
+     "fecha": "2026-12-15T14:36:54+00:00"
+    },
+    {
+     "id": "N8547f566db",
+     "nombre": "EL CEO (via Google News)",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdERUNXU1YW9HRl9iZ09oUUR0cXpibHRxenlHODY3NXFMRW5BQ0lHSll2djRUdzNZdk12WjdvX1FnMUpyQ2NiTkJJUE5NeEJGSnR3YUtrNEZtNjJJbEJTaTdtTVAxa2FES0FITHh5Y3d2QzEwcXU4QnlqZE9RMHRaZnJjVjlWeWZUb2c?oc=5",
+     "fecha": "2026-12-10T22:22:21+00:00"
+    },
+    {
+     "id": "N874cd33168",
+     "nombre": "El Economista (via Google News)",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOS1BQMzFlaFRnMjhpNnBreXNEbk9TcTBfbmRTS01qSE5XZEZzZnBoQkg3T2ZCZ1ZMWVZqX2xiR19odFRHRWNzSTZqUU1Ta3lPYWVCT3l4aUgxUm04cTB1ekdoT3NLcC16am1LdDVUTVZZczU4SUxMa3lDVnV6V0oxOUR4TXRHQTJKNzJPTzRqNS1JLTFSWTZQcGNkSDdQOV8wbmdEMjJWbXc4VFBoQnEwSW5MOWFhdVk30gG-AUFVX3lxTFB3TkpKSGVsTkQ1bmxCTHdZNVNodjl3YzVObzZZRUNsWXlsY0IzV1BGMVJTOGtMeU9MNUptRjNrUGQtX1pLeHVjTnQxenZjR1JtM1d6UmsySXM4ZWhlWGY4TzJESU8zYnNYSU5GNDJSNUJoTWlsWjFkRll2SUk3YWtLelN0SlFvNlllOFZTOF9vSElkZV8xWGZsNUMteHdSanRkcXRsOXBUeXBvdnJYMzBVZjQ0N2pUYV9zQnY3QUE?oc=5",
+     "fecha": "2026-12-10T22:21:00+00:00"
+    },
+    {
+     "id": "N9c37d90092",
+     "nombre": "Yahoo (via Google News)",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPOGcycTBLQWJ2Ukh5eTBzSzVIelBzQ3R2T0ktbUhBS2VrYzJ6ZzNzbFBoTW9rN0g3dTJWemVfNVNwdjh0RklqZmZEQUJNWWlsMHBaWXRPUEN0cFVDZkhsNVlWUW9nQldGa0hzMVNkYV9YV1gzbHFVVjNyVDN4NXd2bGZYT3I4MUI4YkdlZg?oc=5",
+     "fecha": "2026-12-10T22:21:00+00:00"
+    },
+    {
+     "id": "Necf3b3f2d6",
+     "nombre": "El Sol de México (via Google News)",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbGdGOWxkZzdKZG5sdXRvOEdUaW5RWlRwMlhEbUF0WVdLc2Z0aW5qMXNFXzRWcGVEWHRvUlN2U2ZnR2lPR0gzcUhLS2p3aVBvM2hEOHhlOUdFSjVVTzFMSVQyMlc4NG54RHRNeVc0dDZGY3ZJRHUtSnhKNWdjSUFudXBxMVNhY2llWkpmY3ExNENycG5iNGlBVkxkc3k4Z1FTOHZIajBxQ3ZRTWgxZDBZMXdBQmhzNDExZlkydkxpZl9MdExRNmVF?oc=5",
+     "fecha": "2026-12-10T02:30:32+00:00"
+    }
+   ],
+   "errores": [],
+   "descartados_ia": 0,
+   "investigado": "2026-12-16T00:38:35+00:00",
+   "analisis_ia": "2026-12-16T00:38:35+00:00",
+   "modelo_ia": "gemini:gemini-flash-latest",
+   "reutilizado": false,
+   "ultima_investigacion": "2026-12-16T00:38:35+00:00"
+  },
+  {
+   "ticker": "VESTA",
+   "nombre": "Corporación Inmobiliaria Vesta",
+   "tipo": "Acción",
+   "mercado": "BMV",
+   "sector": "Bienes raíces industrial",
+   "yahoo": "VESTA.MX",
+   "precio": {
+    "valor": 69.77,
+    "moneda": "MXN",
+    "as_of": "2026-12-15T20:59:39+00:00",
+    "antiguedad_dias": 0.2,
+    "fuente": "Yahoo Finance (no oficial)",
+    "url": "https://finance.yahoo.com/quote/VESTA.MX"
+   },
+   "metricas": {
+    "precio": 69.77,
+    "moneda": "MXN",
+    "cambio_1d_pct": 0.04,
+    "cambio_1m_pct": 1.04,
+    "cambio_1a_pct": 23.51,
+    "max_52s": 70.92,
+    "min_52s": 53.99,
+    "posicion_rango_52s_pct": 93.2,
+    "volumen_relativo": 0.5,
+    "volumen_promedio_20d": 3800938,
+    "importe_promedio_20d": 265191430,
+    "volatilidad_anual_pct": 20.4,
+    "caida_maxima_1a_pct": -11.0,
+    "dividendos_12m": 1.6357,
+    "pagos_12m": 4,
+    "rend_div_12m_pct": 2.34,
+    "ultimo_dividendo": 0.3981,
+    "ultimo_dividendo_fecha": "2026-10-14"
+   },
+   "fundamentales": {
+    "pe": 7.17,
+    "pe_futuro": 21.78,
+    "pb": 1.06,
+    "roe": 16.72,
+    "margen_neto": 156.67,
+    "margen_operativo": 75.01,
+    "crecimiento_ingresos": 9.8,
+    "deuda_capital": 32.91,
+    "flujo_libre": 156419952.0,
+    "ingresos": 311316448.0,
+    "beta": 0.18
+   },
+   "noticias": [
+    {
+     "id": "N70a9b83b3e",
+     "titulo": "Cadena de opciones de Corporación Inmobiliaria Vesta, S.A.B. de C.V. (K9E.F)",
+     "medio": "Yahoo",
+     "publicado": "2026-12-11T11:25:39+00:00",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBXNTV1S1NEX3oyV3R5NDl6bHJRQThUczRMd3ZGcDdpbzVVYXQwdkN4LXNNby10THdYRkpyMEo3dlVBTjNNQ3VpVmRLLXBCMThZb3FfWm9mSzR0NTFxZmc?oc=5"
+    },
+    {
+     "id": "N1861e4c816",
+     "titulo": "Gráfico de acciones interactivo de Corporación Inmobiliaria Vesta, S.A.B. de C.V.(K9E.F)",
+     "medio": "Yahoo",
+     "publicado": "2026-12-11T10:41:00+00:00",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1IMHVDRzZGVzh5UGlmWDZNc1l3YlJ0WXBCZGxxR3hoRlUzN1pEaHBwWkNoMDRMSF9KZ21DUVNGOWF4MjhHTUo4U1NCbFJIQmdhYzh1X3VYbmlLcWc?oc=5"
+    },
+    {
+     "id": "Nb265365452",
+     "titulo": "VESTA: Route 2030 targets 63.0M sf and US$489M rental revenue by 2030",
+     "medio": "TradingView",
+     "publicado": "2026-12-07T15:11:05+00:00",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNWTN4RDBWRldmRnZRc2puSGcyNmowWUFERXcwVXMydktqOHRJR1BTMDlNM2lpWTBJOGUwUUlodExHdGRxQWUzTFV4UEtuM1AydF85Ql9WSHk1M1NyUE9heEhkYTZ1Skh2OHFORnBqbXo0MTAyczZqdElINklhTFFUQzdwZ095Z1BCYmlvM2JJeGdTQU05MUViRFFtNG1VTTdWZkJVLWUtRHQ3eWgxeURNTlNwMmJRRndRSS1VdnZCMjBzS245Q3pwOVJJODhDZFowTUx6MnhrZHFGSld6MzYzRkYwaGI?oc=5"
+    }
+   ],
+   "tipo_cambio": null,
+   "secciones": {
+    "mercado": [
+     {
+      "tipo": "hecho",
+      "texto": "Precio 69.77 MXN al cierre/consulta del 2026-12-15. Cambio del dia: 0.04%.",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "scanner"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Cambio en 1 mes: 1.04%; en 1 ano: 23.51%.",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "scanner"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Rango de 52 semanas: 53.99 a 70.92 MXN; hoy esta al 93.2% de ese rango.",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "scanner"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Volumen de hoy: 0.5 veces su promedio de 20 dias.",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "scanner"
+     }
+    ],
+    "fundamental": [
+     {
+      "tipo": "hecho",
+      "texto": "Pago 1.6357 MXN en 4 pagos en 12 meses: rendimiento de 2.34% sobre el precio actual.",
+      "fuentes": [
+       "D",
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "fundamental"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "P/U 7.17; P/VL 1.06; ROE 16.72%; margen neto 156.67%; deuda/capital 32.91%.",
+      "fuentes": [
+       "F"
+      ],
+      "origen": "datos",
+      "agente": "fundamental"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Presenta un P/U de 7.17 y P/VL de 1.06, respaldado por un ROE de 16.72% y margen neto de 156.67%.",
+      "fuentes": [
+       "F"
+      ],
+      "origen": "ia",
+      "agente": "fundamental"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Su endeudamiento sobre capital se ubica en 32.91 y genera un rendimiento por dividendo en 12 meses de 2.34%.",
+      "fuentes": [
+       "F",
+       "D"
+      ],
+      "origen": "ia",
+      "agente": "fundamental"
+     }
+    ],
+    "noticias": [
+     {
+      "tipo": "hecho",
+      "texto": "Yahoo (2026-12-11): Cadena de opciones de Corporación Inmobiliaria Vesta, S.A.B. de C.V. (K9E.F)",
+      "fuentes": [
+       "N70a9b83b3e"
+      ],
+      "origen": "datos",
+      "agente": "noticias"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Yahoo (2026-12-11): Gráfico de acciones interactivo de Corporación Inmobiliaria Vesta, S.A.B. de C.V.(K9E.F)",
+      "fuentes": [
+       "N1861e4c816"
+      ],
+      "origen": "datos",
+      "agente": "noticias"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "TradingView (2026-12-07): VESTA: Route 2030 targets 63.0M sf and US$489M rental revenue by 2030",
+      "fuentes": [
+       "Nb265365452"
+      ],
+      "origen": "datos",
+      "agente": "noticias"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "TradingView publicó el 2026-12-07T15:11:05+00:00 que la estrategia Route 2030 contempla metas de 63.0M sf y US$489M en ingresos de renta.",
+      "fuentes": [
+       "Nb265365452"
+      ],
+      "origen": "ia",
+      "agente": "noticias"
+     },
+     {
+      "tipo": "opinion",
+      "texto": "Considero que fijar objetivos hacia 2030 muestra la planeación de largo plazo que mantiene la administración para sus naves industriales.",
+      "fuentes": [
+       "Nb265365452"
+      ],
+      "origen": "ia",
+      "agente": "noticias"
+     }
+    ],
+    "riesgos": [
+     {
+      "tipo": "hecho",
+      "texto": "Volatilidad anual: 20.4%. Caida maxima en 1 ano: -11%.",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "riesgos"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Liquidez: se negocian en promedio 265,191,430 MXN al dia (20 dias).",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "riesgos"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Negocia un importe promedio de 265191430 MXN, con una caída máxima en el año de -11.0%.",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "ia",
+      "agente": "riesgos"
+     },
+     {
+      "tipo": "opinion",
+      "texto": "Un escenario adverso sería una menor demanda en naves industriales que limite su flujo libre de 156419952.0.",
+      "fuentes": [
+       "F"
+      ],
+      "origen": "ia",
+      "agente": "riesgos"
+     }
+    ]
+   },
+   "razones": [
+    {
+     "tipo": "hecho",
+     "texto": "Muestra un avance de 23.51% en el último año y mantiene un margen neto de 156.67%.",
+     "fuentes": [
+      "P",
+      "F"
+     ],
+     "origen": "ia",
+     "agente": "coordinador"
+    },
+    {
+     "tipo": "opinion",
+     "texto": "Es interesante para dar seguimiento a metas de crecimiento industrial de largo plazo hacia el año 2030.",
+     "fuentes": [
+      "Nb265365452"
+     ],
+     "origen": "ia",
+     "agente": "coordinador"
+    }
+   ],
+   "confianza": {
+    "nivel": "alta",
+    "motivos": [
+     "precio reciente, fundamentales y noticias disponibles"
+    ],
+    "ia": "alta"
+   },
+   "limitaciones": [],
+   "fuentes": [
+    {
+     "id": "P",
+     "nombre": "Yahoo Finance (no oficial): precio e historial diario de 1 ano",
+     "url": "https://finance.yahoo.com/quote/VESTA.MX",
+     "fecha": "2026-12-15T20:59:39+00:00"
+    },
+    {
+     "id": "D",
+     "nombre": "Yahoo Finance (no oficial): historial de dividendos/distribuciones",
+     "url": "https://finance.yahoo.com/quote/VESTA.MX",
+     "fecha": "2026-10-14"
+    },
+    {
+     "id": "F",
+     "nombre": "Yahoo Finance (no oficial): estadisticas y estados financieros resumidos",
+     "url": "https://finance.yahoo.com/quote/VESTA.MX",
+     "fecha": "2026-12-16T00:36:06+00:00"
+    },
+    {
+     "id": "N70a9b83b3e",
+     "nombre": "Yahoo (via Google News)",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBXNTV1S1NEX3oyV3R5NDl6bHJRQThUczRMd3ZGcDdpbzVVYXQwdkN4LXNNby10THdYRkpyMEo3dlVBTjNNQ3VpVmRLLXBCMThZb3FfWm9mSzR0NTFxZmc?oc=5",
+     "fecha": "2026-12-11T11:25:39+00:00"
+    },
+    {
+     "id": "N1861e4c816",
+     "nombre": "Yahoo (via Google News)",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1IMHVDRzZGVzh5UGlmWDZNc1l3YlJ0WXBCZGxxR3hoRlUzN1pEaHBwWkNoMDRMSF9KZ21DUVNGOWF4MjhHTUo4U1NCbFJIQmdhYzh1X3VYbmlLcWc?oc=5",
+     "fecha": "2026-12-11T10:41:00+00:00"
+    },
+    {
+     "id": "Nb265365452",
+     "nombre": "TradingView (via Google News)",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNWTN4RDBWRldmRnZRc2puSGcyNmowWUFERXcwVXMydktqOHRJR1BTMDlNM2lpWTBJOGUwUUlodExHdGRxQWUzTFV4UEtuM1AydF85Ql9WSHk1M1NyUE9heEhkYTZ1Skh2OHFORnBqbXo0MTAyczZqdElINklhTFFUQzdwZ095Z1BCYmlvM2JJeGdTQU05MUViRFFtNG1VTTdWZkJVLWUtRHQ3eWgxeURNTlNwMmJRRndRSS1VdnZCMjBzS245Q3pwOVJJODhDZFowTUx6MnhrZHFGSld6MzYzRkYwaGI?oc=5",
+     "fecha": "2026-12-07T15:11:05+00:00"
+    }
+   ],
+   "errores": [],
+   "descartados_ia": 0,
+   "investigado": "2026-12-16T00:38:35+00:00",
+   "analisis_ia": "2026-12-16T00:38:35+00:00",
+   "modelo_ia": "gemini:gemini-flash-latest",
+   "reutilizado": false,
+   "ultima_investigacion": "2026-12-16T00:38:35+00:00"
+  },
+  {
+   "ticker": "NAFTRAC",
+   "nombre": "iShares NAFTRAC (IPC)",
+   "tipo": "ETF",
+   "mercado": "BMV",
+   "sector": "Índice México",
+   "yahoo": "NAFTRACISHRS.MX",
+   "precio": {
+    "valor": 68.05,
+    "moneda": "MXN",
+    "as_of": "2026-12-15T20:59:00+00:00",
+    "antiguedad_dias": 0.2,
+    "fuente": "Yahoo Finance (no oficial)",
+    "url": "https://finance.yahoo.com/quote/NAFTRACISHRS.MX"
+   },
+   "metricas": {
+    "precio": 68.05,
+    "moneda": "MXN",
+    "cambio_1d_pct": -0.37,
+    "cambio_1m_pct": -4.3,
+    "cambio_1a_pct": 5.47,
+    "max_52s": 71.84,
+    "min_52s": 62.84,
+    "posicion_rango_52s_pct": 57.9,
+    "volumen_relativo": 0.1,
+    "volumen_promedio_20d": 3480275,
+    "importe_promedio_20d": 236832741,
+    "volatilidad_anual_pct": 16.9,
+    "caida_maxima_1a_pct": -11.6,
+    "dividendos_12m": 2.3921,
+    "pagos_12m": 12,
+    "rend_div_12m_pct": 3.52,
+    "ultimo_dividendo": 0.3796,
+    "ultimo_dividendo_fecha": "2026-11-27"
+   },
+   "fundamentales": {
+    "pe": null,
+    "pe_futuro": null,
+    "pb": 1.07,
+    "roe": null,
+    "margen_neto": 144.0,
+    "margen_operativo": 47.96,
+    "crecimiento_ingresos": 56.4,
+    "deuda_capital": null,
+    "flujo_libre": null,
+    "ingresos": 4266103040.0,
+    "beta": 0.32
+   },
+   "noticias": [
+    {
+     "id": "N4416f1a014",
+     "titulo": "BMV y Wall Street hoy: así cierran las bolsas este 15 de diciembre de 2026",
+     "medio": "EL CEO",
+     "publicado": "2026-12-15T22:40:20+00:00",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOV01JdGRDRFhCVVZtbURUZkNHNDdzcnQ2T1ktY3ZNOTRGNW55eHYxZTRIZHRXTmVZVVJ5dDBTVjlHS1hVMHFyUXg1UUdOTXhPRWhkUkgySmN0eEFKMkIwM09KaFNJeFpNNzkzRlR1SGZha08ydnNCbnI1NEFKNDdScmVBZVpEdlNUNUE?oc=5"
+    },
+    {
+     "id": "Nca39767753",
+     "titulo": "Bolsa mexicana retrocede por cuarta jornada consecutiva; INCA extiende su descenso",
+     "medio": "El Economista",
+     "publicado": "2026-12-15T22:28:25+00:00",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdEhPX0RmNTdBeXRyVzRsTXRnNEIyMG9nMXFGT3hXZUwtR0JYYk1ESmV1aWxDSEhOR3ZISzlmak56RVpsU0ZwLVhST2M5OUdtWE13akRZdVhyb1FYcUN3b0R4bWhZS1RwLWptaERKZHhTU28yWlBIVFg4Z0ZiYnlGNVJ1QXl6ZWQzVVh3c1hLUGt1dkJJSXVFX2U0eWRyNlZNWjJ0Z2FiMkFYMjJwcGtRTU85REZtOHcxMTBJaHFTZ0lDcURGbmpBMzZxMXJxRXQyMmfSAdcBQVVfeXFMTWlxcWw3Q1BKY0dQV3dzeS1weDhyYXE5SWk1QTJnTXV4dmVfYVdJX0VCOUZDRWI1QlRFNkUxU1NHdFhQWTJyc1dBcHNnaGhnenFrenZWQjBOTlRfTFJ6TS0yejZlTWhIOF9vNDRmVlVkV015c3BFMFlrM2JpTDlBVGJlMjlwNndoTWFocGthLXE5NWkxZEZESlJpX1lOQVgtWUNaZmV2dk13S3NabnhFRmRtOUs0YUVRME9iNG5xMUJHbGVXUnFOMUQwSUoyTHFsa2FURjN2WGs?oc=5"
+    },
+    {
+     "id": "Neeb21c9daa",
+     "titulo": "BMV y Wall Street hoy: así cotizan las bolsas este 15 de diciembre de 2026",
+     "medio": "EL CEO",
+     "publicado": "2026-12-15T16:10:20+00:00",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVWQ5anFybFpZLXpXbjhIa0Vkc1NTT204SXBMNE5wWDUtQmowYU1QMV9wbXF3eHdrV3lNSWl6dDk0Z1BRT1Z2R1lkTDZ5enNjT1Vzb1RnTmRuWEtkXzhYLW5LRThNMXFKYXpLMmVsQnhXUG9jZDdDY2NfcHdLdExZQTh2b0dSb0ZwUU5iWg?oc=5"
+    },
+    {
+     "id": "N803f005ba2",
+     "titulo": "Bolsa mexicana avanza marginalmente; revierte apertura negativa",
+     "medio": "El Economista",
+     "publicado": "2026-12-15T15:53:19+00:00",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRnhJcmg4bHI5V2duX0tDV3BTX0lGVGI4cnZMcjdKdUd2eHhJckRROGpxWS10Y0x1VGgzdEdJU2diWWJlSEpBbk5RZWppX1VqNGlMN2QtV01wRklDTURVWkI3R0ItQ0I0SG1KUmw4ZjNUZ1huZ2JhTHp1VHNtV2NJY3VWeEdmSXFfZWdSM3RGUW8wVlZNb1RoQ1ZTc29waWdCbUVNVVFqMWUwR3I4WDBaSHUxQWxfRzh3aWp5a2tTNWZnQdIBxwFBVV95cUxPZUhOUWt4VURiWUFKUWo1ajFTNGJabEk2Wk5RclA4YjdZQi04QWFkN0JERDdxanVoMDZqT1hDOGlnMjhid3VoWnp4YU9LNGpzbkltVGpfVE5nX0RWeXVMUFB2di1VVEhtUmtodlhha1FEMEcxbkFHblI1UE0xdVV1TjdFR3RsU3l3VUkxN013RVdqaFhlUDQtMmZpTXk1RFFIOXJEck5sNFpuNzJxUE9kQTBKdVZzZUh1Yko3UExualNSZ2Nwc0hV?oc=5"
+    },
+    {
+     "id": "Nc96b598fe6",
+     "titulo": "De Grupo CIE a Vinte y Genomma Lab: las emisoras de la BMV que destacan por sus dividendos en 2026",
+     "medio": "EL CEO",
+     "publicado": "2026-12-15T08:15:13+00:00",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUzM1bWRfMHJiWTlEWjJUdTFXMGNlRmZUQk1EUUM5MUdzd25YSTJhV040ZnRLZllPazQyWEVyYldjdjQtZjlQc0xBaVQ2QjllSEJ3QWliaVJnTGFyUzYzWjdaRDJuNVhRWkVTVGFRZnFDMWZNT2FjZ0I1MWl6Y3NjcGFobk5hcm0ycHhoclFkQmZSWjZBVmlJYWdueHFtWHM?oc=5"
+    }
+   ],
+   "tipo_cambio": null,
+   "secciones": {
+    "mercado": [
+     {
+      "tipo": "hecho",
+      "texto": "Precio 68.05 MXN al cierre/consulta del 2026-12-15. Cambio del dia: -0.37%.",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "scanner"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Cambio en 1 mes: -4.3%; en 1 ano: 5.47%.",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "scanner"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Rango de 52 semanas: 62.84 a 71.84 MXN; hoy esta al 57.9% de ese rango.",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "scanner"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Volumen de hoy: 0.1 veces su promedio de 20 dias.",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "scanner"
+     }
+    ],
+    "fundamental": [
+     {
+      "tipo": "hecho",
+      "texto": "Pago 2.3921 MXN en 12 pagos en 12 meses: rendimiento de 3.52% sobre el precio actual.",
+      "fuentes": [
+       "D",
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "fundamental"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "P/VL 1.07; margen neto 144%.",
+      "fuentes": [
+       "F"
+      ],
+      "origen": "datos",
+      "agente": "fundamental"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Este instrumento cotiza a un P/VL de 1.07, mientras que su múltiplo P/U y su ROE son null.",
+      "fuentes": [
+       "F"
+      ],
+      "origen": "ia",
+      "agente": "fundamental"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "No cuenta con información sobre deuda a capital en los datos, y su rendimiento por dividendo a 12 meses es 3.52%.",
+      "fuentes": [
+       "F",
+       "D"
+      ],
+      "origen": "ia",
+      "agente": "fundamental"
+     }
+    ],
+    "noticias": [
+     {
+      "tipo": "hecho",
+      "texto": "EL CEO (2026-12-15): BMV y Wall Street hoy: así cierran las bolsas este 15 de diciembre de 2026",
+      "fuentes": [
+       "N4416f1a014"
+      ],
+      "origen": "datos",
+      "agente": "noticias"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "El Economista (2026-12-15): Bolsa mexicana retrocede por cuarta jornada consecutiva; INCA extiende su descenso",
+      "fuentes": [
+       "Nca39767753"
+      ],
+      "origen": "datos",
+      "agente": "noticias"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "EL CEO (2026-12-15): BMV y Wall Street hoy: así cotizan las bolsas este 15 de diciembre de 2026",
+      "fuentes": [
+       "Neeb21c9daa"
+      ],
+      "origen": "datos",
+      "agente": "noticias"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "El Economista reportó el 2026-12-15T22:28:25+00:00 que la bolsa mexicana retrocedió por cuarta jornada consecutiva.",
+      "fuentes": [
+       "Nca39767753"
+      ],
+      "origen": "ia",
+      "agente": "noticias"
+     },
+     {
+      "tipo": "opinion",
+      "texto": "A mi parecer, los tropiezos continuos del mercado accionario mexicano explican el comportamiento negativo que replica este fondo indexado.",
+      "fuentes": [
+       "Nca39767753"
+      ],
+      "origen": "ia",
+      "agente": "noticias"
+     }
+    ],
+    "riesgos": [
+     {
+      "tipo": "hecho",
+      "texto": "Volatilidad anual: 16.9%. Caida maxima en 1 ano: -11.6%.",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "riesgos"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Liquidez: se negocian en promedio 236,832,741 MXN al dia (20 dias).",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "riesgos"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Su volatilidad es de 16.9% y caída máxima de -11.6%, pero no cuenta con datos de valuación pe.",
+      "fuentes": [
+       "P",
+       "F"
+      ],
+      "origen": "ia",
+      "agente": "riesgos"
+     },
+     {
+      "tipo": "opinion",
+      "texto": "Un escenario negativo plausible sería una racha bajista prolongada en las principales emisoras de la bolsa mexicana.",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "ia",
+      "agente": "riesgos"
+     }
+    ]
+   },
+   "razones": [
+    {
+     "tipo": "hecho",
+     "texto": "Es un ETF del IPC que paga un dividendo de 3.52%, pero no tiene múltiplos P/U ni ROE.",
+     "fuentes": [
+      "D",
+      "F"
+     ],
+     "origen": "ia",
+     "agente": "coordinador"
+    },
+    {
+     "tipo": "opinion",
+     "texto": "Es muy útil para principiantes interesados en seguir el comportamiento global de la bolsa mexicana.",
+     "fuentes": [
+      "P"
+     ],
+     "origen": "ia",
+     "agente": "coordinador"
+    }
+   ],
+   "confianza": {
+    "nivel": "media",
+    "motivos": [
+     "precio reciente, fundamentales y noticias disponibles"
+    ],
+    "ia": "media"
+   },
+   "limitaciones": [],
+   "fuentes": [
+    {
+     "id": "P",
+     "nombre": "Yahoo Finance (no oficial): precio e historial diario de 1 ano",
+     "url": "https://finance.yahoo.com/quote/NAFTRACISHRS.MX",
+     "fecha": "2026-12-15T20:59:00+00:00"
+    },
+    {
+     "id": "D",
+     "nombre": "Yahoo Finance (no oficial): historial de dividendos/distribuciones",
+     "url": "https://finance.yahoo.com/quote/NAFTRACISHRS.MX",
+     "fecha": "2026-11-27"
+    },
+    {
+     "id": "F",
+     "nombre": "Yahoo Finance (no oficial): estadisticas y estados financieros resumidos",
+     "url": "https://finance.yahoo.com/quote/NAFTRACISHRS.MX",
+     "fecha": "2026-12-16T00:36:07+00:00"
+    },
+    {
+     "id": "N4416f1a014",
+     "nombre": "EL CEO (via Google News)",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOV01JdGRDRFhCVVZtbURUZkNHNDdzcnQ2T1ktY3ZNOTRGNW55eHYxZTRIZHRXTmVZVVJ5dDBTVjlHS1hVMHFyUXg1UUdOTXhPRWhkUkgySmN0eEFKMkIwM09KaFNJeFpNNzkzRlR1SGZha08ydnNCbnI1NEFKNDdScmVBZVpEdlNUNUE?oc=5",
+     "fecha": "2026-12-15T22:40:20+00:00"
+    },
+    {
+     "id": "Nca39767753",
+     "nombre": "El Economista (via Google News)",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdEhPX0RmNTdBeXRyVzRsTXRnNEIyMG9nMXFGT3hXZUwtR0JYYk1ESmV1aWxDSEhOR3ZISzlmak56RVpsU0ZwLVhST2M5OUdtWE13akRZdVhyb1FYcUN3b0R4bWhZS1RwLWptaERKZHhTU28yWlBIVFg4Z0ZiYnlGNVJ1QXl6ZWQzVVh3c1hLUGt1dkJJSXVFX2U0eWRyNlZNWjJ0Z2FiMkFYMjJwcGtRTU85REZtOHcxMTBJaHFTZ0lDcURGbmpBMzZxMXJxRXQyMmfSAdcBQVVfeXFMTWlxcWw3Q1BKY0dQV3dzeS1weDhyYXE5SWk1QTJnTXV4dmVfYVdJX0VCOUZDRWI1QlRFNkUxU1NHdFhQWTJyc1dBcHNnaGhnenFrenZWQjBOTlRfTFJ6TS0yejZlTWhIOF9vNDRmVlVkV015c3BFMFlrM2JpTDlBVGJlMjlwNndoTWFocGthLXE5NWkxZEZESlJpX1lOQVgtWUNaZmV2dk13S3NabnhFRmRtOUs0YUVRME9iNG5xMUJHbGVXUnFOMUQwSUoyTHFsa2FURjN2WGs?oc=5",
+     "fecha": "2026-12-15T22:28:25+00:00"
+    },
+    {
+     "id": "Neeb21c9daa",
+     "nombre": "EL CEO (via Google News)",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVWQ5anFybFpZLXpXbjhIa0Vkc1NTT204SXBMNE5wWDUtQmowYU1QMV9wbXF3eHdrV3lNSWl6dDk0Z1BRT1Z2R1lkTDZ5enNjT1Vzb1RnTmRuWEtkXzhYLW5LRThNMXFKYXpLMmVsQnhXUG9jZDdDY2NfcHdLdExZQTh2b0dSb0ZwUU5iWg?oc=5",
+     "fecha": "2026-12-15T16:10:20+00:00"
+    },
+    {
+     "id": "N803f005ba2",
+     "nombre": "El Economista (via Google News)",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRnhJcmg4bHI5V2duX0tDV3BTX0lGVGI4cnZMcjdKdUd2eHhJckRROGpxWS10Y0x1VGgzdEdJU2diWWJlSEpBbk5RZWppX1VqNGlMN2QtV01wRklDTURVWkI3R0ItQ0I0SG1KUmw4ZjNUZ1huZ2JhTHp1VHNtV2NJY3VWeEdmSXFfZWdSM3RGUW8wVlZNb1RoQ1ZTc29waWdCbUVNVVFqMWUwR3I4WDBaSHUxQWxfRzh3aWp5a2tTNWZnQdIBxwFBVV95cUxPZUhOUWt4VURiWUFKUWo1ajFTNGJabEk2Wk5RclA4YjdZQi04QWFkN0JERDdxanVoMDZqT1hDOGlnMjhid3VoWnp4YU9LNGpzbkltVGpfVE5nX0RWeXVMUFB2di1VVEhtUmtodlhha1FEMEcxbkFHblI1UE0xdVV1TjdFR3RsU3l3VUkxN013RVdqaFhlUDQtMmZpTXk1RFFIOXJEck5sNFpuNzJxUE9kQTBKdVZzZUh1Yko3UExualNSZ2Nwc0hV?oc=5",
+     "fecha": "2026-12-15T15:53:19+00:00"
+    },
+    {
+     "id": "Nc96b598fe6",
+     "nombre": "EL CEO (via Google News)",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUzM1bWRfMHJiWTlEWjJUdTFXMGNlRmZUQk1EUUM5MUdzd25YSTJhV040ZnRLZllPazQyWEVyYldjdjQtZjlQc0xBaVQ2QjllSEJ3QWliaVJnTGFyUzYzWjdaRDJuNVhRWkVTVGFRZnFDMWZNT2FjZ0I1MWl6Y3NjcGFobk5hcm0ycHhoclFkQmZSWjZBVmlJYWdueHFtWHM?oc=5",
+     "fecha": "2026-12-15T08:15:13+00:00"
+    }
+   ],
+   "errores": [],
+   "descartados_ia": 0,
+   "investigado": "2026-12-16T00:38:35+00:00",
+   "analisis_ia": "2026-12-16T00:38:35+00:00",
+   "modelo_ia": "gemini:gemini-flash-latest",
+   "reutilizado": false,
+   "ultima_investigacion": "2026-12-16T00:38:35+00:00"
+  },
+  {
+   "ticker": "SCHD",
+   "nombre": "Schwab US Dividend Equity ETF",
+   "tipo": "ETF",
+   "mercado": "EE. UU.",
+   "sector": "Dividendos EE. UU.",
+   "yahoo": "SCHD",
+   "precio": {
+    "valor": 33.04,
+    "moneda": "USD",
+    "as_of": "2026-12-15T21:00:00+00:00",
+    "antiguedad_dias": 0.2,
+    "fuente": "Yahoo Finance (no oficial)",
+    "url": "https://finance.yahoo.com/quote/SCHD"
+   },
+   "metricas": {
+    "precio": 33.04,
+    "moneda": "USD",
+    "cambio_1d_pct": -1.75,
+    "cambio_1m_pct": -8.53,
+    "cambio_1a_pct": 20.28,
+    "max_52s": 36.21,
+    "min_52s": 27.43,
+    "posicion_rango_52s_pct": 63.9,
+    "volumen_relativo": 1.3,
+    "volumen_promedio_20d": 28004075,
+    "importe_promedio_20d": 925254638,
+    "volatilidad_anual_pct": 12.5,
+    "caida_maxima_1a_pct": -8.8,
+    "dividendos_12m": 1.057,
+    "pagos_12m": 4,
+    "rend_div_12m_pct": 3.2,
+    "ultimo_dividendo": 0.28,
+    "ultimo_dividendo_fecha": "2026-12-09"
+   },
+   "fundamentales": {
+    "pe": 17.77,
+    "pe_futuro": null,
+    "pb": null,
+    "roe": null,
+    "margen_neto": null,
+    "margen_operativo": null,
+    "crecimiento_ingresos": null,
+    "deuda_capital": null,
+    "flujo_libre": null,
+    "ingresos": null,
+    "beta": null
+   },
+   "noticias": [],
+   "tipo_cambio": {
+    "usd_mxn": 19.912,
+    "as_of": "2026-12-16T00:35:49+00:00",
+    "fuente": "Yahoo Finance (no oficial) (MXN=X)"
+   },
+   "secciones": {
+    "mercado": [
+     {
+      "tipo": "hecho",
+      "texto": "Precio 33.04 USD al cierre/consulta del 2026-12-15. Cambio del dia: -1.75%.",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "scanner"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Cambio en 1 mes: -8.53%; en 1 ano: 20.28%.",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "scanner"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Rango de 52 semanas: 27.43 a 36.21 USD; hoy esta al 63.9% de ese rango.",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "scanner"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Volumen de hoy: 1.3 veces su promedio de 20 dias.",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "scanner"
+     }
+    ],
+    "fundamental": [
+     {
+      "tipo": "hecho",
+      "texto": "Pago 1.057 USD en 4 pagos en 12 meses: rendimiento de 3.2% sobre el precio actual.",
+      "fuentes": [
+       "D",
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "fundamental"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "P/U 17.77.",
+      "fuentes": [
+       "F"
+      ],
+      "origen": "datos",
+      "agente": "fundamental"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Este fondo cotiza con un P/U de 17.77, pero métricas como P/VL, ROE y márgenes aparecen como null.",
+      "fuentes": [
+       "F"
+      ],
+      "origen": "ia",
+      "agente": "fundamental"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Carece de registro para endeudamiento de capital y presenta un rendimiento por dividendo en 12 meses de 3.2%.",
+      "fuentes": [
+       "F",
+       "D"
+      ],
+      "origen": "ia",
+      "agente": "fundamental"
+     }
+    ],
+    "noticias": [],
+    "riesgos": [
+     {
+      "tipo": "hecho",
+      "texto": "Volatilidad anual: 12.5%. Caida maxima en 1 ano: -8.8%.",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "riesgos"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Liquidez: se negocian en promedio 925,254,638 USD al dia (20 dias).",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "riesgos"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Cotiza en USD: su valor en pesos cambia con el tipo de cambio (19.912 MXN por dolar al 2026-12-16).",
+      "fuentes": [
+       "FX"
+      ],
+      "origen": "datos",
+      "agente": "riesgos"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Se mueve muy parecido a: VYM (0.73) (correlacion de 120 dias). Tener varias juntas no diversifica tanto.",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "riesgos"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Cotiza en USD con tipo de cambio de 19.912 MXN y mantiene una correlación alta de 0.73 con VYM.",
+      "fuentes": [
+       "P",
+       "FX"
+      ],
+      "origen": "ia",
+      "agente": "riesgos"
+     },
+     {
+      "tipo": "opinion",
+      "texto": "Un escenario adverso para un inversionista mexicano sería una apreciación del peso frente al dólar que merme los rendimientos.",
+      "fuentes": [
+       "FX"
+      ],
+      "origen": "ia",
+      "agente": "riesgos"
+     }
+    ]
+   },
+   "razones": [
+    {
+     "tipo": "hecho",
+     "texto": "Cotiza en dólares con un dividendo de 3.2% y una correlación de 0.73 con VYM.",
+     "fuentes": [
+      "P",
+      "D"
+     ],
+     "origen": "ia",
+     "agente": "coordinador"
+    },
+    {
+     "tipo": "opinion",
+     "texto": "Permite aprender sobre diversificación en dividendos estadounidenses, considerando siempre el efecto de las variaciones del dólar.",
+     "fuentes": [
+      "FX"
+     ],
+     "origen": "ia",
+     "agente": "coordinador"
+    }
+   ],
+   "confianza": {
+    "nivel": "media",
+    "motivos": [
+     "faltan fundamentales en la fuente gratuita",
+     "sin noticias recientes"
+    ],
+    "ia": "media"
+   },
+   "limitaciones": [
+    "Sin noticias en los ultimos 10 dias en Google News."
+   ],
+   "fuentes": [
+    {
+     "id": "P",
+     "nombre": "Yahoo Finance (no oficial): precio e historial diario de 1 ano",
+     "url": "https://finance.yahoo.com/quote/SCHD",
+     "fecha": "2026-12-15T21:00:00+00:00"
+    },
+    {
+     "id": "D",
+     "nombre": "Yahoo Finance (no oficial): historial de dividendos/distribuciones",
+     "url": "https://finance.yahoo.com/quote/SCHD",
+     "fecha": "2026-12-09"
+    },
+    {
+     "id": "F",
+     "nombre": "Yahoo Finance (no oficial): estadisticas y estados financieros resumidos",
+     "url": "https://finance.yahoo.com/quote/SCHD",
+     "fecha": "2026-12-16T00:36:08+00:00"
+    },
+    {
+     "id": "FX",
+     "nombre": "Yahoo Finance (no oficial) (MXN=X)",
+     "url": "https://finance.yahoo.com/quote/MXN%3DX",
+     "fecha": "2026-12-16T00:35:49+00:00"
+    }
+   ],
+   "errores": [],
+   "descartados_ia": 0,
+   "investigado": "2026-12-16T00:38:35+00:00",
+   "analisis_ia": "2026-12-16T00:38:35+00:00",
+   "modelo_ia": "gemini:gemini-flash-latest",
+   "reutilizado": false,
+   "ultima_investigacion": "2026-12-16T00:38:35+00:00"
+  },
+  {
+   "ticker": "VYM",
+   "nombre": "Vanguard High Dividend Yield ETF",
+   "tipo": "ETF",
+   "mercado": "EE. UU.",
+   "sector": "Dividendos EE. UU.",
+   "yahoo": "VYM",
+   "precio": {
+    "valor": 152.59,
+    "moneda": "USD",
+    "as_of": "2026-12-15T21:00:00+00:00",
+    "antiguedad_dias": 0.2,
+    "fuente": "Yahoo Finance (no oficial)",
+    "url": "https://finance.yahoo.com/quote/VYM"
+   },
+   "metricas": {
+    "precio": 152.59,
+    "moneda": "USD",
+    "cambio_1d_pct": -1.38,
+    "cambio_1m_pct": -7.48,
+    "cambio_1a_pct": 5.64,
+    "max_52s": 167.03,
+    "min_52s": 143.33,
+    "posicion_rango_52s_pct": 39.1,
+    "volumen_relativo": 1.48,
+    "volumen_promedio_20d": 1282395,
+    "importe_promedio_20d": 195680653,
+    "volatilidad_anual_pct": 11.5,
+    "caida_maxima_1a_pct": -8.6,
+    "dividendos_12m": 3.676,
+    "pagos_12m": 4,
+    "rend_div_12m_pct": 2.41,
+    "ultimo_dividendo": 0.887,
+    "ultimo_dividendo_fecha": "2026-09-18"
+   },
+   "fundamentales": {
+    "pe": 18.43,
+    "pe_futuro": null,
+    "pb": null,
+    "roe": null,
+    "margen_neto": null,
+    "margen_operativo": null,
+    "crecimiento_ingresos": null,
+    "deuda_capital": null,
+    "flujo_libre": null,
+    "ingresos": null,
+    "beta": null
+   },
+   "noticias": [
+    {
+     "id": "Nb1ff7a3df0",
+     "titulo": "Gráfico de rentabilidades estacionales de Vanguard High Dividend Yield Index Fund ETF Shares (VYM.MX)",
+     "medio": "Yahoo",
+     "publicado": "2026-12-11T20:50:15+00:00",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1kZHZjNEc0bmxNRFBJNlViVmZVcWdMOXRLUVN5dDBhQnM2VFpTZEJ5bmM5d0NfbXdFeGNhYlFrVFNRVkxobmZRUVdlLW5NMUx4YjdGa0JSY3lfOFBMRWN1QkJRTnM?oc=5"
+    },
+    {
+     "id": "N8604287d8e",
+     "titulo": "5 Dividend ETFs to Consider for Income and Portfolio Stability",
+     "medio": "TradingView",
+     "publicado": "2026-12-09T13:52:00+00:00",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOM2plX0ZHNl8zcDdsSkQ0bHBka0MtWktyTVVRbndjaHVFTThNUzJZaXNKWG8tUks0alJDZllqcUtFZjY3MjVMVXVFQld4Zms1WXVPd1A4M3k3Um5uVzhQaUt1MU9BeThIVEFzM3ZXZnhveTJheG14ZC1ETXREUEFQZzJvWmEwcG1BcGN6VVIyMS0zNmNjVjdtSWNNV29hVWJmNnZiVWRHMm4yUTdCTlpWb2RZMjhmSkYw?oc=5"
+    }
+   ],
+   "tipo_cambio": {
+    "usd_mxn": 19.912,
+    "as_of": "2026-12-16T00:35:49+00:00",
+    "fuente": "Yahoo Finance (no oficial) (MXN=X)"
+   },
+   "secciones": {
+    "mercado": [
+     {
+      "tipo": "hecho",
+      "texto": "Precio 152.59 USD al cierre/consulta del 2026-12-15. Cambio del dia: -1.38%.",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "scanner"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Cambio en 1 mes: -7.48%; en 1 ano: 5.64%.",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "scanner"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Rango de 52 semanas: 143.33 a 167.03 USD; hoy esta al 39.1% de ese rango.",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "scanner"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Volumen de hoy: 1.48 veces su promedio de 20 dias.",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "scanner"
+     }
+    ],
+    "fundamental": [
+     {
+      "tipo": "hecho",
+      "texto": "Pago 3.676 USD en 4 pagos en 12 meses: rendimiento de 2.41% sobre el precio actual.",
+      "fuentes": [
+       "D",
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "fundamental"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "P/U 18.43.",
+      "fuentes": [
+       "F"
+      ],
+      "origen": "datos",
+      "agente": "fundamental"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Registra un múltiplo P/U de 18.43, mientras que los datos de P/VL, ROE y márgenes figuran como null.",
+      "fuentes": [
+       "F"
+      ],
+      "origen": "ia",
+      "agente": "fundamental"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "No se reporta endeudamiento de deuda a capital en el archivo y su rendimiento por dividendo a 12 meses es 2.41%.",
+      "fuentes": [
+       "F",
+       "D"
+      ],
+      "origen": "ia",
+      "agente": "fundamental"
+     }
+    ],
+    "noticias": [
+     {
+      "tipo": "hecho",
+      "texto": "Yahoo (2026-12-11): Gráfico de rentabilidades estacionales de Vanguard High Dividend Yield Index Fund ETF Shares (VYM.MX)",
+      "fuentes": [
+       "Nb1ff7a3df0"
+      ],
+      "origen": "datos",
+      "agente": "noticias"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "TradingView (2026-12-09): 5 Dividend ETFs to Consider for Income and Portfolio Stability",
+      "fuentes": [
+       "N8604287d8e"
+      ],
+      "origen": "datos",
+      "agente": "noticias"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "TradingView incluyó a VYM el 2026-12-09T13:52:00+00:00 en un artículo sobre 5 ETFs de dividendos para generar ingresos y estabilidad.",
+      "fuentes": [
+       "N8604287d8e"
+      ],
+      "origen": "ia",
+      "agente": "noticias"
+     },
+     {
+      "tipo": "opinion",
+      "texto": "Opino que ser mencionado en selecciones temáticas confirma el reconocimiento que tiene este instrumento entre alternativas de dividendos estadounidenses.",
+      "fuentes": [
+       "N8604287d8e"
+      ],
+      "origen": "ia",
+      "agente": "noticias"
+     }
+    ],
+    "riesgos": [
+     {
+      "tipo": "hecho",
+      "texto": "Volatilidad anual: 11.5%. Caida maxima en 1 ano: -8.6%.",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "riesgos"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Liquidez: se negocian en promedio 195,680,653 USD al dia (20 dias).",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "riesgos"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Cotiza en USD: su valor en pesos cambia con el tipo de cambio (19.912 MXN por dolar al 2026-12-16).",
+      "fuentes": [
+       "FX"
+      ],
+      "origen": "datos",
+      "agente": "riesgos"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Se mueve muy parecido a: SCHD (0.73) (correlacion de 120 dias). Tener varias juntas no diversifica tanto.",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "riesgos"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Tiene volatilidad anual de 11.5%, correlación de 0.73 con SCHD y cotiza en USD a 19.912 pesos por dólar.",
+      "fuentes": [
+       "P",
+       "FX"
+      ],
+      "origen": "ia",
+      "agente": "riesgos"
+     },
+     {
+      "tipo": "opinion",
+      "texto": "El riesgo cambiario es clave: si el dólar se deprecia, el valor del ETF en moneda mexicana caerá.",
+      "fuentes": [
+       "FX"
+      ],
+      "origen": "ia",
+      "agente": "riesgos"
+     }
+    ]
+   },
+   "razones": [
+    {
+     "tipo": "hecho",
+     "texto": "Registra una baja volatilidad anual de 11.5% y un rendimiento por dividendo en doce meses de 2.41%.",
+     "fuentes": [
+      "P",
+      "D"
+     ],
+     "origen": "ia",
+     "agente": "coordinador"
+    },
+    {
+     "tipo": "opinion",
+     "texto": "Es didáctica para evaluar ETFs defensivos en dólares, vigilando el tipo de cambio de 19.912 pesos.",
+     "fuentes": [
+      "FX"
+     ],
+     "origen": "ia",
+     "agente": "coordinador"
+    }
+   ],
+   "confianza": {
+    "nivel": "media",
+    "motivos": [
+     "faltan fundamentales en la fuente gratuita"
+    ],
+    "ia": "media"
+   },
+   "limitaciones": [],
+   "fuentes": [
+    {
+     "id": "P",
+     "nombre": "Yahoo Finance (no oficial): precio e historial diario de 1 ano",
+     "url": "https://finance.yahoo.com/quote/VYM",
+     "fecha": "2026-12-15T21:00:00+00:00"
+    },
+    {
+     "id": "D",
+     "nombre": "Yahoo Finance (no oficial): historial de dividendos/distribuciones",
+     "url": "https://finance.yahoo.com/quote/VYM",
+     "fecha": "2026-09-18"
+    },
+    {
+     "id": "F",
+     "nombre": "Yahoo Finance (no oficial): estadisticas y estados financieros resumidos",
+     "url": "https://finance.yahoo.com/quote/VYM",
+     "fecha": "2026-12-16T00:36:09+00:00"
+    },
+    {
+     "id": "Nb1ff7a3df0",
+     "nombre": "Yahoo (via Google News)",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1kZHZjNEc0bmxNRFBJNlViVmZVcWdMOXRLUVN5dDBhQnM2VFpTZEJ5bmM5d0NfbXdFeGNhYlFrVFNRVkxobmZRUVdlLW5NMUx4YjdGa0JSY3lfOFBMRWN1QkJRTnM?oc=5",
+     "fecha": "2026-12-11T20:50:15+00:00"
+    },
+    {
+     "id": "N8604287d8e",
+     "nombre": "TradingView (via Google News)",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOM2plX0ZHNl8zcDdsSkQ0bHBka0MtWktyTVVRbndjaHVFTThNUzJZaXNKWG8tUks0alJDZllqcUtFZjY3MjVMVXVFQld4Zms1WXVPd1A4M3k3Um5uVzhQaUt1MU9BeThIVEFzM3ZXZnhveTJheG14ZC1ETXREUEFQZzJvWmEwcG1BcGN6VVIyMS0zNmNjVjdtSWNNV29hVWJmNnZiVWRHMm4yUTdCTlpWb2RZMjhmSkYw?oc=5",
+     "fecha": "2026-12-09T13:52:00+00:00"
+    },
+    {
+     "id": "FX",
+     "nombre": "Yahoo Finance (no oficial) (MXN=X)",
+     "url": "https://finance.yahoo.com/quote/MXN%3DX",
+     "fecha": "2026-12-16T00:35:49+00:00"
+    }
+   ],
+   "errores": [],
+   "descartados_ia": 0,
+   "investigado": "2026-12-16T00:38:35+00:00",
+   "analisis_ia": "2026-12-16T00:38:35+00:00",
+   "modelo_ia": "gemini:gemini-flash-latest",
+   "reutilizado": false,
+   "ultima_investigacion": "2026-12-16T00:38:35+00:00"
+  },
+  {
+   "ticker": "KO",
+   "nombre": "Coca-Cola",
+   "tipo": "Acción",
+   "mercado": "EE. UU.",
+   "sector": "Consumo básico",
+   "yahoo": "KO",
+   "precio": {
+    "valor": 93.33,
+    "moneda": "USD",
+    "as_of": "2026-12-15T21:00:02+00:00",
+    "antiguedad_dias": 0.2,
+    "fuente": "Yahoo Finance (no oficial)",
+    "url": "https://finance.yahoo.com/quote/KO"
+   },
+   "metricas": {
+    "precio": 93.33,
+    "moneda": "USD",
+    "cambio_1d_pct": -0.11,
+    "cambio_1m_pct": -5.96,
+    "cambio_1a_pct": 32.63,
+    "max_52s": 99.48,
+    "min_52s": 67.54,
+    "posicion_rango_52s_pct": 80.7,
+    "volumen_relativo": 0.77,
+    "volumen_promedio_20d": 20443045,
+    "importe_promedio_20d": 1907949390,
+    "volatilidad_anual_pct": 19.1,
+    "caida_maxima_1a_pct": -8.5,
+    "dividendos_12m": 2.12,
+    "pagos_12m": 4,
+    "rend_div_12m_pct": 2.27,
+    "ultimo_dividendo": 0.53,
+    "ultimo_dividendo_fecha": "2026-12-01"
+   },
+   "fundamentales": {
+    "pe": 27.37,
+    "pe_futuro": 26.41,
+    "pb": 10.74,
+    "roe": 40.59,
+    "margen_neto": 28.65,
+    "margen_operativo": 32.17,
+    "crecimiento_ingresos": 7.4,
+    "deuda_capital": 107.45,
+    "flujo_libre": 4349000192.0,
+    "ingresos": 51053998080.0,
+    "beta": 0.26
+   },
+   "noticias": [
+    {
+     "id": "Nf182da4423",
+     "titulo": "Las claves de Coca-Cola para ser una marca líder en Colombia y el mundo",
+     "medio": "Revista Semana",
+     "publicado": "2026-12-15T23:12:13+00:00",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQS0VUVGFnWVZQOVFCSlo5eEdmdVhpd0pBckdqOExfUFFEbUg5YU0zalZyTW9lNFlFQ1JIVFMxaDFCRUE1T190U3VqTWhHTURQbEFQLS0tbmwxZ3A5OVhVQ1F6TWk3OWxUNHk4RXFycnpxNEw5am9DeHV3dmgtdEEzMjdxb29QNkdHclRqa3EwS3pWM2xYdEg1QzhwUTJ5ajBiaV9DWkllQVpwTzF5Tnd6SVBrc1JiM2l0TUhIczJmV0E3ZktFWjVtUNIBzgFBVV95cUxPeHd6MUZiMDlBZ3lBU2hBMExrLVg1THVPeC1heTZyUUVHekVqbXpGeHBDQ2k4cHBsOVpUMjROU1pzOVcwYXBqMHBBY3FSd3ZqWldPWW5fa0JJOHZlR0ZoZmNiX2xzdDJMbmYzSnZCTmxGanV1NTFaLThvb0N1Q0tKNXgyNzd5VmtoOXdqbjA3d29hd0xqTHcwcWVKTHdMS3NWQjJJWjA4Rm9mQjlXTDNjTjhiWFk5dURPNlZON3cyczlYVkNRS2RUNFNHZC1udw?oc=5"
+    },
+    {
+     "id": "N5d7c1928b2",
+     "titulo": "¿Quién era el hombre asesinado por sicarios en el centro de Bogotá? Revelan su identidad",
+     "medio": "Minuto60",
+     "publicado": "2026-12-15T22:51:40+00:00",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUUpSdkxaNmdPTEZfN3ZmNEFLcmlhUVZqbFdTWUROeUZOX28wNTNaRHp4aFBQb1hSQ3BNaGF1NGxKak1KUGtEa0tTb1BZVllaVTRwVkx0RFdOSFlreThQd2JsNTNKN1JCTGV3eG5jNktHVVRuSFF5R01pVUJOdjhHcEFkT2JoSWpHam9WQTRrSmxqUQ?oc=5"
+    },
+    {
+     "id": "N53990a4cbd",
+     "titulo": "Chimagro, Puma y Coca-Cola: el cierre de fábricas que golpea a los trabajadores",
+     "medio": "Izquierda Web",
+     "publicado": "2026-12-15T18:37:39+00:00",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWmRHTXdkVHhhVUtrT3FHLXNlZWNZU2JTa3l2MVhLMnhHZlJvOTUzdHBpSUdlZlU2SFVLRWpVX0FlYWhWTks0YllUMHRXU0loZU9qRjJRYzU3aUVnWGxJbnR4M0gxbElUUS05M0J1VC1sZ2pJemlIUUg2RHFRelFhSWNScGdJUVRzc29zQlZjaHNldkdlcTY3ZXZ2NEV3YmRvanlFV0p3?oc=5"
+    },
+    {
+     "id": "N8625e8164b",
+     "titulo": "Caravana Coca-Cola llega a Coquimbo este martes: revisa el recorrido y las siguientes paradas",
+     "medio": "BioBioChile",
+     "publicado": "2026-12-15T18:19:02+00:00",
+     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOaUFKLWZYTU5DNlE2OUhjaXpNMXRiMGVRZ3F2alpFX1ZxNXdXSmIzTmR3WlpIcmlIQWl2Zl9OWEExdXktREt6SUdVVXdEd0NkZl81OFIwdUZGMHBuVGVxMzRqb3FhUlZnUjIwTk5hZEFyN1VRRHFPeVdOUGlVdGlCVEFJdkxtUjNyUVQyc0pkekNJS1ZFZWw1aHJwM1Y5S0tuM2VCdFRGaFhvN3EyS0pOdENBck9BdnF1am1WdTQxZ0lXTy1TdXdQNjVWdExaeHB2MTk2eXM3ekpFQUozWjJxN2JZa1JreXZCZVJlbGJTdkRmenJXdUFQZQ?oc=5"
+    },
+    {
+     "id": "N119b3838fe",
+     "titulo": "Papá Noel cambia su trineo por este Mercedes-Benz de 59.500 euros: Este refresco tiene la culpa",
+     "medio": "Car and Driver",
+     "publicado": "2026-12-15T17:05:29+00:00",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPa0FoamtpS2V1ZGxFV25YTHRUbjVDNFhNY3MzM0tYcERNdGFIdnVsVDlIM1dWZDZUbDIxYkw5UEJReVFvcjhGTFhlV0dDekZEMFFZZHU5RDR4Q1dMaVZjdVpnemNuU1Rub0NFNkk4aTJnYm1KWGZsOGYxbU1WVllfNG5MaXMxZm1tV0ZweEUwQWJURmxMWHZHMUJOa1FEZkR5?oc=5"
+    }
+   ],
+   "tipo_cambio": {
+    "usd_mxn": 19.912,
+    "as_of": "2026-12-16T00:35:49+00:00",
+    "fuente": "Yahoo Finance (no oficial) (MXN=X)"
+   },
+   "secciones": {
+    "mercado": [
+     {
+      "tipo": "hecho",
+      "texto": "Precio 93.33 USD al cierre/consulta del 2026-12-15. Cambio del dia: -0.11%.",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "scanner"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Cambio en 1 mes: -5.96%; en 1 ano: 32.63%.",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "scanner"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Rango de 52 semanas: 67.54 a 99.48 USD; hoy esta al 80.7% de ese rango.",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "scanner"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Volumen de hoy: 0.77 veces su promedio de 20 dias.",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "scanner"
+     }
+    ],
+    "fundamental": [
+     {
+      "tipo": "hecho",
+      "texto": "Pago 2.12 USD en 4 pagos en 12 meses: rendimiento de 2.27% sobre el precio actual.",
+      "fuentes": [
+       "D",
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "fundamental"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "P/U 27.37; P/VL 10.74; ROE 40.59%; margen neto 28.65%; deuda/capital 107.45%.",
+      "fuentes": [
+       "F"
+      ],
+      "origen": "datos",
+      "agente": "fundamental"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Presenta una valuación con P/U de 27.37 y P/VL de 10.74, con un ROE de 40.59% y margen neto de 28.65%.",
+      "fuentes": [
+       "F"
+      ],
+      "origen": "ia",
+      "agente": "fundamental"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Su proporción deuda a capital es de 107.45 y mantiene un rendimiento por dividendo a 12 meses de 2.27%.",
+      "fuentes": [
+       "F",
+       "D"
+      ],
+      "origen": "ia",
+      "agente": "fundamental"
+     }
+    ],
+    "noticias": [
+     {
+      "tipo": "hecho",
+      "texto": "Revista Semana (2026-12-15): Las claves de Coca-Cola para ser una marca líder en Colombia y el mundo",
+      "fuentes": [
+       "Nf182da4423"
+      ],
+      "origen": "datos",
+      "agente": "noticias"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Minuto60 (2026-12-15): ¿Quién era el hombre asesinado por sicarios en el centro de Bogotá? Revelan su identidad",
+      "fuentes": [
+       "N5d7c1928b2"
+      ],
+      "origen": "datos",
+      "agente": "noticias"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Izquierda Web (2026-12-15): Chimagro, Puma y Coca-Cola: el cierre de fábricas que golpea a los trabajadores",
+      "fuentes": [
+       "N53990a4cbd"
+      ],
+      "origen": "datos",
+      "agente": "noticias"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Revista Semana expuso el 2026-12-15T23:12:13+00:00 las claves de posicionamiento comercial de Coca-Cola en Colombia y el mundo.",
+      "fuentes": [
+       "Nf182da4423"
+      ],
+      "origen": "ia",
+      "agente": "noticias"
+     },
+     {
+      "tipo": "opinion",
+      "texto": "Aclaro que la noticia policiaca de Minuto60 del 2026-12-15T22:51:40+00:00 no tiene ninguna relación con las actividades de Coca-Cola.",
+      "fuentes": [
+       "N5d7c1928b2"
+      ],
+      "origen": "ia",
+      "agente": "noticias"
+     }
+    ],
+    "riesgos": [
+     {
+      "tipo": "hecho",
+      "texto": "Volatilidad anual: 19.1%. Caida maxima en 1 ano: -8.5%.",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "riesgos"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Liquidez: se negocian en promedio 1,907,949,390 USD al dia (20 dias).",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "riesgos"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Cotiza en USD: su valor en pesos cambia con el tipo de cambio (19.912 MXN por dolar al 2026-12-16).",
+      "fuentes": [
+       "FX"
+      ],
+      "origen": "datos",
+      "agente": "riesgos"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Cotiza en USD con tipo de cambio de 19.912 MXN, volatilidad anual de 19.1% y caída máxima de -8.5%.",
+      "fuentes": [
+       "P",
+       "FX"
+      ],
+      "origen": "ia",
+      "agente": "riesgos"
+     },
+     {
+      "tipo": "opinion",
+      "texto": "Un escenario negativo combinaría una caída en el tipo de cambio USD/MXN con mayores presiones en costos laborales y operativos.",
+      "fuentes": [
+       "FX",
+       "N53990a4cbd"
+      ],
+      "origen": "ia",
+      "agente": "riesgos"
+     }
+    ]
+   },
+   "razones": [
+    {
+     "tipo": "hecho",
+     "texto": "Presenta una rentabilidad sobre capital de 40.59% y un margen operativo sólido de 32.17%.",
+     "fuentes": [
+      "F"
+     ],
+     "origen": "ia",
+     "agente": "coordinador"
+    },
+    {
+     "tipo": "opinion",
+     "texto": "Resulta un caso clásico para estudiar negocios globales estables de consumo con marcas de presencia mundial.",
+     "fuentes": [
+      "Nf182da4423"
+     ],
+     "origen": "ia",
+     "agente": "coordinador"
+    }
+   ],
+   "confianza": {
+    "nivel": "alta",
+    "motivos": [
+     "precio reciente, fundamentales y noticias disponibles"
+    ],
+    "ia": "alta"
+   },
+   "limitaciones": [],
+   "fuentes": [
+    {
+     "id": "P",
+     "nombre": "Yahoo Finance (no oficial): precio e historial diario de 1 ano",
+     "url": "https://finance.yahoo.com/quote/KO",
+     "fecha": "2026-12-15T21:00:02+00:00"
+    },
+    {
+     "id": "D",
+     "nombre": "Yahoo Finance (no oficial): historial de dividendos/distribuciones",
+     "url": "https://finance.yahoo.com/quote/KO",
+     "fecha": "2026-12-01"
+    },
+    {
+     "id": "F",
+     "nombre": "Yahoo Finance (no oficial): estadisticas y estados financieros resumidos",
+     "url": "https://finance.yahoo.com/quote/KO",
+     "fecha": "2026-12-16T00:36:10+00:00"
+    },
+    {
+     "id": "Nf182da4423",
+     "nombre": "Revista Semana (via Google News)",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQS0VUVGFnWVZQOVFCSlo5eEdmdVhpd0pBckdqOExfUFFEbUg5YU0zalZyTW9lNFlFQ1JIVFMxaDFCRUE1T190U3VqTWhHTURQbEFQLS0tbmwxZ3A5OVhVQ1F6TWk3OWxUNHk4RXFycnpxNEw5am9DeHV3dmgtdEEzMjdxb29QNkdHclRqa3EwS3pWM2xYdEg1QzhwUTJ5ajBiaV9DWkllQVpwTzF5Tnd6SVBrc1JiM2l0TUhIczJmV0E3ZktFWjVtUNIBzgFBVV95cUxPeHd6MUZiMDlBZ3lBU2hBMExrLVg1THVPeC1heTZyUUVHekVqbXpGeHBDQ2k4cHBsOVpUMjROU1pzOVcwYXBqMHBBY3FSd3ZqWldPWW5fa0JJOHZlR0ZoZmNiX2xzdDJMbmYzSnZCTmxGanV1NTFaLThvb0N1Q0tKNXgyNzd5VmtoOXdqbjA3d29hd0xqTHcwcWVKTHdMS3NWQjJJWjA4Rm9mQjlXTDNjTjhiWFk5dURPNlZON3cyczlYVkNRS2RUNFNHZC1udw?oc=5",
+     "fecha": "2026-12-15T23:12:13+00:00"
+    },
+    {
+     "id": "N5d7c1928b2",
+     "nombre": "Minuto60 (via Google News)",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUUpSdkxaNmdPTEZfN3ZmNEFLcmlhUVZqbFdTWUROeUZOX28wNTNaRHp4aFBQb1hSQ3BNaGF1NGxKak1KUGtEa0tTb1BZVllaVTRwVkx0RFdOSFlreThQd2JsNTNKN1JCTGV3eG5jNktHVVRuSFF5R01pVUJOdjhHcEFkT2JoSWpHam9WQTRrSmxqUQ?oc=5",
+     "fecha": "2026-12-15T22:51:40+00:00"
+    },
+    {
+     "id": "N53990a4cbd",
+     "nombre": "Izquierda Web (via Google News)",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWmRHTXdkVHhhVUtrT3FHLXNlZWNZU2JTa3l2MVhLMnhHZlJvOTUzdHBpSUdlZlU2SFVLRWpVX0FlYWhWTks0YllUMHRXU0loZU9qRjJRYzU3aUVnWGxJbnR4M0gxbElUUS05M0J1VC1sZ2pJemlIUUg2RHFRelFhSWNScGdJUVRzc29zQlZjaHNldkdlcTY3ZXZ2NEV3YmRvanlFV0p3?oc=5",
+     "fecha": "2026-12-15T18:37:39+00:00"
+    },
+    {
+     "id": "N8625e8164b",
+     "nombre": "BioBioChile (via Google News)",
+     "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOaUFKLWZYTU5DNlE2OUhjaXpNMXRiMGVRZ3F2alpFX1ZxNXdXSmIzTmR3WlpIcmlIQWl2Zl9OWEExdXktREt6SUdVVXdEd0NkZl81OFIwdUZGMHBuVGVxMzRqb3FhUlZnUjIwTk5hZEFyN1VRRHFPeVdOUGlVdGlCVEFJdkxtUjNyUVQyc0pkekNJS1ZFZWw1aHJwM1Y5S0tuM2VCdFRGaFhvN3EyS0pOdENBck9BdnF1am1WdTQxZ0lXTy1TdXdQNjVWdExaeHB2MTk2eXM3ekpFQUozWjJxN2JZa1JreXZCZVJlbGJTdkRmenJXdUFQZQ?oc=5",
+     "fecha": "2026-12-15T18:19:02+00:00"
+    },
+    {
+     "id": "N119b3838fe",
+     "nombre": "Car and Driver (via Google News)",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPa0FoamtpS2V1ZGxFV25YTHRUbjVDNFhNY3MzM0tYcERNdGFIdnVsVDlIM1dWZDZUbDIxYkw5UEJReVFvcjhGTFhlV0dDekZEMFFZZHU5RDR4Q1dMaVZjdVpnemNuU1Rub0NFNkk4aTJnYm1KWGZsOGYxbU1WVllfNG5MaXMxZm1tV0ZweEUwQWJURmxMWHZHMUJOa1FEZkR5?oc=5",
+     "fecha": "2026-12-15T17:05:29+00:00"
+    },
+    {
+     "id": "FX",
+     "nombre": "Yahoo Finance (no oficial) (MXN=X)",
+     "url": "https://finance.yahoo.com/quote/MXN%3DX",
+     "fecha": "2026-12-16T00:35:49+00:00"
+    }
+   ],
+   "errores": [],
+   "descartados_ia": 0,
+   "investigado": "2026-12-16T00:38:35+00:00",
+   "analisis_ia": "2026-12-16T00:38:35+00:00",
+   "modelo_ia": "gemini:gemini-flash-latest",
+   "reutilizado": false,
+   "ultima_investigacion": "2026-12-16T00:38:35+00:00"
+  },
+  {
+   "ticker": "O",
+   "nombre": "Realty Income",
+   "tipo": "REIT",
+   "mercado": "EE. UU.",
+   "sector": "Bienes raíces comercial",
+   "yahoo": "O",
+   "precio": {
+    "valor": 58.49,
+    "moneda": "USD",
+    "as_of": "2026-12-15T21:00:02+00:00",
+    "antiguedad_dias": 0.2,
+    "fuente": "Yahoo Finance (no oficial)",
+    "url": "https://finance.yahoo.com/quote/O"
+   },
+   "metricas": {
+    "precio": 58.49,
+    "moneda": "USD",
+    "cambio_1d_pct": -1.1,
+    "cambio_1m_pct": -0.56,
+    "cambio_1a_pct": 1.83,
+    "max_52s": 67.56,
+    "min_52s": 53.35,
+    "posicion_rango_52s_pct": 36.2,
+    "volumen_relativo": 0.9,
+    "volumen_promedio_20d": 6297910,
+    "importe_promedio_20d": 368364756,
+    "volatilidad_anual_pct": 17.1,
+    "caida_maxima_1a_pct": -21.0,
+    "dividendos_12m": 3.254,
+    "pagos_12m": 12,
+    "rend_div_12m_pct": 5.56,
+    "ultimo_dividendo": 0.274,
+    "ultimo_dividendo_fecha": "2026-11-30"
+   },
+   "fundamentales": {
+    "pe": 40.06,
+    "pe_futuro": 37.66,
+    "pb": 1.41,
+    "roe": 3.48,
+    "margen_neto": 21.81,
+    "margen_operativo": 46.78,
+    "crecimiento_ingresos": 10.2,
+    "deuda_capital": 75.24,
+    "flujo_libre": 1630956288.0,
+    "ingresos": 6216386048.0,
+    "beta": 0.62
+   },
+   "noticias": [
+    {
+     "id": "Ndcebf5ce0c",
+     "titulo": "Realty Income planea reorganización UPREIT efectiva el 1 de enero de 2027",
+     "medio": "Investing.com España",
+     "publicado": "2026-12-15T21:09:00+00:00",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeW00S1E5TnpUMWdObUEzR01wQVl3V2tNX0JlVzI4OW9BdGt2bS1mMjdTSFhuWDc3NHR6YXRVZXJ1eXlZdk9IQzU2WU4xRkl5WGZ0VnN5YWg0ZU8zOERwYVdDRW9kMldRcUV1UzZpX1JlU3RNRU9Kb3NBQmZJV0hqVzVCeDVpZGZ4TnluNTAtUjQydFpqVGx5NHFpNWNPdEhnX0VwZEQ3VnlPQTRJMTVSeXBJMS14WVpOOFdvUGpHejdnSWEyckJjRw?oc=5"
+    },
+    {
+     "id": "N8d33ec1e56",
+     "titulo": "Realty Income Corporation (O) planea reorganizarse bajo una estructura UPREIT para el 1 de enero de 2027",
+     "medio": "TradingView",
+     "publicado": "2026-12-15T21:05:00+00:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1VWWlrSVRibnNQWEJ2T3pBOE9BNlRHYTFrMkZGYmRyMmxCQXJhNTR3Y25DUnhMVTNpR21kTHdES3QwTVlZazY5azh4MERrenZJNTFYSXI0T0FLV0hLU2o3NVlqMG04Sy1KR0dZWA?oc=5"
+    },
+    {
+     "id": "N05b25e7ae4",
+     "titulo": "JPMorgan Realty Income ETF declares quarterly distribution of $0.4491",
+     "medio": "TradingView",
+     "publicado": "2026-12-15T15:12:14+00:00",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPOTI3bWJMUXpCVXBfOXJSSzNOMTlESm9FYXBuWFcwRllqRWQtaTdXMEJNcW1EUndJWU1SZ3JnLUlwOWR5a0NBMHRVX05FQ2xsZGxOODRDaVhzRTVyUGc5ZFRFbkoyTi1WRGx1SWF0NEZPWmRBNE05YmcwZ2xjeWx2Mkd0NDdDWUxzcTJESjRJRWhZSFpfbnl0dnZOV29VWV9Kd2d4cnBKMV93ZW96QUJ0X1VYNDhZLWtzcUJoVkZLbUdfNHlsazljMFRR?oc=5"
+    },
+    {
+     "id": "Nd4778c9dcb",
+     "titulo": "Las acciones de Realty Income (O) podrían estar infravaloradas tras fijarse un objetivo de inversión de 10.000 millones de dólares",
+     "medio": "Simply Wall St",
+     "publicado": "2026-12-15T02:07:12+00:00",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQRzlSN2xqUGhyU0hRd0l2aUx6T0pUWlZsbk5kR3JObGVBc1JrazRFZU11clM1TkpfZVVBYWI2V2pKdkxvY2F1RWhoc1Y2SjhFQ1FVTEhWMjFsMDE4c2k4RXo1QjVUNnNYdTNON2NmVE9wTTl1U3RlV1FuWUpyTXlwaWVLMGdkcEsxSWNqNWM2TFk0RGlCV2lYWGM1X0tqRkRxNzdMcXFkYWpNNTRodXBEOV93UVplaEdBSTdac2tCQmdPRWNfVTJXQkNObHZYTkJI0gHWAUFVX3lxTFAzY05FV1BYc0cwZUUyV180VWZnTk9vU1c1NkY4WjBKTDJXZ2RQQmE1VjVRbWc2TGlPa0poNExTZEROYTFINjVJNm9aN0ZRaDhyYnlMWHg5azFnb29TM0Q1dlNtRjhJZW9mUkNZZTEwalc3ZVpCekk3R2ZIWExCbmFnTWdZdXhma2sxVTFZT0Z0eUI3ZXdSTEkwcWNoR1NHNTlhOU1PSFhOUlhiYkZSTldaN3RTb2ZsaVhvQjB6ZnpnTXJHMDZtRXhYeVRiS3pabTQxZVY4Z1E?oc=5"
+    },
+    {
+     "id": "Nc643df6aac",
+     "titulo": "Evercore ISI Group mantiene a Realty Income en «en línea con el mercado» y recorta su precio objetivo a $63",
+     "medio": "TradingView",
+     "publicado": "2026-12-14T15:50:51+00:00",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBqamM4VGJSLXozVzNWSGRZTFZWenB4WmZ1dzFmR0piUGdGUk5pNW5TRmwxTnUwWEdpdHNOVU5SVFEtN3Vva2Nja3poWUh3cC1hcnNRSUlMTy1MbmRocF9JdlNTTzdUTFFYdzlDTQ?oc=5"
+    }
+   ],
+   "tipo_cambio": {
+    "usd_mxn": 19.912,
+    "as_of": "2026-12-16T00:35:49+00:00",
+    "fuente": "Yahoo Finance (no oficial) (MXN=X)"
+   },
+   "secciones": {
+    "mercado": [
+     {
+      "tipo": "hecho",
+      "texto": "Precio 58.49 USD al cierre/consulta del 2026-12-15. Cambio del dia: -1.1%.",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "scanner"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Cambio en 1 mes: -0.56%; en 1 ano: 1.83%.",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "scanner"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Rango de 52 semanas: 53.35 a 67.56 USD; hoy esta al 36.2% de ese rango.",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "scanner"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Volumen de hoy: 0.9 veces su promedio de 20 dias.",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "scanner"
+     }
+    ],
+    "fundamental": [
+     {
+      "tipo": "hecho",
+      "texto": "Pago 3.254 USD en 12 pagos en 12 meses: rendimiento de 5.56% sobre el precio actual.",
+      "fuentes": [
+       "D",
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "fundamental"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "P/U 40.06; P/VL 1.41; ROE 3.48%; margen neto 21.81%; deuda/capital 75.24%.",
+      "fuentes": [
+       "F"
+      ],
+      "origen": "datos",
+      "agente": "fundamental"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Cotiza con un múltiplo P/U de 40.06 y P/VL de 1.41, reflejando un ROE de 3.48% y margen neto de 21.81%.",
+      "fuentes": [
+       "F"
+      ],
+      "origen": "ia",
+      "agente": "fundamental"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Su nivel de deuda sobre capital es de 75.24 y ofrece un rendimiento por dividendo en 12 meses de 5.56%.",
+      "fuentes": [
+       "F",
+       "D"
+      ],
+      "origen": "ia",
+      "agente": "fundamental"
+     }
+    ],
+    "noticias": [
+     {
+      "tipo": "hecho",
+      "texto": "Investing.com España (2026-12-15): Realty Income planea reorganización UPREIT efectiva el 1 de enero de 2027",
+      "fuentes": [
+       "Ndcebf5ce0c"
+      ],
+      "origen": "datos",
+      "agente": "noticias"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "TradingView (2026-12-15): Realty Income Corporation (O) planea reorganizarse bajo una estructura UPREIT para el 1 de enero de 2027",
+      "fuentes": [
+       "N8d33ec1e56"
+      ],
+      "origen": "datos",
+      "agente": "noticias"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "TradingView (2026-12-15): JPMorgan Realty Income ETF declares quarterly distribution of $0.4491",
+      "fuentes": [
+       "N05b25e7ae4"
+      ],
+      "origen": "datos",
+      "agente": "noticias"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Investing.com España informó el 2026-12-15T21:09:00+00:00 que Realty Income planea una reorganización UPREIT efectiva el 1 de enero de 2027.",
+      "fuentes": [
+       "Ndcebf5ce0c"
+      ],
+      "origen": "ia",
+      "agente": "noticias"
+     },
+     {
+      "tipo": "opinion",
+      "texto": "Indico que la nota de TradingView del 2026-12-15T15:12:14+00:00 sobre JPMorgan Realty Income ETF corresponde a otro emisor y no a esta empresa.",
+      "fuentes": [
+       "N05b25e7ae4"
+      ],
+      "origen": "ia",
+      "agente": "noticias"
+     }
+    ],
+    "riesgos": [
+     {
+      "tipo": "hecho",
+      "texto": "Volatilidad anual: 17.1%. Caida maxima en 1 ano: -21%.",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "riesgos"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Liquidez: se negocian en promedio 368,364,756 USD al dia (20 dias).",
+      "fuentes": [
+       "P"
+      ],
+      "origen": "datos",
+      "agente": "riesgos"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Cotiza en USD: su valor en pesos cambia con el tipo de cambio (19.912 MXN por dolar al 2026-12-16).",
+      "fuentes": [
+       "FX"
+      ],
+      "origen": "datos",
+      "agente": "riesgos"
+     },
+     {
+      "tipo": "hecho",
+      "texto": "Cotiza en USD ante una tasa de 19.912 MXN, con caída máxima de -21.0% y deuda sobre capital de 75.24.",
+      "fuentes": [
+       "P",
+       "F",
+       "FX"
+      ],
+      "origen": "ia",
+      "agente": "riesgos"
+     },
+     {
+      "tipo": "opinion",
+      "texto": "Un escenario adverso sería una subida de tasas que encarezca su deuda sumada a una pérdida por tipo de cambio.",
+      "fuentes": [
+       "F",
+       "FX"
+      ],
+      "origen": "ia",
+      "agente": "riesgos"
+     }
+    ]
+   },
+   "razones": [
+    {
+     "tipo": "hecho",
+     "texto": "Planea reorganizarse en estructura UPREIT para enero de 2027 y ofrece un dividendo de 5.56%.",
+     "fuentes": [
+      "Ndcebf5ce0c",
+      "D"
+     ],
+     "origen": "ia",
+     "agente": "coordinador"
+    },
+    {
+     "tipo": "opinion",
+     "texto": "Es atractiva para aprender sobre fideicomisos inmobiliarios comerciales foráneos y su gestión de deuda de 75.24.",
+     "fuentes": [
+      "F"
+     ],
+     "origen": "ia",
+     "agente": "coordinador"
+    }
+   ],
+   "confianza": {
+    "nivel": "alta",
+    "motivos": [
+     "precio reciente, fundamentales y noticias disponibles"
+    ],
+    "ia": "alta"
+   },
+   "limitaciones": [
+    "En FIBRAs parte de la distribucion puede ser reembolso de capital; el rendimiento real puede variar."
+   ],
+   "fuentes": [
+    {
+     "id": "P",
+     "nombre": "Yahoo Finance (no oficial): precio e historial diario de 1 ano",
+     "url": "https://finance.yahoo.com/quote/O",
+     "fecha": "2026-12-15T21:00:02+00:00"
+    },
+    {
+     "id": "D",
+     "nombre": "Yahoo Finance (no oficial): historial de dividendos/distribuciones",
+     "url": "https://finance.yahoo.com/quote/O",
+     "fecha": "2026-11-30"
+    },
+    {
+     "id": "F",
+     "nombre": "Yahoo Finance (no oficial): estadisticas y estados financieros resumidos",
+     "url": "https://finance.yahoo.com/quote/O",
+     "fecha": "2026-12-16T00:36:12+00:00"
+    },
+    {
+     "id": "Ndcebf5ce0c",
+     "nombre": "Investing.com España (via Google News)",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeW00S1E5TnpUMWdObUEzR01wQVl3V2tNX0JlVzI4OW9BdGt2bS1mMjdTSFhuWDc3NHR6YXRVZXJ1eXlZdk9IQzU2WU4xRkl5WGZ0VnN5YWg0ZU8zOERwYVdDRW9kMldRcUV1UzZpX1JlU3RNRU9Kb3NBQmZJV0hqVzVCeDVpZGZ4TnluNTAtUjQydFpqVGx5NHFpNWNPdEhnX0VwZEQ3VnlPQTRJMTVSeXBJMS14WVpOOFdvUGpHejdnSWEyckJjRw?oc=5",
+     "fecha": "2026-12-15T21:09:00+00:00"
+    },
+    {
+     "id": "N8d33ec1e56",
+     "nombre": "TradingView (via Google News)",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1VWWlrSVRibnNQWEJ2T3pBOE9BNlRHYTFrMkZGYmRyMmxCQXJhNTR3Y25DUnhMVTNpR21kTHdES3QwTVlZazY5azh4MERrenZJNTFYSXI0T0FLV0hLU2o3NVlqMG04Sy1KR0dZWA?oc=5",
+     "fecha": "2026-12-15T21:05:00+00:00"
+    },
+    {
+     "id": "N05b25e7ae4",
+     "nombre": "TradingView (via Google News)",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPOTI3bWJMUXpCVXBfOXJSSzNOMTlESm9FYXBuWFcwRllqRWQtaTdXMEJNcW1EUndJWU1SZ3JnLUlwOWR5a0NBMHRVX05FQ2xsZGxOODRDaVhzRTVyUGc5ZFRFbkoyTi1WRGx1SWF0NEZPWmRBNE05YmcwZ2xjeWx2Mkd0NDdDWUxzcTJESjRJRWhZSFpfbnl0dnZOV29VWV9Kd2d4cnBKMV93ZW96QUJ0X1VYNDhZLWtzcUJoVkZLbUdfNHlsazljMFRR?oc=5",
+     "fecha": "2026-12-15T15:12:14+00:00"
+    },
+    {
+     "id": "Nd4778c9dcb",
+     "nombre": "Simply Wall St (via Google News)",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQRzlSN2xqUGhyU0hRd0l2aUx6T0pUWlZsbk5kR3JObGVBc1JrazRFZU11clM1TkpfZVVBYWI2V2pKdkxvY2F1RWhoc1Y2SjhFQ1FVTEhWMjFsMDE4c2k4RXo1QjVUNnNYdTNON2NmVE9wTTl1U3RlV1FuWUpyTXlwaWVLMGdkcEsxSWNqNWM2TFk0RGlCV2lYWGM1X0tqRkRxNzdMcXFkYWpNNTRodXBEOV93UVplaEdBSTdac2tCQmdPRWNfVTJXQkNObHZYTkJI0gHWAUFVX3lxTFAzY05FV1BYc0cwZUUyV180VWZnTk9vU1c1NkY4WjBKTDJXZ2RQQmE1VjVRbWc2TGlPa0poNExTZEROYTFINjVJNm9aN0ZRaDhyYnlMWHg5azFnb29TM0Q1dlNtRjhJZW9mUkNZZTEwalc3ZVpCekk3R2ZIWExCbmFnTWdZdXhma2sxVTFZT0Z0eUI3ZXdSTEkwcWNoR1NHNTlhOU1PSFhOUlhiYkZSTldaN3RTb2ZsaVhvQjB6ZnpnTXJHMDZtRXhYeVRiS3pabTQxZVY4Z1E?oc=5",
+     "fecha": "2026-12-15T02:07:12+00:00"
+    },
+    {
+     "id": "Nc643df6aac",
+     "nombre": "TradingView (via Google News)",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBqamM4VGJSLXozVzNWSGRZTFZWenB4WmZ1dzFmR0piUGdGUk5pNW5TRmwxTnUwWEdpdHNOVU5SVFEtN3Vva2Nja3poWUh3cC1hcnNRSUlMTy1MbmRocF9JdlNTTzdUTFFYdzlDTQ?oc=5",
+     "fecha": "2026-12-14T15:50:51+00:00"
+    },
+    {
+     "id": "FX",
+     "nombre": "Yahoo Finance (no oficial) (MXN=X)",
+     "url": "https://finance.yahoo.com/quote/MXN%3DX",
+     "fecha": "2026-12-16T00:35:49+00:00"
+    }
+   ],
+   "errores": [],
+   "descartados_ia": 0,
+   "investigado": "2026-12-16T00:38:35+00:00",
+   "analisis_ia": "2026-12-16T00:38:35+00:00",
+   "modelo_ia": "gemini:gemini-flash-latest",
+   "reutilizado": false,
+   "ultima_investigacion": "2026-12-16T00:38:35+00:00"
+  }
+ ]
+}
